@@ -7139,4 +7139,10 @@ button.sab-prayer {
   color: #0f5132;
   font-size: 1.05em;
 }
+.sab-mushaf-btn {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  margin: 8px 0;
+}
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
