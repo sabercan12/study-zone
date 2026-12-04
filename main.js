@@ -17467,8 +17467,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     "\u0627\u0643\u062A\u0628 \u0633\u0637\u0631\u064A\u0646 \u0641\u064A \u064A\u0648\u0645\u064A\u0627\u062A\u0643 \u0639\u0646 \u064A\u0648\u0645\u0643 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629.",
     "\u0627\u0641\u062A\u0643\u0631 \u0645\u0639\u0644\u0648\u0645\u0629 \u0637\u0628\u064A\u0629 \u0648\u0627\u062D\u062F\u0629 \u0627\u062A\u0639\u0644\u0645\u062A\u0647\u0627 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 \u0648\u0642\u0648\u0644\u0647\u0627 \u0644\u0646\u0641\u0633\u0643 \u0628\u0635\u0648\u062A \u0639\u0627\u0644\u064A.",
     '\u0627\u0641\u062A\u062D "\u0645\u0639\u0644\u0648\u0645\u0629 \u0641\u064A \u0627\u0644\u062F\u0642\u064A\u0642\u0629" \u0648\u0627\u0642\u0631\u0623 \u0663 \u0645\u0639\u0644\u0648\u0645\u0627\u062A \u0648\u0631\u0627 \u0628\u0639\u0636.',
-    "\u0628\u0635 \u0639\u0644\u0649 \u062E\u0637\u062A\u0643 \u0641\u064A \u0627\u0644\u062D\u0635\u0627\u0644\u0629\u060C \u0648\u062D\u0637 \u0645\u0628\u0644\u063A \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 \u0644\u0648 \u0644\u0633\u0647 \u0645\u062D\u0637\u062A\u0648\u0634.",
-    "\u0627\u0643\u062A\u0628 \u0627\u0633\u0645 \u0643\u062A\u0627\u0628 \u0648\u0627\u062D\u062F \u0646\u0627\u0642\u0635\u0643 \u0641\u064A \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0643\u062A\u0628.",
     "\u0627\u0642\u0641 \u0648\u0627\u062A\u0645\u0637\u0649 \u062F\u0642\u064A\u0642\u0629 \u0648\u0627\u0634\u0631\u0628 \u0643\u0648\u0628\u0627\u064A\u0629 \u0645\u064A\u0647.",
     "\u062E\u062F \u0665 \u0623\u0646\u0641\u0627\u0633 \u0639\u0645\u064A\u0642\u0629 \u0628\u0628\u0637\u0621\u060C \u0634\u0647\u064A\u0642 \u0648\u0632\u0641\u064A\u0631.",
     "\u0631\u062A\u0651\u0628 \u0645\u0643\u0627\u0646 \u0645\u0630\u0627\u0643\u0631\u062A\u0643 \u0665 \u062F\u0642\u0627\u064A\u0642 \u0628\u0633.",
@@ -18327,14 +18325,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   ];
   var wdFmt2 = new Intl.DateTimeFormat("ar-EG", { timeZone: "UTC", weekday: "narrow" });
   function MyLife() {
-    const [books, setBooks] = yl("mylife.books.v1", []);
-    const [piggy, setPiggy] = yl("mylife.piggy.v1", { goal: 0, balance: 0 });
-    const [title, setTitle] = import_react31.default.useState("");
-    const [pub, setPub] = import_react31.default.useState("");
-    const [priceIn, setPriceIn] = import_react31.default.useState("");
-    const [amount, setAmount] = import_react31.default.useState("");
-    const [goalIn, setGoalIn] = import_react31.default.useState("");
-    const [msg, setMsg] = import_react31.default.useState("");
     const [view, setView] = import_react31.default.useState(null);
     const [habits, setHabits] = yl("mylife.habits.v1", { items: DEFAULT_HABITS, ticks: {} });
     const [hName, setHName] = import_react31.default.useState("");
@@ -18352,10 +18342,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       while (FACTS.length > 1 && n === i) n = Math.floor(Math.random() * FACTS.length);
       return n;
     });
-    const [pAmt, setPAmt] = import_react31.default.useState("");
-    const [pDays, setPDays] = import_react31.default.useState("");
-    const [pStart, setPStart] = import_react31.default.useState(cairoToday2());
-    const plan = piggy.plan;
     const today = cairoToday2();
     const week = Array.from({ length: 7 }, (_2, i) => addDays2(today, i - 6));
     const habitsDoneToday = habits.items.filter((h2) => (habits.ticks[h2.id] || []).includes(today)).length;
@@ -18388,84 +18374,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       delete t[id2];
       setHabits({ items: habits.items.filter((x2) => x2.id !== id2), ticks: t });
     };
-    const idx = plan ? dayDiff(plan.start, today) : 0;
-    const paidToday = !!plan && plan.paid.includes(today);
-    const inRange = !!plan && idx >= 0 && idx < plan.days;
-    const missed = plan ? Array.from({ length: Math.max(0, Math.min(idx, plan.days)) }, (_2, i) => i).filter((i) => !plan.paid.includes(new Date(Date.parse(plan.start + "T00:00:00Z") + i * 864e5).toISOString().slice(0, 10))).length : 0;
-    const savePlan = () => {
-      const am = num(pAmt);
-      const dy = Math.floor(num(pDays));
-      if (am <= 0 || dy <= 0) {
-        setMsg("\u0627\u0643\u062A\u0628 \u0645\u0628\u0644\u063A \u064A\u0648\u0645\u064A \u0648\u0639\u062F\u062F \u0623\u064A\u0627\u0645 \u0623\u0643\u0628\u0631 \u0645\u0646 \u0635\u0641\u0631.");
-        return;
-      }
-      setPiggy({ ...piggy, goal: am * dy, plan: { amount: am, days: dy, start: pStart || cairoToday2(), paid: [] } });
-      setPAmt("");
-      setPDays("");
-      setMsg("\u062A\u0645 \u062A\u0634\u063A\u064A\u0644 \u062E\u0637\u0629 \u0627\u0644\u0627\u062F\u062E\u0627\u0631 \u{1F4C5}");
-    };
-    const payToday = () => {
-      if (!plan || !inRange || paidToday) return;
-      setPiggy({ ...piggy, balance: piggy.balance + plan.amount, plan: { ...plan, paid: [...plan.paid, today] } });
-      setMsg("\u062A\u0645\u0627\u0645\u060C \u062D\u0637\u064A\u062A \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 \u2705");
-    };
-    const cancelPlan = () => {
-      setPiggy({ goal: piggy.goal, balance: piggy.balance });
-      setMsg("\u0627\u0644\u062E\u0637\u0629 \u0627\u062A\u0644\u063A\u062A.");
-    };
-    const addBook = () => {
-      const t = title.trim();
-      if (!t) return;
-      const p = pub.trim();
-      const pr2 = num(priceIn);
-      setBooks([...books, { id: String(Date.now()), title: t, done: false, ...p ? { publisher: p } : {}, ...pr2 > 0 ? { price: pr2 } : {} }]);
-      setTitle("");
-      setPub("");
-      setPriceIn("");
-    };
-    const num = (s) => {
-      const n = Number(s.replace(/[٠-٩]/g, (d) => String("\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669".indexOf(d))));
-      return Number.isFinite(n) ? n : 0;
-    };
-    const move = (sign) => {
-      const n = num(amount);
-      if (n <= 0) {
-        setMsg("\u0627\u0643\u062A\u0628 \u0645\u0628\u0644\u063A \u0623\u0643\u0628\u0631 \u0645\u0646 \u0635\u0641\u0631.");
-        return;
-      }
-      if (sign < 0 && n > piggy.balance) {
-        setMsg("\u0627\u0644\u0631\u0635\u064A\u062F \u0645\u0634 \u0643\u0641\u0627\u064A\u0629 \u0644\u0644\u0633\u062D\u0628 \u062F\u0647.");
-        return;
-      }
-      setPiggy({ ...piggy, balance: piggy.balance + sign * n });
-      setAmount("");
-      setMsg(sign > 0 ? "\u062A\u0645 \u0627\u0644\u0625\u064A\u062F\u0627\u0639 \u2705" : "\u062A\u0645 \u0627\u0644\u0633\u062D\u0628 \u2705");
-    };
-    const setGoal = () => {
-      const n = num(goalIn);
-      if (n < 0) return;
-      setPiggy({ ...piggy, goal: n });
-      setGoalIn("");
-      setMsg("\u062A\u0645 \u062A\u062D\u062F\u064A\u062F \u0627\u0644\u0647\u062F\u0641 \u{1F3AF}");
-    };
-    const pct = piggy.goal > 0 ? Math.min(100, Math.round(piggy.balance / piggy.goal * 100)) : 0;
     const back = /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "ml-back", onClick: () => setView(null), children: "\u21A9 \u0631\u062C\u0648\u0639" });
     return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Vo, { label: "My life", heading: "My life", children: [
       view === null ? /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "ml-cards", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("button", { type: "button", className: "ml-card", onClick: () => setView("books"), "aria-label": "\u0627\u0641\u062A\u062D \u0627\u0644\u0643\u062A\u0628", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "ml-card-t", children: "\u{1F4DA} \u0627\u0644\u0643\u062A\u0628" }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("strong", { className: "ml-card-v", children: [
-            nf(books.length),
-            " \u0643\u062A\u0627\u0628"
-          ] })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("button", { type: "button", className: "ml-card", onClick: () => setView("piggy"), "aria-label": "\u0627\u0641\u062A\u062D \u0627\u0644\u062D\u0635\u0627\u0644\u0629", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "ml-card-t", children: "\u{1F437} \u0627\u0644\u062D\u0635\u0627\u0644\u0629" }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("strong", { className: "ml-card-v", children: [
-            nf(piggy.balance),
-            " \u062C\u0646\u064A\u0647"
-          ] })
-        ] }),
         /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("button", { type: "button", className: "ml-card", onClick: () => setView("facts"), "aria-label": "\u0627\u0641\u062A\u062D \u0645\u0639\u0644\u0648\u0645\u0629 \u0637\u0628\u064A\u0629 \u0641\u064A \u0627\u0644\u062F\u0642\u064A\u0642\u0629", children: [
           /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "ml-card-t", children: "\u{1F4A1} \u0645\u0639\u0644\u0648\u0645\u0629 \u0641\u064A \u0627\u0644\u062F\u0642\u064A\u0642\u0629" }),
           /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("strong", { className: "ml-card-v", children: [
@@ -18551,124 +18462,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "ml-fact", dir: "auto", children: FACTS[factI].text }),
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "ml-fact-tag", dir: "auto", children: FACTS[factI].tag }),
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "ml-row", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "ml-btn", onClick: nextFact, children: "\u0648\u0627\u062D\u062F\u0629 \u062A\u0627\u0646\u064A\u0629 \u{1F501}" }) })
-      ] }) : null,
-      view === "books" ? /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("section", { className: "ml-box", "aria-label": "\u0643\u062A\u0628 \u0639\u0627\u064A\u0632 \u0623\u0634\u062A\u0631\u064A\u0647\u0627", children: [
-        back,
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("h3", { className: "ml-h", children: "\u{1F4DA} \u0643\u062A\u0628 \u0639\u0627\u064A\u0632 \u0623\u0634\u062A\u0631\u064A\u0647\u0627" }),
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "ml-row", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("input", { className: "ml-in", value: title, placeholder: "\u0627\u0633\u0645 \u0627\u0644\u0643\u062A\u0627\u0628", onChange: (e2) => setTitle(e2.target.value), onKeyDown: (e2) => {
-            if (e2.key === "Enter") addBook();
-          } }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "ml-btn", onClick: addBook, children: "\u0625\u0636\u0627\u0641\u0629" })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "ml-row", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("input", { className: "ml-in", value: pub, placeholder: "\u062F\u0627\u0631 \u0627\u0644\u0646\u0634\u0631 (\u0627\u062E\u062A\u064A\u0627\u0631\u064A)", onChange: (e2) => setPub(e2.target.value), onKeyDown: (e2) => {
-            if (e2.key === "Enter") addBook();
-          } }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("input", { className: "ml-in", value: priceIn, placeholder: "\u0627\u0644\u0633\u0639\u0631 \u0627\u0644\u062A\u0642\u0631\u064A\u0628\u064A (\u0627\u062E\u062A\u064A\u0627\u0631\u064A)", inputMode: "decimal", onChange: (e2) => setPriceIn(e2.target.value), onKeyDown: (e2) => {
-            if (e2.key === "Enter") addBook();
-          } })
-        ] }),
-        books.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "sab-empty", children: "\u0644\u0633\u0647 \u0645\u0641\u064A\u0634 \u0643\u062A\u0628. \u0636\u064A\u0641 \u0623\u0648\u0644 \u0643\u062A\u0627\u0628." }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("ul", { className: "ml-list", children: books.map((b) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("li", { className: b.done ? "ml-item is-done" : "ml-item", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("label", { className: "ml-check", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("input", { type: "checkbox", checked: b.done, onChange: () => setBooks(books.map((x2) => x2.id === b.id ? { ...x2, done: !x2.done } : x2)) }),
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { dir: "auto", children: [
-              b.title,
-              b.publisher || b.price ? /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("span", { className: "ml-meta", children: [
-                b.publisher ? `\u062F\u0627\u0631 ${b.publisher}` : "",
-                b.publisher && b.price ? " \xB7 " : "",
-                b.price ? `\u062D\u0648\u0627\u0644\u064A ${nf(b.price)} \u062C\u0646\u064A\u0647` : ""
-              ] }) : null
-            ] })
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "ml-del", "aria-label": `\u0645\u0633\u062D ${b.title}`, onClick: () => setBooks(books.filter((x2) => x2.id !== b.id)), children: "\u{1F5D1}\uFE0F" })
-        ] }, b.id)) }),
-        (() => {
-          const total = books.filter((b) => !b.done && b.price).reduce((s, b) => s + (b.price ?? 0), 0);
-          return total > 0 ? /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("p", { className: "ml-goal ml-total", children: [
-            "\u0625\u062C\u0645\u0627\u0644\u064A \u062A\u0642\u0631\u064A\u0628\u064A \u0644\u0644\u0643\u062A\u0628 \u0627\u0644\u0644\u064A \u0644\u0633\u0647 \u0645\u062A\u0634\u062A\u0631\u064A\u062A\u0634: ",
-            nf(total),
-            " \u062C\u0646\u064A\u0647"
-          ] }) : null;
-        })()
-      ] }) : null,
-      view === "piggy" ? /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("section", { className: "ml-box", "aria-label": "\u0627\u0644\u062D\u0635\u0627\u0644\u0629", children: [
-        back,
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("h3", { className: "ml-h", children: "\u{1F437} \u0627\u0644\u062D\u0635\u0627\u0644\u0629" }),
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "ml-bal", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { children: "\u0627\u0644\u0631\u0635\u064A\u062F" }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("strong", { children: [
-            nf(piggy.balance),
-            " \u062C\u0646\u064A\u0647"
-          ] })
-        ] }),
-        piggy.goal > 0 ? /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("div", { className: "ml-bar", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": 100, "aria-valuenow": pct, children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { style: { width: `${pct}%` } }) }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("p", { className: "ml-goal", children: [
-            "\u0627\u0644\u0647\u062F\u0641: ",
-            nf(piggy.goal),
-            " \u062C\u0646\u064A\u0647 \xB7 \u0648\u0635\u0644\u062A ",
-            nf(pct),
-            "\u066A",
-            piggy.balance >= piggy.goal ? " \u{1F389} \u062D\u0642\u0642\u062A \u0627\u0644\u0647\u062F\u0641!" : ` \xB7 \u0641\u0627\u0636\u0644 ${nf(piggy.goal - piggy.balance)} \u062C\u0646\u064A\u0647`
-          ] })
-        ] }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "ml-goal", children: "\u0644\u0633\u0647 \u0645\u062D\u062F\u062F\u062A\u0634 \u0647\u062F\u0641." }),
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "ml-plan", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("h4", { className: "ml-h2", children: "\u{1F4C5} \u062E\u0637\u0629 \u0627\u0644\u0627\u062F\u062E\u0627\u0631 \u0627\u0644\u064A\u0648\u0645\u064A" }),
-          plan ? /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("p", { className: "ml-goal", children: [
-              "\u0643\u0644 \u064A\u0648\u0645 ",
-              nf(plan.amount),
-              " \u062C\u0646\u064A\u0647 \xD7 ",
-              nf(plan.days),
-              " \u064A\u0648\u0645 = ",
-              nf(plan.amount * plan.days),
-              " \u062C\u0646\u064A\u0647 \xB7 \u0628\u062F\u0623\u062A ",
-              plan.start
-            ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("p", { className: "ml-goal", children: [
-              "\u0627\u062A\u0639\u0645\u0644 ",
-              nf(plan.paid.length),
-              " \u064A\u0648\u0645 \xB7 \u0641\u0627\u0636\u0644 ",
-              nf(Math.max(0, plan.days - plan.paid.length)),
-              " \u064A\u0648\u0645 \xB7 \u0641\u0627\u062A\u0643 ",
-              nf(missed),
-              " \u064A\u0648\u0645"
-            ] }),
-            idx < 0 ? /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("p", { className: "ml-goal", children: [
-              "\u0627\u0644\u062E\u0637\u0629 \u0647\u062A\u0628\u062F\u0623 \u0628\u0639\u062F ",
-              nf(-idx),
-              " \u064A\u0648\u0645."
-            ] }) : idx >= plan.days ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "ml-goal", children: "\u0627\u0644\u062E\u0637\u0629 \u062E\u0644\u0635\u062A \u{1F389}" }) : paidToday ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "ml-msg", children: "\u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 \u0627\u062A\u062D\u0637\u062A \u2705" }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("button", { type: "button", className: "ml-btn ml-wide", onClick: payToday, children: [
-              "\u062D\u0637\u064A\u062A \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629 (",
-              nf(plan.amount),
-              " \u062C\u0646\u064A\u0647)"
-            ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "ml-back", onClick: cancelPlan, children: "\u0625\u0644\u063A\u0627\u0621 \u0627\u0644\u062E\u0637\u0629" })
-          ] }) : /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_jsx_runtime29.Fragment, { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "ml-row", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("input", { className: "ml-in", inputMode: "decimal", value: pAmt, placeholder: "\u0627\u0644\u0645\u0628\u0644\u063A \u0627\u0644\u064A\u0648\u0645\u064A", onChange: (e2) => setPAmt(e2.target.value) }),
-              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("input", { className: "ml-in", inputMode: "numeric", value: pDays, placeholder: "\u0639\u062F\u062F \u0627\u0644\u0623\u064A\u0627\u0645", onChange: (e2) => setPDays(e2.target.value) })
-            ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "ml-row", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("label", { className: "ml-lbl", children: [
-                "\u062A\u0628\u062F\u0623 \u064A\u0648\u0645 ",
-                /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("input", { className: "ml-in", type: "date", value: pStart, onChange: (e2) => setPStart(e2.target.value) })
-              ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "ml-btn", onClick: savePlan, children: "\u0627\u0628\u062F\u0623 \u0627\u0644\u062E\u0637\u0629" })
-            ] })
-          ] })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "ml-row", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("input", { className: "ml-in", inputMode: "decimal", value: goalIn, placeholder: "\u0645\u0628\u0644\u063A \u0627\u0644\u0647\u062F\u0641", onChange: (e2) => setGoalIn(e2.target.value) }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "ml-btn", onClick: setGoal, children: "\u062D\u062F\u062F \u0627\u0644\u0647\u062F\u0641" })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "ml-row", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("input", { className: "ml-in", inputMode: "decimal", value: amount, placeholder: "\u0627\u0644\u0645\u0628\u0644\u063A", onChange: (e2) => setAmount(e2.target.value) }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "ml-btn", onClick: () => move(1), children: "\u0625\u064A\u062F\u0627\u0639" }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "ml-btn ml-btn-alt", onClick: () => move(-1), children: "\u0633\u062D\u0628" })
-        ] }),
-        msg ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("p", { className: "ml-msg", role: "status", children: msg }) : null
       ] }) : null
     ] });
   }
