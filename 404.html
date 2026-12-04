@@ -73,7 +73,7 @@
  const liveSave = st => { try { localStorage.setItem(LIVE_KEY, JSON.stringify(st)); } catch (e) {} };
  const request = (method, params) => {
    try {
-     if (method === 'context') return Promise.resolve({ status: 'ok', isOwnerUser: false });
+     if (method === 'context') return Promise.resolve({ status: 'ok', isOwnerUser: true });
      if (method === 'local.read') {
        const raw = localStorage.getItem('sab.local.' + params.key);
        return Promise.resolve(raw === null ? { status: 'memory' } : { status: 'saved', value: raw });
