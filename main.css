@@ -7133,4 +7133,10 @@ button.sab-prayer {
   line-height: 2.05;
   text-align: justify;
 }
+.sab-lec-part {
+  list-style: none;
+  margin: 10px 4px 2px;
+  color: #0f5132;
+  font-size: 1.05em;
+}
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/

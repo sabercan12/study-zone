@@ -14595,8 +14595,12 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
 
   // src/summaries-data.ts
   var SUMMARIES = [
-    { title: "\u0645\u0627\u064A\u0646\u062F \u0645\u0627\u0628 - Fundamentals \u0645\u062D\u0627\u0636\u0631\u0629 1 (3 \u0635\u0641\u062D\u0627\u062A)", subject: "Fundamentals", id: "1f1g_Fg8S4IYGUkbDFdo_AG7QJnge5axp", size: "141 KB" },
-    { title: "\u0645\u0627\u064A\u0646\u062F \u0645\u0627\u0628 - Week 11 Nutrition in DM (10 \u0635\u0641\u062D\u0627\u062A)", subject: "Biochemistry", id: "10awp4P4WJN4foIoZzjU33kB_NmvZjd5f", size: "235 KB" }
+    { title: "\u0645\u0627\u064A\u0646\u062F \u0645\u0627\u0628 - Fundamentals \u0645\u062D\u0627\u0636\u0631\u0629 1 (3 \u0635\u0641\u062D\u0627\u062A)", subject: "Fundamentals", id: "1f1g_Fg8S4IYGUkbDFdo_AG7QJnge5axp", size: "141 KB", part: "\u0646\u0638\u0631\u064A" },
+    { title: "\u0645\u0627\u064A\u0646\u062F \u0645\u0627\u0628 - Week 11 Nutrition in DM (10 \u0635\u0641\u062D\u0627\u062A)", subject: "Biochemistry", id: "10awp4P4WJN4foIoZzjU33kB_NmvZjd5f", size: "235 KB" },
+    { title: "\u0645\u0627\u064A\u0646\u062F \u0645\u0627\u0628 - \u0639\u0645\u0644\u064A \u0627\u0644\u062C\u0632\u0621 1: \u063A\u0633\u064A\u0644 \u0627\u0644\u0625\u064A\u062F\u064A\u0646\u060C \u0627\u0644\u062C\u0648\u0627\u0646\u062A\u064A\u060C \u0627\u0644\u0633\u0643\u0631\u0627\u0628\u060C \u0627\u0644\u0639\u0632\u0644", subject: "Fundamentals", id: "13M3T6kp2wlLYTuKUYcu31j-XLrbH3JUj", size: "249 KB", part: "\u0639\u0645\u0644\u064A" },
+    { title: "\u0645\u0627\u064A\u0646\u062F \u0645\u0627\u0628 - \u0639\u0645\u0644\u064A \u0627\u0644\u062C\u0632\u0621 2: \u0627\u0644\u0639\u0644\u0627\u0645\u0627\u062A \u0627\u0644\u062D\u064A\u0648\u064A\u0629", subject: "Fundamentals", id: "1fHyeTa-IjGE2IZqUdsNRTIVZEVXhBzAX", size: "347 KB", part: "\u0639\u0645\u0644\u064A" },
+    { title: "\u0645\u0627\u064A\u0646\u062F \u0645\u0627\u0628 - \u0639\u0645\u0644\u064A \u0627\u0644\u062C\u0632\u0621 3: \u0639\u0645\u0644 \u0627\u0644\u0633\u0631\u064A\u0631 \u0648\u0627\u0644\u0639\u0646\u0627\u064A\u0629 \u0628\u0627\u0644\u0641\u0645", subject: "Fundamentals", id: "10Dspi1zMLaJLoh6nZglGEylnBA1DHP52", size: "291 KB", part: "\u0639\u0645\u0644\u064A" },
+    { title: "\u0645\u0627\u064A\u0646\u062F \u0645\u0627\u0628 - \u0639\u0645\u0644\u064A \u0627\u0644\u062C\u0632\u0621 4: \u063A\u0633\u064A\u0644 \u0627\u0644\u0634\u0639\u0631 \u0648\u0627\u0644\u062D\u0645\u0651\u0627\u0645 \u0639\u0644\u0649 \u0627\u0644\u0633\u0631\u064A\u0631", subject: "Fundamentals", id: "1BxTPIkNxlTFJDC1HQiGHLm3WhgQJWtJi", size: "250 KB", part: "\u0639\u0645\u0644\u064A" }
   ];
 
   // src/prayer.ts
@@ -17810,14 +17814,17 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       const items = SUMMARIES.filter((m) => m.subject === open);
       return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(Vo, { label: "\u0645\u0644\u062E\u0635\u0627\u062A\u064A", heading: SUBJECT_AR[open] ?? open, children: [
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "file-button is-compact", onClick: () => setOpen(null), children: "\u0631\u062C\u0648\u0639 \u0644\u0644\u0645\u0644\u062E\u0635\u0627\u062A" }),
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("ul", { className: "sab-lectures", children: items.map((m) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("li", { className: "sab-lec", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "sab-lec-text", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("strong", { dir: "auto", children: m.title }),
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "sab-lec-size", dir: "ltr", style: { textAlign: "start" }, children: m.size })
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "sab-lec-actions", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("a", { className: "file-button is-compact", href: previewUrl(m.id), target: "_blank", rel: "noopener noreferrer", children: "\u0645\u0639\u0627\u064A\u0646\u0629" }),
-            /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("a", { className: "file-button is-compact", href: downloadUrl(m.id), target: "_blank", rel: "noopener noreferrer", children: "\u062A\u062D\u0645\u064A\u0644" })
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("ul", { className: "sab-lectures", children: items.map((m, i) => /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(import_react31.default.Fragment, { children: [
+          m.part && m.part !== items[i - 1]?.part ? /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("li", { className: "sab-lec-part", children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("strong", { children: m.part }) }) : null,
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("li", { className: "sab-lec", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "sab-lec-text", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("strong", { dir: "auto", children: m.title }),
+              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", { className: "sab-lec-size", dir: "ltr", style: { textAlign: "start" }, children: m.size })
+            ] }),
+            /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "sab-lec-actions", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("a", { className: "file-button is-compact", href: previewUrl(m.id), target: "_blank", rel: "noopener noreferrer", children: "\u0645\u0639\u0627\u064A\u0646\u0629" }),
+              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("a", { className: "file-button is-compact", href: downloadUrl(m.id), target: "_blank", rel: "noopener noreferrer", children: "\u062A\u062D\u0645\u064A\u0644" })
+            ] })
           ] })
         ] }, m.id)) })
       ] });
