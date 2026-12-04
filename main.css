@@ -7028,4 +7028,109 @@ button.sab-prayer {
 .sab-ask-state {
   font-weight: 700;
 }
+.sab-pg-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 4px 8px;
+  color: var(--ds-ink-2);
+  font-size: .85em;
+  border-bottom: 1.5px solid #d4af37;
+  margin-bottom: 8px;
+}
+.sab-pg-idx {
+  border: 1px solid #d4af37;
+  background: #fffbea;
+  color: #0f5132;
+  border-radius: 10px;
+  padding: 4px 10px;
+  font: inherit;
+  cursor: pointer;
+}
+.sab-pg {
+  min-height: 60vh;
+  padding: 4px 2px;
+  border: 1px solid #e6d9a8;
+  border-radius: 12px;
+  background: #fffef8;
+}
+.sab-pg-sura {
+  margin: 8px 6px;
+  padding: 6px;
+  text-align: center;
+  border: 1.5px solid #d4af37;
+  border-radius: 10px;
+  background: #fff7d6;
+  color: #0f5132;
+  font-family:
+    "SabAmiriQ",
+    "SabNaskh",
+    serif;
+  font-size: 1.2em;
+}
+.sab-pg-bsm {
+  text-align: center;
+  font-family:
+    "SabAmiriQ",
+    "SabNaskh",
+    serif;
+  font-size: 1.3em;
+  margin: 4px 0;
+  color: #1a1a1a;
+}
+.sab-pg-text {
+  padding: 0 8px;
+}
+.sab-pg-no {
+  text-align: center;
+  margin: 10px 0 6px;
+  color: #0f5132;
+  font-weight: 700;
+}
+.sab-pg-nav {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+.sab-pg-nav .file-button {
+  flex: 1;
+  min-height: 46px;
+}
+.sab-pg-jump {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+  align-items: center;
+  justify-content: center;
+}
+.sab-pg-jump input {
+  width: 120px;
+  min-height: 40px;
+  border: 1px solid #cfd8d0;
+  border-radius: 10px;
+  padding: 0 8px;
+  font: inherit;
+  text-align: center;
+}
+.sab-pg-log {
+  width: 100%;
+  min-height: 46px;
+  border: 1.5px solid #0f5132;
+  border-radius: 14px;
+  background: #e8f5ee;
+  color: #0f5132;
+  font: inherit;
+  cursor: pointer;
+}
+.sab-pg-log.is-done {
+  background: #f0f0f0;
+  border-color: #bbb;
+  color: #777;
+}
+.sab-pg-text {
+  font-size: 1.15em;
+  line-height: 2.05;
+  text-align: justify;
+}
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
