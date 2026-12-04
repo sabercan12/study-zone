@@ -5420,6 +5420,10 @@ h3 {
   background: #ffebee;
   border-color: #e53935;
 }
+.sab-q-opt.is-picked {
+  background: #fff8e1;
+  border-color: #ffb300;
+}
 .sab-q-exp {
   margin-top: 10px;
   padding: 10px 12px;
