@@ -17661,27 +17661,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     { key: "english", title: "English", hint: "SUP131", collection: "course-files-english" }
   ];
   var previewUrl = (id2) => `https://drive.google.com/file/d/${id2}/view`;
-  function saveFile(e2, name) {
-    if (window.origin === "null" || !window.fetch) return;
-    e2.preventDefault();
-    const url = e2.currentTarget.href;
-    fetch(url).then((r) => {
-      if (!r.ok) throw new Error("bad");
-      return r.blob();
-    }).then((b) => {
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(b);
-      a.download = name;
-      document.body.appendChild(a);
-      a.click();
-      setTimeout(() => {
-        URL.revokeObjectURL(a.href);
-        a.remove();
-      }, 4e3);
-    }).catch(() => {
-      window.open(url, "_blank", "noopener,noreferrer");
-    });
-  }
   var downloadUrl = (id2) => `https://drive.usercontent.google.com/download?id=${id2}&export=download&confirm=t`;
   function DriveRow({ f: f2, subject }) {
     const [show, setShow] = import_react31.default.useState(false);
@@ -17756,7 +17735,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "sab-lec-actions", children: [
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("a", { className: "file-button is-compact", href: previewUrl(f2.id), target: "_blank", rel: "noopener noreferrer", children: "\u0645\u0639\u0627\u064A\u0646\u0629" }),
-        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("a", { className: "file-button is-compact", href: downloadUrl(f2.id), onClick: (e2) => saveFile(e2, f2.name || "file"), target: "_blank", rel: "noopener noreferrer", children: "\u062A\u062D\u0645\u064A\u0644" }),
+        /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("a", { className: "file-button is-compact", href: downloadUrl(f2.id), target: "_blank", rel: "noopener noreferrer", children: "\u062A\u062D\u0645\u064A\u0644" }),
         /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("button", { type: "button", className: "file-button is-compact sab-ask-btn", onClick: () => setShow((x2) => !x2), children: "\u{1F9E0} \u0645\u0627\u064A\u0646\u062F \u0645\u0627\u0628" })
       ] })
     ] });
@@ -17844,7 +17823,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             ] }),
             /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)("div", { className: "sab-lec-actions", children: [
               /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("a", { className: "file-button is-compact", href: previewUrl(m.id), target: "_blank", rel: "noopener noreferrer", children: "\u0645\u0639\u0627\u064A\u0646\u0629" }),
-              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("a", { className: "file-button is-compact", href: downloadUrl(m.id), onClick: (e2) => saveFile(e2, m.title + ".pdf"), target: "_blank", rel: "noopener noreferrer", children: "\u062A\u062D\u0645\u064A\u0644" })
+              /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("a", { className: "file-button is-compact", href: downloadUrl(m.id), target: "_blank", rel: "noopener noreferrer", children: "\u062A\u062D\u0645\u064A\u0644" })
             ] })
           ] })
         ] }, m.id)) })
