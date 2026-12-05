@@ -85,7 +85,7 @@
       var J2 = Object.prototype.hasOwnProperty;
       var K2 = { current: null };
       var L2 = { key: true, ref: true, __self: true, __source: true };
-      function M2(a, b, e2) {
+      function M3(a, b, e2) {
         var d, c = {}, k3 = null, h2 = null;
         if (null != b) for (d in void 0 !== b.ref && (h2 = b.ref), void 0 !== b.key && (k3 = "" + b.key), b) J2.call(b, d) && !L2.hasOwnProperty(d) && (c[d] = b[d]);
         var g = arguments.length - 2;
@@ -144,7 +144,7 @@
         else if ("object" === k3) throw b = String(a), Error("Objects are not valid as a React child (found: " + ("[object Object]" === b ? "object with keys {" + Object.keys(a).join(", ") + "}" : b) + "). If you meant to render a collection of children, use an array instead.");
         return h2;
       }
-      function S3(a, b, e2) {
+      function S4(a, b, e2) {
         if (null == a) return a;
         var d = [], c = 0;
         R4(a, d, "", "", function(a2) {
@@ -152,7 +152,7 @@
         });
         return d;
       }
-      function T(a) {
+      function T2(a) {
         if (-1 === a._status) {
           var b = a._result;
           b = b();
@@ -172,18 +172,18 @@
       function X3() {
         throw Error("act(...) is not supported in production builds of React.");
       }
-      exports.Children = { map: S3, forEach: function(a, b, e2) {
-        S3(a, function() {
+      exports.Children = { map: S4, forEach: function(a, b, e2) {
+        S4(a, function() {
           b.apply(this, arguments);
         }, e2);
       }, count: function(a) {
         var b = 0;
-        S3(a, function() {
+        S4(a, function() {
           b++;
         });
         return b;
       }, toArray: function(a) {
-        return S3(a, function(a2) {
+        return S4(a, function(a2) {
           return a2;
         }) || [];
       }, only: function(a) {
@@ -221,9 +221,9 @@
         a.Provider = { $$typeof: t, _context: a };
         return a.Consumer = a;
       };
-      exports.createElement = M2;
+      exports.createElement = M3;
       exports.createFactory = function(a) {
-        var b = M2.bind(null, a);
+        var b = M3.bind(null, a);
         b.type = a;
         return b;
       };
@@ -235,7 +235,7 @@
       };
       exports.isValidElement = O2;
       exports.lazy = function(a) {
-        return { $$typeof: y, _payload: { _status: -1, _result: a }, _init: T };
+        return { $$typeof: y, _payload: { _status: -1, _result: a }, _init: T2 };
       };
       exports.memo = function(a, b) {
         return { $$typeof: x2, type: a, compare: void 0 === b ? null : b };
@@ -394,7 +394,7 @@
         var c = y;
         try {
           G10(b);
-          for (v = h2(r); null !== v && (!(v.expirationTime > b) || a && !M2()); ) {
+          for (v = h2(r); null !== v && (!(v.expirationTime > b) || a && !M3()); ) {
             var d = v.callback;
             if ("function" === typeof d) {
               v.callback = null;
@@ -422,7 +422,7 @@
       var L2 = -1;
       var P3 = 5;
       var Q2 = -1;
-      function M2() {
+      function M3() {
         return exports.unstable_now() - Q2 < P3 ? false : true;
       }
       function R4() {
@@ -433,28 +433,28 @@
           try {
             b = O2(true, a);
           } finally {
-            b ? S3() : (N3 = false, O2 = null);
+            b ? S4() : (N3 = false, O2 = null);
           }
         } else N3 = false;
       }
-      var S3;
-      if ("function" === typeof F10) S3 = function() {
+      var S4;
+      if ("function" === typeof F10) S4 = function() {
         F10(R4);
       };
       else if ("undefined" !== typeof MessageChannel) {
-        T = new MessageChannel(), U3 = T.port2;
-        T.port1.onmessage = R4;
-        S3 = function() {
+        T2 = new MessageChannel(), U3 = T2.port2;
+        T2.port1.onmessage = R4;
+        S4 = function() {
           U3.postMessage(null);
         };
-      } else S3 = function() {
+      } else S4 = function() {
         D2(R4, 0);
       };
-      var T;
+      var T2;
       var U3;
       function I3(a) {
         O2 = a;
-        N3 || (N3 = true, S3());
+        N3 || (N3 = true, S4());
       }
       function K2(a, b) {
         L2 = D2(function() {
@@ -547,7 +547,7 @@
         c > d ? (a.sortIndex = c, f2(t, a), null === h2(r) && a === h2(t) && (B2 ? (E3(L2), L2 = -1) : B2 = true, K2(H2, c - d))) : (a.sortIndex = e2, f2(r, a), A2 || z3 || (A2 = true, I3(J2)));
         return a;
       };
-      exports.unstable_shouldYield = M2;
+      exports.unstable_shouldYield = M3;
       exports.unstable_wrapCallback = function(a) {
         var b = y;
         return function() {
@@ -3521,7 +3521,7 @@
       var Fh = ua2.ReactCurrentDispatcher;
       var Gh = ua2.ReactCurrentBatchConfig;
       var Hh = 0;
-      var M2 = null;
+      var M3 = null;
       var N3 = null;
       var O2 = null;
       var Ih = false;
@@ -3538,7 +3538,7 @@
       }
       function Nh(a, b, c, d, e2, f2) {
         Hh = f2;
-        M2 = b;
+        M3 = b;
         b.memoizedState = null;
         b.updateQueue = null;
         b.lanes = 0;
@@ -3560,7 +3560,7 @@
         Fh.current = Rh;
         b = null !== N3 && null !== N3.next;
         Hh = 0;
-        O2 = N3 = M2 = null;
+        O2 = N3 = M3 = null;
         Ih = false;
         if (b) throw Error(p(300));
         return a;
@@ -3572,21 +3572,21 @@
       }
       function Th() {
         var a = { memoizedState: null, baseState: null, baseQueue: null, queue: null, next: null };
-        null === O2 ? M2.memoizedState = O2 = a : O2 = O2.next = a;
+        null === O2 ? M3.memoizedState = O2 = a : O2 = O2.next = a;
         return O2;
       }
       function Uh() {
         if (null === N3) {
-          var a = M2.alternate;
+          var a = M3.alternate;
           a = null !== a ? a.memoizedState : null;
         } else a = N3.next;
-        var b = null === O2 ? M2.memoizedState : O2.next;
+        var b = null === O2 ? M3.memoizedState : O2.next;
         if (null !== b) O2 = b, N3 = a;
         else {
           if (null === a) throw Error(p(310));
           N3 = a;
           a = { memoizedState: N3.memoizedState, baseState: N3.baseState, baseQueue: N3.baseQueue, queue: N3.queue, next: null };
-          null === O2 ? M2.memoizedState = O2 = a : O2 = O2.next = a;
+          null === O2 ? M3.memoizedState = O2 = a : O2 = O2.next = a;
         }
         return O2;
       }
@@ -3623,7 +3623,7 @@
                 next: null
               };
               null === k3 ? (h2 = k3 = q3, g = d) : k3 = k3.next = q3;
-              M2.lanes |= m;
+              M3.lanes |= m;
               rh |= m;
             }
             l2 = l2.next;
@@ -3639,7 +3639,7 @@
         if (null !== a) {
           e2 = a;
           do
-            f2 = e2.lane, M2.lanes |= f2, rh |= f2, e2 = e2.next;
+            f2 = e2.lane, M3.lanes |= f2, rh |= f2, e2 = e2.next;
           while (e2 !== a);
         } else null === e2 && (c.lanes = 0);
         return [b.memoizedState, c.dispatch];
@@ -3665,7 +3665,7 @@
       function Yh() {
       }
       function Zh(a, b) {
-        var c = M2, d = Uh(), e2 = b(), f2 = !He3(d.memoizedState, e2);
+        var c = M3, d = Uh(), e2 = b(), f2 = !He3(d.memoizedState, e2);
         f2 && (d.memoizedState = e2, dh = true);
         d = d.queue;
         $h(ai2.bind(null, c, d, a), [a]);
@@ -3680,8 +3680,8 @@
       function di(a, b, c) {
         a.flags |= 16384;
         a = { getSnapshot: b, value: c };
-        b = M2.updateQueue;
-        null === b ? (b = { lastEffect: null, stores: null }, M2.updateQueue = b, b.stores = [a]) : (c = b.stores, null === c ? b.stores = [a] : c.push(a));
+        b = M3.updateQueue;
+        null === b ? (b = { lastEffect: null, stores: null }, M3.updateQueue = b, b.stores = [a]) : (c = b.stores, null === c ? b.stores = [a] : c.push(a));
       }
       function ci2(a, b, c, d) {
         b.value = c;
@@ -3713,13 +3713,13 @@
         b.memoizedState = b.baseState = a;
         a = { pending: null, interleaved: null, lanes: 0, dispatch: null, lastRenderedReducer: Vh, lastRenderedState: a };
         b.queue = a;
-        a = a.dispatch = ii2.bind(null, M2, a);
+        a = a.dispatch = ii2.bind(null, M3, a);
         return [b.memoizedState, a];
       }
       function bi2(a, b, c, d) {
         a = { tag: a, create: b, destroy: c, deps: d, next: null };
-        b = M2.updateQueue;
-        null === b ? (b = { lastEffect: null, stores: null }, M2.updateQueue = b, b.lastEffect = a.next = a) : (c = b.lastEffect, null === c ? b.lastEffect = a.next = a : (d = c.next, c.next = a, a.next = d, b.lastEffect = a));
+        b = M3.updateQueue;
+        null === b ? (b = { lastEffect: null, stores: null }, M3.updateQueue = b, b.lastEffect = a.next = a) : (c = b.lastEffect, null === c ? b.lastEffect = a.next = a : (d = c.next, c.next = a, a.next = d, b.lastEffect = a));
         return a;
       }
       function ji2() {
@@ -3727,7 +3727,7 @@
       }
       function ki(a, b, c, d) {
         var e2 = Th();
-        M2.flags |= a;
+        M3.flags |= a;
         e2.memoizedState = bi2(1 | b, c, void 0, void 0 === d ? null : d);
       }
       function li2(a, b, c, d) {
@@ -3742,7 +3742,7 @@
             return;
           }
         }
-        M2.flags |= a;
+        M3.flags |= a;
         e2.memoizedState = bi2(1 | b, c, f2, d);
       }
       function mi2(a, b) {
@@ -3790,7 +3790,7 @@
       }
       function ui2(a, b, c) {
         if (0 === (Hh & 21)) return a.baseState && (a.baseState = false, dh = true), a.memoizedState = c;
-        He3(c, b) || (c = yc2(), M2.lanes |= c, rh |= c, a.baseState = true);
+        He3(c, b) || (c = yc2(), M3.lanes |= c, rh |= c, a.baseState = true);
         return b;
       }
       function vi2(a, b) {
@@ -3842,7 +3842,7 @@
       }
       function zi2(a) {
         var b = a.alternate;
-        return a === M2 || null !== b && b === M2;
+        return a === M3 || null !== b && b === M3;
       }
       function Ai2(a, b) {
         Jh = Ih = true;
@@ -3887,7 +3887,7 @@
         d.memoizedState = d.baseState = b;
         a = { pending: null, interleaved: null, lanes: 0, dispatch: null, lastRenderedReducer: a, lastRenderedState: b };
         d.queue = a;
-        a = a.dispatch = xi.bind(null, M2, a);
+        a = a.dispatch = xi.bind(null, M3, a);
         return [d.memoizedState, a];
       }, useRef: function(a) {
         var b = Th();
@@ -3902,7 +3902,7 @@
         return [b, a];
       }, useMutableSource: function() {
       }, useSyncExternalStore: function(a, b, c) {
-        var d = M2, e2 = Th();
+        var d = M3, e2 = Th();
         if (I3) {
           if (void 0 === c) throw Error(p(407));
           c = c();
@@ -4646,7 +4646,7 @@
             null === d ? b || null === a.tail ? a.tail = null : a.tail.sibling = null : d.sibling = null;
         }
       }
-      function S3(a) {
+      function S4(a) {
         var b = null !== a.alternate && a.alternate.child === a.child, c = 0, d = 0;
         if (b) for (var e2 = a.child; null !== e2; ) c |= e2.lanes | e2.childLanes, d |= e2.subtreeFlags & 14680064, d |= e2.flags & 14680064, e2.return = a, e2 = e2.sibling;
         else for (e2 = a.child; null !== e2; ) c |= e2.lanes | e2.childLanes, d |= e2.subtreeFlags, d |= e2.flags, e2.return = a, e2 = e2.sibling;
@@ -4668,9 +4668,9 @@
           case 12:
           case 9:
           case 14:
-            return S3(b), null;
+            return S4(b), null;
           case 1:
-            return Zf(b.type) && $f(), S3(b), null;
+            return Zf(b.type) && $f(), S4(b), null;
           case 3:
             d = b.stateNode;
             zh();
@@ -4680,7 +4680,7 @@
             d.pendingContext && (d.context = d.pendingContext, d.pendingContext = null);
             if (null === a || null === a.child) Gg(b) ? b.flags |= 4 : null === a || a.memoizedState.isDehydrated && 0 === (b.flags & 256) || (b.flags |= 1024, null !== zg && (Fj(zg), zg = null));
             Aj(a, b);
-            S3(b);
+            S4(b);
             return null;
           case 5:
             Bh(b);
@@ -4690,7 +4690,7 @@
             else {
               if (!d) {
                 if (null === b.stateNode) throw Error(p(166));
-                S3(b);
+                S4(b);
                 return null;
               }
               a = xh(uh.current);
@@ -4884,7 +4884,7 @@
               }
               null !== b.ref && (b.flags |= 512, b.flags |= 2097152);
             }
-            S3(b);
+            S4(b);
             return null;
           case 6:
             if (a && null != b.stateNode) Cj(a, b, a.memoizedProps, d);
@@ -4908,7 +4908,7 @@
                 f2 && (b.flags |= 4);
               } else d = (9 === c.nodeType ? c : c.ownerDocument).createTextNode(d), d[Of] = b, b.stateNode = d;
             }
-            S3(b);
+            S4(b);
             return null;
           case 13:
             E3(L2);
@@ -4923,32 +4923,32 @@
                   if (!f2) throw Error(p(317));
                   f2[Of] = b;
                 } else Ig(), 0 === (b.flags & 128) && (b.memoizedState = null), b.flags |= 4;
-                S3(b);
+                S4(b);
                 f2 = false;
               } else null !== zg && (Fj(zg), zg = null), f2 = true;
               if (!f2) return b.flags & 65536 ? b : null;
             }
             if (0 !== (b.flags & 128)) return b.lanes = c, b;
             d = null !== d;
-            d !== (null !== a && null !== a.memoizedState) && d && (b.child.flags |= 8192, 0 !== (b.mode & 1) && (null === a || 0 !== (L2.current & 1) ? 0 === T && (T = 3) : tj()));
+            d !== (null !== a && null !== a.memoizedState) && d && (b.child.flags |= 8192, 0 !== (b.mode & 1) && (null === a || 0 !== (L2.current & 1) ? 0 === T2 && (T2 = 3) : tj()));
             null !== b.updateQueue && (b.flags |= 4);
-            S3(b);
+            S4(b);
             return null;
           case 4:
-            return zh(), Aj(a, b), null === a && sf(b.stateNode.containerInfo), S3(b), null;
+            return zh(), Aj(a, b), null === a && sf(b.stateNode.containerInfo), S4(b), null;
           case 10:
-            return ah(b.type._context), S3(b), null;
+            return ah(b.type._context), S4(b), null;
           case 17:
-            return Zf(b.type) && $f(), S3(b), null;
+            return Zf(b.type) && $f(), S4(b), null;
           case 19:
             E3(L2);
             f2 = b.memoizedState;
-            if (null === f2) return S3(b), null;
+            if (null === f2) return S4(b), null;
             d = 0 !== (b.flags & 128);
             g = f2.rendering;
             if (null === g) if (d) Dj(f2, false);
             else {
-              if (0 !== T || null !== a && 0 !== (a.flags & 128)) for (a = b.child; null !== a; ) {
+              if (0 !== T2 || null !== a && 0 !== (a.flags & 128)) for (a = b.child; null !== a; ) {
                 g = Ch(a);
                 if (null !== g) {
                   b.flags |= 128;
@@ -4967,16 +4967,16 @@
             }
             else {
               if (!d) if (a = Ch(g), null !== a) {
-                if (b.flags |= 128, d = true, c = a.updateQueue, null !== c && (b.updateQueue = c, b.flags |= 4), Dj(f2, true), null === f2.tail && "hidden" === f2.tailMode && !g.alternate && !I3) return S3(b), null;
+                if (b.flags |= 128, d = true, c = a.updateQueue, null !== c && (b.updateQueue = c, b.flags |= 4), Dj(f2, true), null === f2.tail && "hidden" === f2.tailMode && !g.alternate && !I3) return S4(b), null;
               } else 2 * B2() - f2.renderingStartTime > Gj && 1073741824 !== c && (b.flags |= 128, d = true, Dj(f2, false), b.lanes = 4194304);
               f2.isBackwards ? (g.sibling = b.child, b.child = g) : (c = f2.last, null !== c ? c.sibling = g : b.child = g, f2.last = g);
             }
             if (null !== f2.tail) return b = f2.tail, f2.rendering = b, f2.tail = b.sibling, f2.renderingStartTime = B2(), b.sibling = null, c = L2.current, G10(L2, d ? c & 1 | 2 : c & 1), b;
-            S3(b);
+            S4(b);
             return null;
           case 22:
           case 23:
-            return Hj(), d = null !== b.memoizedState, null !== a && null !== a.memoizedState !== d && (b.flags |= 8192), d && 0 !== (b.mode & 1) ? 0 !== (fj & 1073741824) && (S3(b), b.subtreeFlags & 6 && (b.flags |= 8192)) : S3(b), null;
+            return Hj(), d = null !== b.memoizedState, null !== a && null !== a.memoizedState !== d && (b.flags |= 8192), d && 0 !== (b.mode & 1) ? 0 !== (fj & 1073741824) && (S4(b), b.subtreeFlags & 6 && (b.flags |= 8192)) : S4(b), null;
           case 24:
             return null;
           case 25:
@@ -5757,16 +5757,16 @@
         }
       }
       var lk = Math.ceil;
-      var mk2 = ua2.ReactCurrentDispatcher;
+      var mk3 = ua2.ReactCurrentDispatcher;
       var nk = ua2.ReactCurrentOwner;
-      var ok = ua2.ReactCurrentBatchConfig;
+      var ok2 = ua2.ReactCurrentBatchConfig;
       var K2 = 0;
       var Q2 = null;
       var Y = null;
       var Z2 = 0;
       var fj = 0;
       var ej = Uf(0);
-      var T = 0;
+      var T2 = 0;
       var pk = null;
       var rh = 0;
       var qk = 0;
@@ -5802,7 +5802,7 @@
       function gi2(a, b, c, d) {
         if (50 < yk) throw yk = 0, zk = null, Error(p(185));
         Ac2(a, c, d);
-        if (0 === (K2 & 2) || a !== Q2) a === Q2 && (0 === (K2 & 2) && (qk |= c), 4 === T && Ck(a, Z2)), Dk(a, d), 1 === c && 0 === K2 && 0 === (b.mode & 1) && (Gj = B2() + 500, fg && jg());
+        if (0 === (K2 & 2) || a !== Q2) a === Q2 && (0 === (K2 & 2) && (qk |= c), 4 === T2 && Ck(a, Z2)), Dk(a, d), 1 === c && 0 === K2 && 0 === (b.mode & 1) && (Gj = B2() + 500, fg && jg());
       }
       function Dk(a, b) {
         var c = a.callbackNode;
@@ -5861,9 +5861,9 @@
             }
           while (1);
           $g();
-          mk2.current = f2;
+          mk3.current = f2;
           K2 = e2;
-          null !== Y ? b = 0 : (Q2 = null, Z2 = 0, b = T);
+          null !== Y ? b = 0 : (Q2 = null, Z2 = 0, b = T2);
         }
         if (0 !== b) {
           2 === b && (e2 = xc2(a), 0 !== e2 && (d = e2, b = Nk(a, e2)));
@@ -6007,11 +6007,11 @@
         null !== wk && 0 === wk.tag && 0 === (K2 & 6) && Hk();
         var b = K2;
         K2 |= 1;
-        var c = ok.transition, d = C;
+        var c = ok2.transition, d = C;
         try {
-          if (ok.transition = null, C = 1, a) return a();
+          if (ok2.transition = null, C = 1, a) return a();
         } finally {
-          C = d, ok.transition = c, K2 = b, 0 === (K2 & 6) && jg();
+          C = d, ok2.transition = c, K2 = b, 0 === (K2 & 6) && jg();
         }
       }
       function Hj() {
@@ -6061,7 +6061,7 @@
         Q2 = a;
         Y = a = Pg(a.current, null);
         Z2 = fj = b;
-        T = 0;
+        T2 = 0;
         pk = null;
         rk = qk = rh = 0;
         tk = sk = null;
@@ -6087,7 +6087,7 @@
             $g();
             Fh.current = Rh;
             if (Ih) {
-              for (var d = M2.memoizedState; null !== d; ) {
+              for (var d = M3.memoizedState; null !== d; ) {
                 var e2 = d.queue;
                 null !== e2 && (e2.pending = null);
                 d = d.next;
@@ -6095,12 +6095,12 @@
               Ih = false;
             }
             Hh = 0;
-            O2 = N3 = M2 = null;
+            O2 = N3 = M3 = null;
             Jh = false;
             Kh = 0;
             nk.current = null;
             if (null === c || null === c.return) {
-              T = 1;
+              T2 = 1;
               pk = b;
               Y = null;
               break;
@@ -6147,7 +6147,7 @@
                 }
               }
               f2 = k3 = Ji2(k3, h2);
-              4 !== T && (T = 2);
+              4 !== T2 && (T2 = 2);
               null === sk ? sk = [f2] : sk.push(f2);
               f2 = g;
               do {
@@ -6184,12 +6184,12 @@
         } while (1);
       }
       function Jk() {
-        var a = mk2.current;
-        mk2.current = Rh;
+        var a = mk3.current;
+        mk3.current = Rh;
         return null === a ? Rh : a;
       }
       function tj() {
-        if (0 === T || 3 === T || 2 === T) T = 4;
+        if (0 === T2 || 3 === T2 || 2 === T2) T2 = 4;
         null === Q2 || 0 === (rh & 268435455) && 0 === (qk & 268435455) || Ck(Q2, Z2);
       }
       function Ik(a, b) {
@@ -6207,11 +6207,11 @@
         while (1);
         $g();
         K2 = c;
-        mk2.current = d;
+        mk3.current = d;
         if (null !== Y) throw Error(p(261));
         Q2 = null;
         Z2 = 0;
-        return T;
+        return T2;
       }
       function Tk() {
         for (; null !== Y; ) Uk(Y);
@@ -6244,7 +6244,7 @@
             }
             if (null !== a) a.flags |= 32768, a.subtreeFlags = 0, a.deletions = null;
             else {
-              T = 6;
+              T2 = 6;
               Y = null;
               return;
             }
@@ -6256,14 +6256,14 @@
           }
           Y = b = a;
         } while (null !== b);
-        0 === T && (T = 5);
+        0 === T2 && (T2 = 5);
       }
       function Pk(a, b, c) {
-        var d = C, e2 = ok.transition;
+        var d = C, e2 = ok2.transition;
         try {
-          ok.transition = null, C = 1, Wk(a, b, c, d);
+          ok2.transition = null, C = 1, Wk(a, b, c, d);
         } finally {
-          ok.transition = e2, C = d;
+          ok2.transition = e2, C = d;
         }
         return null;
       }
@@ -6289,8 +6289,8 @@
         }));
         f2 = 0 !== (c.flags & 15990);
         if (0 !== (c.subtreeFlags & 15990) || f2) {
-          f2 = ok.transition;
-          ok.transition = null;
+          f2 = ok2.transition;
+          ok2.transition = null;
           var g = C;
           C = 1;
           var h2 = K2;
@@ -6306,7 +6306,7 @@
           dc2();
           K2 = h2;
           C = g;
-          ok.transition = f2;
+          ok2.transition = f2;
         } else a.current = c;
         vk && (vk = false, wk = a, xk = e2);
         f2 = a.pendingLanes;
@@ -6323,9 +6323,9 @@
       }
       function Hk() {
         if (null !== wk) {
-          var a = Dc2(xk), b = ok.transition, c = C;
+          var a = Dc2(xk), b = ok2.transition, c = C;
           try {
-            ok.transition = null;
+            ok2.transition = null;
             C = 16 > a ? 16 : a;
             if (null === wk) var d = false;
             else {
@@ -6442,7 +6442,7 @@
             }
             return d;
           } finally {
-            C = c, ok.transition = b;
+            C = c, ok2.transition = b;
           }
         }
         return false;
@@ -6479,7 +6479,7 @@
         null !== d && d.delete(b);
         b = R4();
         a.pingedLanes |= a.suspendedLanes & c;
-        Q2 === a && (Z2 & c) === c && (4 === T || 3 === T && (Z2 & 130023424) === Z2 && 500 > B2() - fk ? Kk(a, 0) : rk |= c);
+        Q2 === a && (Z2 & c) === c && (4 === T2 || 3 === T2 && (Z2 & 130023424) === Z2 && 500 > B2() - fk ? Kk(a, 0) : rk |= c);
         Dk(a, b);
       }
       function Yk(a, b) {
@@ -7395,8 +7395,8 @@
         }
         y === "[" ? c++ : y === "]" && c--;
       }
-      let h2 = d.length === 0 ? i : i.substring(u), S3 = h2.startsWith("!"), v = S3 ? h2.substring(1) : h2, g = m && m > u ? m - u : void 0;
-      return { modifiers: d, hasImportantModifier: S3, baseClassName: v, maybePostfixModifierPosition: g };
+      let h2 = d.length === 0 ? i : i.substring(u), S4 = h2.startsWith("!"), v = S4 ? h2.substring(1) : h2, g = m && m > u ? m - u : void 0;
+      return { modifiers: d, hasImportantModifier: S4, baseClassName: v, maybePostfixModifierPosition: g };
     };
     return r ? (i) => r({ className: i, parseClassName: a }) : a;
   };
@@ -7412,7 +7412,7 @@
   var Ee = (e2, t) => {
     let { parseClassName: r, getClassGroupId: o, getConflictingClassGroupIds: s } = t, n = [], a = e2.trim().split(Ie), i = "";
     for (let d = a.length - 1; d >= 0; d -= 1) {
-      let c = a[d], { modifiers: u, hasImportantModifier: m, baseClassName: h2, maybePostfixModifierPosition: S3 } = r(c), v = !!S3, g = o(v ? h2.substring(0, S3) : h2);
+      let c = a[d], { modifiers: u, hasImportantModifier: m, baseClassName: h2, maybePostfixModifierPosition: S4 } = r(c), v = !!S4, g = o(v ? h2.substring(0, S4) : h2);
       if (!g) {
         if (!v) {
           i = c + (i.length > 0 ? " " + i : i);
@@ -7427,9 +7427,9 @@
       let p = Ne(u).join(":"), y = m ? p + "!" : p, w2 = y + g;
       if (n.includes(w2)) continue;
       n.push(w2);
-      let T = s(g, v);
-      for (let A2 = 0; A2 < T.length; ++A2) {
-        let V2 = T[A2];
+      let T2 = s(g, v);
+      for (let A2 = 0; A2 < T2.length; ++A2) {
+        let V2 = T2[A2];
         n.push(y + V2);
       }
       i = c + (i.length > 0 ? " " + i : i);
@@ -7499,8 +7499,8 @@
   var Je = (e2) => He.test(e2);
   var Qe = (e2) => $e.test(e2);
   var se = () => {
-    let e2 = f("colors"), t = f("spacing"), r = f("blur"), o = f("brightness"), s = f("borderColor"), n = f("borderRadius"), a = f("borderSpacing"), i = f("borderWidth"), d = f("contrast"), c = f("grayscale"), u = f("hueRotate"), m = f("invert"), h2 = f("gap"), S3 = f("gradientColorStops"), v = f("gradientColorStopPositions"), g = f("inset"), p = f("margin"), y = f("opacity"), w2 = f("padding"), T = f("saturate"), A2 = f("scale"), V2 = f("sepia"), K2 = f("skew"), Z2 = f("space"), q3 = f("translate"), H2 = () => ["auto", "contain", "none"], $ = () => ["auto", "hidden", "clip", "visible", "scroll"], D2 = () => ["auto", l, t], b = () => [l, t], Y = () => ["", k, R], G10 = () => ["auto", P, l], J2 = () => ["bottom", "center", "left", "left-bottom", "left-top", "right", "right-bottom", "right-top", "top"], j = () => ["solid", "dashed", "dotted", "double", "none"], Q2 = () => ["normal", "multiply", "screen", "overlay", "darken", "lighten", "color-dodge", "color-burn", "hard-light", "soft-light", "difference", "exclusion", "hue", "saturation", "color", "luminosity"], F10 = () => ["start", "end", "center", "between", "around", "evenly", "stretch"], _2 = () => ["", "0", l], ee2 = () => ["auto", "avoid", "all", "avoid-page", "page", "left", "right", "column"], C = () => [P, l];
-    return { cacheSize: 500, separator: ":", theme: { colors: [B], spacing: [k, R], blur: ["none", "", z, l], brightness: C(), borderColor: [e2], borderRadius: ["none", "", "full", z, l], borderSpacing: b(), borderWidth: Y(), contrast: C(), grayscale: _2(), hueRotate: C(), invert: _2(), gap: b(), gradientColorStops: [e2], gradientColorStopPositions: [De, R], inset: D2(), margin: D2(), opacity: C(), padding: b(), saturate: C(), scale: C(), sepia: _2(), skew: C(), space: b(), translate: b() }, classGroups: { aspect: [{ aspect: ["auto", "square", "video", l] }], container: ["container"], columns: [{ columns: [z] }], "break-after": [{ "break-after": ee2() }], "break-before": [{ "break-before": ee2() }], "break-inside": [{ "break-inside": ["auto", "avoid", "avoid-page", "avoid-column"] }], "box-decoration": [{ "box-decoration": ["slice", "clone"] }], box: [{ box: ["border", "content"] }], display: ["block", "inline-block", "inline", "flex", "inline-flex", "table", "inline-table", "table-caption", "table-cell", "table-column", "table-column-group", "table-footer-group", "table-header-group", "table-row-group", "table-row", "flow-root", "grid", "inline-grid", "contents", "list-item", "hidden"], float: [{ float: ["right", "left", "none", "start", "end"] }], clear: [{ clear: ["left", "right", "both", "none", "start", "end"] }], isolation: ["isolate", "isolation-auto"], "object-fit": [{ object: ["contain", "cover", "fill", "none", "scale-down"] }], "object-position": [{ object: [...J2(), l] }], overflow: [{ overflow: $() }], "overflow-x": [{ "overflow-x": $() }], "overflow-y": [{ "overflow-y": $() }], overscroll: [{ overscroll: H2() }], "overscroll-x": [{ "overscroll-x": H2() }], "overscroll-y": [{ "overscroll-y": H2() }], position: ["static", "fixed", "absolute", "relative", "sticky"], inset: [{ inset: [g] }], "inset-x": [{ "inset-x": [g] }], "inset-y": [{ "inset-y": [g] }], start: [{ start: [g] }], end: [{ end: [g] }], top: [{ top: [g] }], right: [{ right: [g] }], bottom: [{ bottom: [g] }], left: [{ left: [g] }], visibility: ["visible", "invisible", "collapse"], z: [{ z: ["auto", N, l] }], basis: [{ basis: D2() }], "flex-direction": [{ flex: ["row", "row-reverse", "col", "col-reverse"] }], "flex-wrap": [{ flex: ["wrap", "wrap-reverse", "nowrap"] }], flex: [{ flex: ["1", "auto", "initial", "none", l] }], grow: [{ grow: _2() }], shrink: [{ shrink: _2() }], order: [{ order: ["first", "last", "none", N, l] }], "grid-cols": [{ "grid-cols": [B] }], "col-start-end": [{ col: ["auto", { span: ["full", N, l] }, l] }], "col-start": [{ "col-start": G10() }], "col-end": [{ "col-end": G10() }], "grid-rows": [{ "grid-rows": [B] }], "row-start-end": [{ row: ["auto", { span: [N, l] }, l] }], "row-start": [{ "row-start": G10() }], "row-end": [{ "row-end": G10() }], "grid-flow": [{ "grid-flow": ["row", "col", "dense", "row-dense", "col-dense"] }], "auto-cols": [{ "auto-cols": ["auto", "min", "max", "fr", l] }], "auto-rows": [{ "auto-rows": ["auto", "min", "max", "fr", l] }], gap: [{ gap: [h2] }], "gap-x": [{ "gap-x": [h2] }], "gap-y": [{ "gap-y": [h2] }], "justify-content": [{ justify: ["normal", ...F10()] }], "justify-items": [{ "justify-items": ["start", "end", "center", "stretch"] }], "justify-self": [{ "justify-self": ["auto", "start", "end", "center", "stretch"] }], "align-content": [{ content: ["normal", ...F10(), "baseline"] }], "align-items": [{ items: ["start", "end", "center", "baseline", "stretch"] }], "align-self": [{ self: ["auto", "start", "end", "center", "stretch", "baseline"] }], "place-content": [{ "place-content": [...F10(), "baseline"] }], "place-items": [{ "place-items": ["start", "end", "center", "baseline", "stretch"] }], "place-self": [{ "place-self": ["auto", "start", "end", "center", "stretch"] }], p: [{ p: [w2] }], px: [{ px: [w2] }], py: [{ py: [w2] }], ps: [{ ps: [w2] }], pe: [{ pe: [w2] }], pt: [{ pt: [w2] }], pr: [{ pr: [w2] }], pb: [{ pb: [w2] }], pl: [{ pl: [w2] }], m: [{ m: [p] }], mx: [{ mx: [p] }], my: [{ my: [p] }], ms: [{ ms: [p] }], me: [{ me: [p] }], mt: [{ mt: [p] }], mr: [{ mr: [p] }], mb: [{ mb: [p] }], ml: [{ ml: [p] }], "space-x": [{ "space-x": [Z2] }], "space-x-reverse": ["space-x-reverse"], "space-y": [{ "space-y": [Z2] }], "space-y-reverse": ["space-y-reverse"], w: [{ w: ["auto", "min", "max", "fit", "svw", "lvw", "dvw", l, t] }], "min-w": [{ "min-w": [l, t, "min", "max", "fit"] }], "max-w": [{ "max-w": [l, t, "none", "full", "min", "max", "fit", "prose", { screen: [z] }, z] }], h: [{ h: [l, t, "auto", "min", "max", "fit", "svh", "lvh", "dvh"] }], "min-h": [{ "min-h": [l, t, "min", "max", "fit", "svh", "lvh", "dvh"] }], "max-h": [{ "max-h": [l, t, "min", "max", "fit", "svh", "lvh", "dvh"] }], size: [{ size: [l, t, "auto", "min", "max", "fit"] }], "font-size": [{ text: ["base", z, R] }], "font-smoothing": ["antialiased", "subpixel-antialiased"], "font-style": ["italic", "not-italic"], "font-weight": [{ font: ["thin", "extralight", "light", "normal", "medium", "semibold", "bold", "extrabold", "black", U] }], "font-family": [{ font: [B] }], "fvn-normal": ["normal-nums"], "fvn-ordinal": ["ordinal"], "fvn-slashed-zero": ["slashed-zero"], "fvn-figure": ["lining-nums", "oldstyle-nums"], "fvn-spacing": ["proportional-nums", "tabular-nums"], "fvn-fraction": ["diagonal-fractions", "stacked-fractions"], tracking: [{ tracking: ["tighter", "tight", "normal", "wide", "wider", "widest", l] }], "line-clamp": [{ "line-clamp": ["none", P, U] }], leading: [{ leading: ["none", "tight", "snug", "normal", "relaxed", "loose", k, l] }], "list-image": [{ "list-image": ["none", l] }], "list-style-type": [{ list: ["none", "disc", "decimal", l] }], "list-style-position": [{ list: ["inside", "outside"] }], "placeholder-color": [{ placeholder: [e2] }], "placeholder-opacity": [{ "placeholder-opacity": [y] }], "text-alignment": [{ text: ["left", "center", "right", "justify", "start", "end"] }], "text-color": [{ text: [e2] }], "text-opacity": [{ "text-opacity": [y] }], "text-decoration": ["underline", "overline", "line-through", "no-underline"], "text-decoration-style": [{ decoration: [...j(), "wavy"] }], "text-decoration-thickness": [{ decoration: ["auto", "from-font", k, R] }], "underline-offset": [{ "underline-offset": ["auto", k, l] }], "text-decoration-color": [{ decoration: [e2] }], "text-transform": ["uppercase", "lowercase", "capitalize", "normal-case"], "text-overflow": ["truncate", "text-ellipsis", "text-clip"], "text-wrap": [{ text: ["wrap", "nowrap", "balance", "pretty"] }], indent: [{ indent: b() }], "vertical-align": [{ align: ["baseline", "top", "middle", "bottom", "text-top", "text-bottom", "sub", "super", l] }], whitespace: [{ whitespace: ["normal", "nowrap", "pre", "pre-line", "pre-wrap", "break-spaces"] }], break: [{ break: ["normal", "words", "all", "keep"] }], hyphens: [{ hyphens: ["none", "manual", "auto"] }], content: [{ content: ["none", l] }], "bg-attachment": [{ bg: ["fixed", "local", "scroll"] }], "bg-clip": [{ "bg-clip": ["border", "padding", "content", "text"] }], "bg-opacity": [{ "bg-opacity": [y] }], "bg-origin": [{ "bg-origin": ["border", "padding", "content"] }], "bg-position": [{ bg: [...J2(), Xe] }], "bg-repeat": [{ bg: ["no-repeat", { repeat: ["", "x", "y", "round", "space"] }] }], "bg-size": [{ bg: ["auto", "cover", "contain", Ue] }], "bg-image": [{ bg: ["none", { "gradient-to": ["t", "tr", "r", "br", "b", "bl", "l", "tl"] }, Ze] }], "bg-color": [{ bg: [e2] }], "gradient-from-pos": [{ from: [v] }], "gradient-via-pos": [{ via: [v] }], "gradient-to-pos": [{ to: [v] }], "gradient-from": [{ from: [S3] }], "gradient-via": [{ via: [S3] }], "gradient-to": [{ to: [S3] }], rounded: [{ rounded: [n] }], "rounded-s": [{ "rounded-s": [n] }], "rounded-e": [{ "rounded-e": [n] }], "rounded-t": [{ "rounded-t": [n] }], "rounded-r": [{ "rounded-r": [n] }], "rounded-b": [{ "rounded-b": [n] }], "rounded-l": [{ "rounded-l": [n] }], "rounded-ss": [{ "rounded-ss": [n] }], "rounded-se": [{ "rounded-se": [n] }], "rounded-ee": [{ "rounded-ee": [n] }], "rounded-es": [{ "rounded-es": [n] }], "rounded-tl": [{ "rounded-tl": [n] }], "rounded-tr": [{ "rounded-tr": [n] }], "rounded-br": [{ "rounded-br": [n] }], "rounded-bl": [{ "rounded-bl": [n] }], "border-w": [{ border: [i] }], "border-w-x": [{ "border-x": [i] }], "border-w-y": [{ "border-y": [i] }], "border-w-s": [{ "border-s": [i] }], "border-w-e": [{ "border-e": [i] }], "border-w-t": [{ "border-t": [i] }], "border-w-r": [{ "border-r": [i] }], "border-w-b": [{ "border-b": [i] }], "border-w-l": [{ "border-l": [i] }], "border-opacity": [{ "border-opacity": [y] }], "border-style": [{ border: [...j(), "hidden"] }], "divide-x": [{ "divide-x": [i] }], "divide-x-reverse": ["divide-x-reverse"], "divide-y": [{ "divide-y": [i] }], "divide-y-reverse": ["divide-y-reverse"], "divide-opacity": [{ "divide-opacity": [y] }], "divide-style": [{ divide: j() }], "border-color": [{ border: [s] }], "border-color-x": [{ "border-x": [s] }], "border-color-y": [{ "border-y": [s] }], "border-color-s": [{ "border-s": [s] }], "border-color-e": [{ "border-e": [s] }], "border-color-t": [{ "border-t": [s] }], "border-color-r": [{ "border-r": [s] }], "border-color-b": [{ "border-b": [s] }], "border-color-l": [{ "border-l": [s] }], "divide-color": [{ divide: [s] }], "outline-style": [{ outline: ["", ...j()] }], "outline-offset": [{ "outline-offset": [k, l] }], "outline-w": [{ outline: [k, R] }], "outline-color": [{ outline: [e2] }], "ring-w": [{ ring: Y() }], "ring-w-inset": ["ring-inset"], "ring-color": [{ ring: [e2] }], "ring-opacity": [{ "ring-opacity": [y] }], "ring-offset-w": [{ "ring-offset": [k, R] }], "ring-offset-color": [{ "ring-offset": [e2] }], shadow: [{ shadow: ["", "inner", "none", z, qe] }], "shadow-color": [{ shadow: [B] }], opacity: [{ opacity: [y] }], "mix-blend": [{ "mix-blend": [...Q2(), "plus-lighter", "plus-darker"] }], "bg-blend": [{ "bg-blend": Q2() }], filter: [{ filter: ["", "none"] }], blur: [{ blur: [r] }], brightness: [{ brightness: [o] }], contrast: [{ contrast: [d] }], "drop-shadow": [{ "drop-shadow": ["", "none", z, l] }], grayscale: [{ grayscale: [c] }], "hue-rotate": [{ "hue-rotate": [u] }], invert: [{ invert: [m] }], saturate: [{ saturate: [T] }], sepia: [{ sepia: [V2] }], "backdrop-filter": [{ "backdrop-filter": ["", "none"] }], "backdrop-blur": [{ "backdrop-blur": [r] }], "backdrop-brightness": [{ "backdrop-brightness": [o] }], "backdrop-contrast": [{ "backdrop-contrast": [d] }], "backdrop-grayscale": [{ "backdrop-grayscale": [c] }], "backdrop-hue-rotate": [{ "backdrop-hue-rotate": [u] }], "backdrop-invert": [{ "backdrop-invert": [m] }], "backdrop-opacity": [{ "backdrop-opacity": [y] }], "backdrop-saturate": [{ "backdrop-saturate": [T] }], "backdrop-sepia": [{ "backdrop-sepia": [V2] }], "border-collapse": [{ border: ["collapse", "separate"] }], "border-spacing": [{ "border-spacing": [a] }], "border-spacing-x": [{ "border-spacing-x": [a] }], "border-spacing-y": [{ "border-spacing-y": [a] }], "table-layout": [{ table: ["auto", "fixed"] }], caption: [{ caption: ["top", "bottom"] }], transition: [{ transition: ["none", "all", "", "colors", "opacity", "shadow", "transform", l] }], duration: [{ duration: C() }], ease: [{ ease: ["linear", "in", "out", "in-out", l] }], delay: [{ delay: C() }], animate: [{ animate: ["none", "spin", "ping", "pulse", "bounce", l] }], transform: [{ transform: ["", "gpu", "none"] }], scale: [{ scale: [A2] }], "scale-x": [{ "scale-x": [A2] }], "scale-y": [{ "scale-y": [A2] }], rotate: [{ rotate: [N, l] }], "translate-x": [{ "translate-x": [q3] }], "translate-y": [{ "translate-y": [q3] }], "skew-x": [{ "skew-x": [K2] }], "skew-y": [{ "skew-y": [K2] }], "transform-origin": [{ origin: ["center", "top", "top-right", "right", "bottom-right", "bottom", "bottom-left", "left", "top-left", l] }], accent: [{ accent: ["auto", e2] }], appearance: [{ appearance: ["none", "auto"] }], cursor: [{ cursor: ["auto", "default", "pointer", "wait", "text", "move", "help", "not-allowed", "none", "context-menu", "progress", "cell", "crosshair", "vertical-text", "alias", "copy", "no-drop", "grab", "grabbing", "all-scroll", "col-resize", "row-resize", "n-resize", "e-resize", "s-resize", "w-resize", "ne-resize", "nw-resize", "se-resize", "sw-resize", "ew-resize", "ns-resize", "nesw-resize", "nwse-resize", "zoom-in", "zoom-out", l] }], "caret-color": [{ caret: [e2] }], "pointer-events": [{ "pointer-events": ["none", "auto"] }], resize: [{ resize: ["none", "y", "x", ""] }], "scroll-behavior": [{ scroll: ["auto", "smooth"] }], "scroll-m": [{ "scroll-m": b() }], "scroll-mx": [{ "scroll-mx": b() }], "scroll-my": [{ "scroll-my": b() }], "scroll-ms": [{ "scroll-ms": b() }], "scroll-me": [{ "scroll-me": b() }], "scroll-mt": [{ "scroll-mt": b() }], "scroll-mr": [{ "scroll-mr": b() }], "scroll-mb": [{ "scroll-mb": b() }], "scroll-ml": [{ "scroll-ml": b() }], "scroll-p": [{ "scroll-p": b() }], "scroll-px": [{ "scroll-px": b() }], "scroll-py": [{ "scroll-py": b() }], "scroll-ps": [{ "scroll-ps": b() }], "scroll-pe": [{ "scroll-pe": b() }], "scroll-pt": [{ "scroll-pt": b() }], "scroll-pr": [{ "scroll-pr": b() }], "scroll-pb": [{ "scroll-pb": b() }], "scroll-pl": [{ "scroll-pl": b() }], "snap-align": [{ snap: ["start", "end", "center", "align-none"] }], "snap-stop": [{ snap: ["normal", "always"] }], "snap-type": [{ snap: ["none", "x", "y", "both"] }], "snap-strictness": [{ snap: ["mandatory", "proximity"] }], touch: [{ touch: ["auto", "none", "manipulation"] }], "touch-x": [{ "touch-pan": ["x", "left", "right"] }], "touch-y": [{ "touch-pan": ["y", "up", "down"] }], "touch-pz": ["touch-pinch-zoom"], select: [{ select: ["none", "text", "all", "auto"] }], "will-change": [{ "will-change": ["auto", "scroll", "contents", "transform", l] }], fill: [{ fill: [e2, "none"] }], "stroke-w": [{ stroke: [k, R, U] }], stroke: [{ stroke: [e2, "none"] }], sr: ["sr-only", "not-sr-only"], "forced-color-adjust": [{ "forced-color-adjust": ["auto", "none"] }] }, conflictingClassGroups: { overflow: ["overflow-x", "overflow-y"], overscroll: ["overscroll-x", "overscroll-y"], inset: ["inset-x", "inset-y", "start", "end", "top", "right", "bottom", "left"], "inset-x": ["right", "left"], "inset-y": ["top", "bottom"], flex: ["basis", "grow", "shrink"], gap: ["gap-x", "gap-y"], p: ["px", "py", "ps", "pe", "pt", "pr", "pb", "pl"], px: ["pr", "pl"], py: ["pt", "pb"], m: ["mx", "my", "ms", "me", "mt", "mr", "mb", "ml"], mx: ["mr", "ml"], my: ["mt", "mb"], size: ["w", "h"], "font-size": ["leading"], "fvn-normal": ["fvn-ordinal", "fvn-slashed-zero", "fvn-figure", "fvn-spacing", "fvn-fraction"], "fvn-ordinal": ["fvn-normal"], "fvn-slashed-zero": ["fvn-normal"], "fvn-figure": ["fvn-normal"], "fvn-spacing": ["fvn-normal"], "fvn-fraction": ["fvn-normal"], "line-clamp": ["display", "overflow"], rounded: ["rounded-s", "rounded-e", "rounded-t", "rounded-r", "rounded-b", "rounded-l", "rounded-ss", "rounded-se", "rounded-ee", "rounded-es", "rounded-tl", "rounded-tr", "rounded-br", "rounded-bl"], "rounded-s": ["rounded-ss", "rounded-es"], "rounded-e": ["rounded-se", "rounded-ee"], "rounded-t": ["rounded-tl", "rounded-tr"], "rounded-r": ["rounded-tr", "rounded-br"], "rounded-b": ["rounded-br", "rounded-bl"], "rounded-l": ["rounded-tl", "rounded-bl"], "border-spacing": ["border-spacing-x", "border-spacing-y"], "border-w": ["border-w-s", "border-w-e", "border-w-t", "border-w-r", "border-w-b", "border-w-l"], "border-w-x": ["border-w-r", "border-w-l"], "border-w-y": ["border-w-t", "border-w-b"], "border-color": ["border-color-s", "border-color-e", "border-color-t", "border-color-r", "border-color-b", "border-color-l"], "border-color-x": ["border-color-r", "border-color-l"], "border-color-y": ["border-color-t", "border-color-b"], "scroll-m": ["scroll-mx", "scroll-my", "scroll-ms", "scroll-me", "scroll-mt", "scroll-mr", "scroll-mb", "scroll-ml"], "scroll-mx": ["scroll-mr", "scroll-ml"], "scroll-my": ["scroll-mt", "scroll-mb"], "scroll-p": ["scroll-px", "scroll-py", "scroll-ps", "scroll-pe", "scroll-pt", "scroll-pr", "scroll-pb", "scroll-pl"], "scroll-px": ["scroll-pr", "scroll-pl"], "scroll-py": ["scroll-pt", "scroll-pb"], touch: ["touch-x", "touch-y", "touch-pz"], "touch-x": ["touch"], "touch-y": ["touch"], "touch-pz": ["touch"] }, conflictingClassGroupModifiers: { "font-size": ["leading"] } };
+    let e2 = f("colors"), t = f("spacing"), r = f("blur"), o = f("brightness"), s = f("borderColor"), n = f("borderRadius"), a = f("borderSpacing"), i = f("borderWidth"), d = f("contrast"), c = f("grayscale"), u = f("hueRotate"), m = f("invert"), h2 = f("gap"), S4 = f("gradientColorStops"), v = f("gradientColorStopPositions"), g = f("inset"), p = f("margin"), y = f("opacity"), w2 = f("padding"), T2 = f("saturate"), A2 = f("scale"), V2 = f("sepia"), K2 = f("skew"), Z2 = f("space"), q3 = f("translate"), H2 = () => ["auto", "contain", "none"], $ = () => ["auto", "hidden", "clip", "visible", "scroll"], D2 = () => ["auto", l, t], b = () => [l, t], Y = () => ["", k, R], G10 = () => ["auto", P, l], J2 = () => ["bottom", "center", "left", "left-bottom", "left-top", "right", "right-bottom", "right-top", "top"], j = () => ["solid", "dashed", "dotted", "double", "none"], Q2 = () => ["normal", "multiply", "screen", "overlay", "darken", "lighten", "color-dodge", "color-burn", "hard-light", "soft-light", "difference", "exclusion", "hue", "saturation", "color", "luminosity"], F10 = () => ["start", "end", "center", "between", "around", "evenly", "stretch"], _2 = () => ["", "0", l], ee2 = () => ["auto", "avoid", "all", "avoid-page", "page", "left", "right", "column"], C = () => [P, l];
+    return { cacheSize: 500, separator: ":", theme: { colors: [B], spacing: [k, R], blur: ["none", "", z, l], brightness: C(), borderColor: [e2], borderRadius: ["none", "", "full", z, l], borderSpacing: b(), borderWidth: Y(), contrast: C(), grayscale: _2(), hueRotate: C(), invert: _2(), gap: b(), gradientColorStops: [e2], gradientColorStopPositions: [De, R], inset: D2(), margin: D2(), opacity: C(), padding: b(), saturate: C(), scale: C(), sepia: _2(), skew: C(), space: b(), translate: b() }, classGroups: { aspect: [{ aspect: ["auto", "square", "video", l] }], container: ["container"], columns: [{ columns: [z] }], "break-after": [{ "break-after": ee2() }], "break-before": [{ "break-before": ee2() }], "break-inside": [{ "break-inside": ["auto", "avoid", "avoid-page", "avoid-column"] }], "box-decoration": [{ "box-decoration": ["slice", "clone"] }], box: [{ box: ["border", "content"] }], display: ["block", "inline-block", "inline", "flex", "inline-flex", "table", "inline-table", "table-caption", "table-cell", "table-column", "table-column-group", "table-footer-group", "table-header-group", "table-row-group", "table-row", "flow-root", "grid", "inline-grid", "contents", "list-item", "hidden"], float: [{ float: ["right", "left", "none", "start", "end"] }], clear: [{ clear: ["left", "right", "both", "none", "start", "end"] }], isolation: ["isolate", "isolation-auto"], "object-fit": [{ object: ["contain", "cover", "fill", "none", "scale-down"] }], "object-position": [{ object: [...J2(), l] }], overflow: [{ overflow: $() }], "overflow-x": [{ "overflow-x": $() }], "overflow-y": [{ "overflow-y": $() }], overscroll: [{ overscroll: H2() }], "overscroll-x": [{ "overscroll-x": H2() }], "overscroll-y": [{ "overscroll-y": H2() }], position: ["static", "fixed", "absolute", "relative", "sticky"], inset: [{ inset: [g] }], "inset-x": [{ "inset-x": [g] }], "inset-y": [{ "inset-y": [g] }], start: [{ start: [g] }], end: [{ end: [g] }], top: [{ top: [g] }], right: [{ right: [g] }], bottom: [{ bottom: [g] }], left: [{ left: [g] }], visibility: ["visible", "invisible", "collapse"], z: [{ z: ["auto", N, l] }], basis: [{ basis: D2() }], "flex-direction": [{ flex: ["row", "row-reverse", "col", "col-reverse"] }], "flex-wrap": [{ flex: ["wrap", "wrap-reverse", "nowrap"] }], flex: [{ flex: ["1", "auto", "initial", "none", l] }], grow: [{ grow: _2() }], shrink: [{ shrink: _2() }], order: [{ order: ["first", "last", "none", N, l] }], "grid-cols": [{ "grid-cols": [B] }], "col-start-end": [{ col: ["auto", { span: ["full", N, l] }, l] }], "col-start": [{ "col-start": G10() }], "col-end": [{ "col-end": G10() }], "grid-rows": [{ "grid-rows": [B] }], "row-start-end": [{ row: ["auto", { span: [N, l] }, l] }], "row-start": [{ "row-start": G10() }], "row-end": [{ "row-end": G10() }], "grid-flow": [{ "grid-flow": ["row", "col", "dense", "row-dense", "col-dense"] }], "auto-cols": [{ "auto-cols": ["auto", "min", "max", "fr", l] }], "auto-rows": [{ "auto-rows": ["auto", "min", "max", "fr", l] }], gap: [{ gap: [h2] }], "gap-x": [{ "gap-x": [h2] }], "gap-y": [{ "gap-y": [h2] }], "justify-content": [{ justify: ["normal", ...F10()] }], "justify-items": [{ "justify-items": ["start", "end", "center", "stretch"] }], "justify-self": [{ "justify-self": ["auto", "start", "end", "center", "stretch"] }], "align-content": [{ content: ["normal", ...F10(), "baseline"] }], "align-items": [{ items: ["start", "end", "center", "baseline", "stretch"] }], "align-self": [{ self: ["auto", "start", "end", "center", "stretch", "baseline"] }], "place-content": [{ "place-content": [...F10(), "baseline"] }], "place-items": [{ "place-items": ["start", "end", "center", "baseline", "stretch"] }], "place-self": [{ "place-self": ["auto", "start", "end", "center", "stretch"] }], p: [{ p: [w2] }], px: [{ px: [w2] }], py: [{ py: [w2] }], ps: [{ ps: [w2] }], pe: [{ pe: [w2] }], pt: [{ pt: [w2] }], pr: [{ pr: [w2] }], pb: [{ pb: [w2] }], pl: [{ pl: [w2] }], m: [{ m: [p] }], mx: [{ mx: [p] }], my: [{ my: [p] }], ms: [{ ms: [p] }], me: [{ me: [p] }], mt: [{ mt: [p] }], mr: [{ mr: [p] }], mb: [{ mb: [p] }], ml: [{ ml: [p] }], "space-x": [{ "space-x": [Z2] }], "space-x-reverse": ["space-x-reverse"], "space-y": [{ "space-y": [Z2] }], "space-y-reverse": ["space-y-reverse"], w: [{ w: ["auto", "min", "max", "fit", "svw", "lvw", "dvw", l, t] }], "min-w": [{ "min-w": [l, t, "min", "max", "fit"] }], "max-w": [{ "max-w": [l, t, "none", "full", "min", "max", "fit", "prose", { screen: [z] }, z] }], h: [{ h: [l, t, "auto", "min", "max", "fit", "svh", "lvh", "dvh"] }], "min-h": [{ "min-h": [l, t, "min", "max", "fit", "svh", "lvh", "dvh"] }], "max-h": [{ "max-h": [l, t, "min", "max", "fit", "svh", "lvh", "dvh"] }], size: [{ size: [l, t, "auto", "min", "max", "fit"] }], "font-size": [{ text: ["base", z, R] }], "font-smoothing": ["antialiased", "subpixel-antialiased"], "font-style": ["italic", "not-italic"], "font-weight": [{ font: ["thin", "extralight", "light", "normal", "medium", "semibold", "bold", "extrabold", "black", U] }], "font-family": [{ font: [B] }], "fvn-normal": ["normal-nums"], "fvn-ordinal": ["ordinal"], "fvn-slashed-zero": ["slashed-zero"], "fvn-figure": ["lining-nums", "oldstyle-nums"], "fvn-spacing": ["proportional-nums", "tabular-nums"], "fvn-fraction": ["diagonal-fractions", "stacked-fractions"], tracking: [{ tracking: ["tighter", "tight", "normal", "wide", "wider", "widest", l] }], "line-clamp": [{ "line-clamp": ["none", P, U] }], leading: [{ leading: ["none", "tight", "snug", "normal", "relaxed", "loose", k, l] }], "list-image": [{ "list-image": ["none", l] }], "list-style-type": [{ list: ["none", "disc", "decimal", l] }], "list-style-position": [{ list: ["inside", "outside"] }], "placeholder-color": [{ placeholder: [e2] }], "placeholder-opacity": [{ "placeholder-opacity": [y] }], "text-alignment": [{ text: ["left", "center", "right", "justify", "start", "end"] }], "text-color": [{ text: [e2] }], "text-opacity": [{ "text-opacity": [y] }], "text-decoration": ["underline", "overline", "line-through", "no-underline"], "text-decoration-style": [{ decoration: [...j(), "wavy"] }], "text-decoration-thickness": [{ decoration: ["auto", "from-font", k, R] }], "underline-offset": [{ "underline-offset": ["auto", k, l] }], "text-decoration-color": [{ decoration: [e2] }], "text-transform": ["uppercase", "lowercase", "capitalize", "normal-case"], "text-overflow": ["truncate", "text-ellipsis", "text-clip"], "text-wrap": [{ text: ["wrap", "nowrap", "balance", "pretty"] }], indent: [{ indent: b() }], "vertical-align": [{ align: ["baseline", "top", "middle", "bottom", "text-top", "text-bottom", "sub", "super", l] }], whitespace: [{ whitespace: ["normal", "nowrap", "pre", "pre-line", "pre-wrap", "break-spaces"] }], break: [{ break: ["normal", "words", "all", "keep"] }], hyphens: [{ hyphens: ["none", "manual", "auto"] }], content: [{ content: ["none", l] }], "bg-attachment": [{ bg: ["fixed", "local", "scroll"] }], "bg-clip": [{ "bg-clip": ["border", "padding", "content", "text"] }], "bg-opacity": [{ "bg-opacity": [y] }], "bg-origin": [{ "bg-origin": ["border", "padding", "content"] }], "bg-position": [{ bg: [...J2(), Xe] }], "bg-repeat": [{ bg: ["no-repeat", { repeat: ["", "x", "y", "round", "space"] }] }], "bg-size": [{ bg: ["auto", "cover", "contain", Ue] }], "bg-image": [{ bg: ["none", { "gradient-to": ["t", "tr", "r", "br", "b", "bl", "l", "tl"] }, Ze] }], "bg-color": [{ bg: [e2] }], "gradient-from-pos": [{ from: [v] }], "gradient-via-pos": [{ via: [v] }], "gradient-to-pos": [{ to: [v] }], "gradient-from": [{ from: [S4] }], "gradient-via": [{ via: [S4] }], "gradient-to": [{ to: [S4] }], rounded: [{ rounded: [n] }], "rounded-s": [{ "rounded-s": [n] }], "rounded-e": [{ "rounded-e": [n] }], "rounded-t": [{ "rounded-t": [n] }], "rounded-r": [{ "rounded-r": [n] }], "rounded-b": [{ "rounded-b": [n] }], "rounded-l": [{ "rounded-l": [n] }], "rounded-ss": [{ "rounded-ss": [n] }], "rounded-se": [{ "rounded-se": [n] }], "rounded-ee": [{ "rounded-ee": [n] }], "rounded-es": [{ "rounded-es": [n] }], "rounded-tl": [{ "rounded-tl": [n] }], "rounded-tr": [{ "rounded-tr": [n] }], "rounded-br": [{ "rounded-br": [n] }], "rounded-bl": [{ "rounded-bl": [n] }], "border-w": [{ border: [i] }], "border-w-x": [{ "border-x": [i] }], "border-w-y": [{ "border-y": [i] }], "border-w-s": [{ "border-s": [i] }], "border-w-e": [{ "border-e": [i] }], "border-w-t": [{ "border-t": [i] }], "border-w-r": [{ "border-r": [i] }], "border-w-b": [{ "border-b": [i] }], "border-w-l": [{ "border-l": [i] }], "border-opacity": [{ "border-opacity": [y] }], "border-style": [{ border: [...j(), "hidden"] }], "divide-x": [{ "divide-x": [i] }], "divide-x-reverse": ["divide-x-reverse"], "divide-y": [{ "divide-y": [i] }], "divide-y-reverse": ["divide-y-reverse"], "divide-opacity": [{ "divide-opacity": [y] }], "divide-style": [{ divide: j() }], "border-color": [{ border: [s] }], "border-color-x": [{ "border-x": [s] }], "border-color-y": [{ "border-y": [s] }], "border-color-s": [{ "border-s": [s] }], "border-color-e": [{ "border-e": [s] }], "border-color-t": [{ "border-t": [s] }], "border-color-r": [{ "border-r": [s] }], "border-color-b": [{ "border-b": [s] }], "border-color-l": [{ "border-l": [s] }], "divide-color": [{ divide: [s] }], "outline-style": [{ outline: ["", ...j()] }], "outline-offset": [{ "outline-offset": [k, l] }], "outline-w": [{ outline: [k, R] }], "outline-color": [{ outline: [e2] }], "ring-w": [{ ring: Y() }], "ring-w-inset": ["ring-inset"], "ring-color": [{ ring: [e2] }], "ring-opacity": [{ "ring-opacity": [y] }], "ring-offset-w": [{ "ring-offset": [k, R] }], "ring-offset-color": [{ "ring-offset": [e2] }], shadow: [{ shadow: ["", "inner", "none", z, qe] }], "shadow-color": [{ shadow: [B] }], opacity: [{ opacity: [y] }], "mix-blend": [{ "mix-blend": [...Q2(), "plus-lighter", "plus-darker"] }], "bg-blend": [{ "bg-blend": Q2() }], filter: [{ filter: ["", "none"] }], blur: [{ blur: [r] }], brightness: [{ brightness: [o] }], contrast: [{ contrast: [d] }], "drop-shadow": [{ "drop-shadow": ["", "none", z, l] }], grayscale: [{ grayscale: [c] }], "hue-rotate": [{ "hue-rotate": [u] }], invert: [{ invert: [m] }], saturate: [{ saturate: [T2] }], sepia: [{ sepia: [V2] }], "backdrop-filter": [{ "backdrop-filter": ["", "none"] }], "backdrop-blur": [{ "backdrop-blur": [r] }], "backdrop-brightness": [{ "backdrop-brightness": [o] }], "backdrop-contrast": [{ "backdrop-contrast": [d] }], "backdrop-grayscale": [{ "backdrop-grayscale": [c] }], "backdrop-hue-rotate": [{ "backdrop-hue-rotate": [u] }], "backdrop-invert": [{ "backdrop-invert": [m] }], "backdrop-opacity": [{ "backdrop-opacity": [y] }], "backdrop-saturate": [{ "backdrop-saturate": [T2] }], "backdrop-sepia": [{ "backdrop-sepia": [V2] }], "border-collapse": [{ border: ["collapse", "separate"] }], "border-spacing": [{ "border-spacing": [a] }], "border-spacing-x": [{ "border-spacing-x": [a] }], "border-spacing-y": [{ "border-spacing-y": [a] }], "table-layout": [{ table: ["auto", "fixed"] }], caption: [{ caption: ["top", "bottom"] }], transition: [{ transition: ["none", "all", "", "colors", "opacity", "shadow", "transform", l] }], duration: [{ duration: C() }], ease: [{ ease: ["linear", "in", "out", "in-out", l] }], delay: [{ delay: C() }], animate: [{ animate: ["none", "spin", "ping", "pulse", "bounce", l] }], transform: [{ transform: ["", "gpu", "none"] }], scale: [{ scale: [A2] }], "scale-x": [{ "scale-x": [A2] }], "scale-y": [{ "scale-y": [A2] }], rotate: [{ rotate: [N, l] }], "translate-x": [{ "translate-x": [q3] }], "translate-y": [{ "translate-y": [q3] }], "skew-x": [{ "skew-x": [K2] }], "skew-y": [{ "skew-y": [K2] }], "transform-origin": [{ origin: ["center", "top", "top-right", "right", "bottom-right", "bottom", "bottom-left", "left", "top-left", l] }], accent: [{ accent: ["auto", e2] }], appearance: [{ appearance: ["none", "auto"] }], cursor: [{ cursor: ["auto", "default", "pointer", "wait", "text", "move", "help", "not-allowed", "none", "context-menu", "progress", "cell", "crosshair", "vertical-text", "alias", "copy", "no-drop", "grab", "grabbing", "all-scroll", "col-resize", "row-resize", "n-resize", "e-resize", "s-resize", "w-resize", "ne-resize", "nw-resize", "se-resize", "sw-resize", "ew-resize", "ns-resize", "nesw-resize", "nwse-resize", "zoom-in", "zoom-out", l] }], "caret-color": [{ caret: [e2] }], "pointer-events": [{ "pointer-events": ["none", "auto"] }], resize: [{ resize: ["none", "y", "x", ""] }], "scroll-behavior": [{ scroll: ["auto", "smooth"] }], "scroll-m": [{ "scroll-m": b() }], "scroll-mx": [{ "scroll-mx": b() }], "scroll-my": [{ "scroll-my": b() }], "scroll-ms": [{ "scroll-ms": b() }], "scroll-me": [{ "scroll-me": b() }], "scroll-mt": [{ "scroll-mt": b() }], "scroll-mr": [{ "scroll-mr": b() }], "scroll-mb": [{ "scroll-mb": b() }], "scroll-ml": [{ "scroll-ml": b() }], "scroll-p": [{ "scroll-p": b() }], "scroll-px": [{ "scroll-px": b() }], "scroll-py": [{ "scroll-py": b() }], "scroll-ps": [{ "scroll-ps": b() }], "scroll-pe": [{ "scroll-pe": b() }], "scroll-pt": [{ "scroll-pt": b() }], "scroll-pr": [{ "scroll-pr": b() }], "scroll-pb": [{ "scroll-pb": b() }], "scroll-pl": [{ "scroll-pl": b() }], "snap-align": [{ snap: ["start", "end", "center", "align-none"] }], "snap-stop": [{ snap: ["normal", "always"] }], "snap-type": [{ snap: ["none", "x", "y", "both"] }], "snap-strictness": [{ snap: ["mandatory", "proximity"] }], touch: [{ touch: ["auto", "none", "manipulation"] }], "touch-x": [{ "touch-pan": ["x", "left", "right"] }], "touch-y": [{ "touch-pan": ["y", "up", "down"] }], "touch-pz": ["touch-pinch-zoom"], select: [{ select: ["none", "text", "all", "auto"] }], "will-change": [{ "will-change": ["auto", "scroll", "contents", "transform", l] }], fill: [{ fill: [e2, "none"] }], "stroke-w": [{ stroke: [k, R, U] }], stroke: [{ stroke: [e2, "none"] }], sr: ["sr-only", "not-sr-only"], "forced-color-adjust": [{ "forced-color-adjust": ["auto", "none"] }] }, conflictingClassGroups: { overflow: ["overflow-x", "overflow-y"], overscroll: ["overscroll-x", "overscroll-y"], inset: ["inset-x", "inset-y", "start", "end", "top", "right", "bottom", "left"], "inset-x": ["right", "left"], "inset-y": ["top", "bottom"], flex: ["basis", "grow", "shrink"], gap: ["gap-x", "gap-y"], p: ["px", "py", "ps", "pe", "pt", "pr", "pb", "pl"], px: ["pr", "pl"], py: ["pt", "pb"], m: ["mx", "my", "ms", "me", "mt", "mr", "mb", "ml"], mx: ["mr", "ml"], my: ["mt", "mb"], size: ["w", "h"], "font-size": ["leading"], "fvn-normal": ["fvn-ordinal", "fvn-slashed-zero", "fvn-figure", "fvn-spacing", "fvn-fraction"], "fvn-ordinal": ["fvn-normal"], "fvn-slashed-zero": ["fvn-normal"], "fvn-figure": ["fvn-normal"], "fvn-spacing": ["fvn-normal"], "fvn-fraction": ["fvn-normal"], "line-clamp": ["display", "overflow"], rounded: ["rounded-s", "rounded-e", "rounded-t", "rounded-r", "rounded-b", "rounded-l", "rounded-ss", "rounded-se", "rounded-ee", "rounded-es", "rounded-tl", "rounded-tr", "rounded-br", "rounded-bl"], "rounded-s": ["rounded-ss", "rounded-es"], "rounded-e": ["rounded-se", "rounded-ee"], "rounded-t": ["rounded-tl", "rounded-tr"], "rounded-r": ["rounded-tr", "rounded-br"], "rounded-b": ["rounded-br", "rounded-bl"], "rounded-l": ["rounded-tl", "rounded-bl"], "border-spacing": ["border-spacing-x", "border-spacing-y"], "border-w": ["border-w-s", "border-w-e", "border-w-t", "border-w-r", "border-w-b", "border-w-l"], "border-w-x": ["border-w-r", "border-w-l"], "border-w-y": ["border-w-t", "border-w-b"], "border-color": ["border-color-s", "border-color-e", "border-color-t", "border-color-r", "border-color-b", "border-color-l"], "border-color-x": ["border-color-r", "border-color-l"], "border-color-y": ["border-color-t", "border-color-b"], "scroll-m": ["scroll-mx", "scroll-my", "scroll-ms", "scroll-me", "scroll-mt", "scroll-mr", "scroll-mb", "scroll-ml"], "scroll-mx": ["scroll-mr", "scroll-ml"], "scroll-my": ["scroll-mt", "scroll-mb"], "scroll-p": ["scroll-px", "scroll-py", "scroll-ps", "scroll-pe", "scroll-pt", "scroll-pr", "scroll-pb", "scroll-pl"], "scroll-px": ["scroll-pr", "scroll-pl"], "scroll-py": ["scroll-pt", "scroll-pb"], touch: ["touch-x", "touch-y", "touch-pz"], "touch-x": ["touch"], "touch-y": ["touch"], "touch-pz": ["touch"] }, conflictingClassGroupModifiers: { "font-size": ["leading"] } };
   };
   var et = (e2, { cacheSize: t, prefix: r, separator: o, experimentalParseClassName: s, extend: n = {}, override: a = {} }) => {
     I(e2, "cacheSize", t), I(e2, "prefix", r), I(e2, "separator", o), I(e2, "experimentalParseClassName", s);
@@ -7611,8 +7611,8 @@
       let [m, h2] = u;
       return h2 === void 0 || (c[m] = h2), c;
     }, {}), d = t == null || (o = t.compoundVariants) === null || o === void 0 ? void 0 : o.reduce((c, u) => {
-      let { class: m, className: h2, ...S3 } = u;
-      return Object.entries(S3).every((v) => {
+      let { class: m, className: h2, ...S4 } = u;
+      return Object.entries(S4).every((v) => {
         let [g, p] = v;
         return Array.isArray(p) ? p.includes({ ...n, ...i }[g]) : { ...n, ...i }[g] === p;
       }) ? [...c, m, h2] : c;
@@ -8610,17 +8610,17 @@
     var t = e2.grouping === void 0 || e2.thousands === void 0 ? Ur : va(wa.call(e2.grouping, Number), e2.thousands + ""), n = e2.currency === void 0 ? "" : e2.currency[0] + "", r = e2.currency === void 0 ? "" : e2.currency[1] + "", o = e2.decimal === void 0 ? "." : e2.decimal + "", i = e2.numerals === void 0 ? Ur : ba(wa.call(e2.numerals, String)), a = e2.percent === void 0 ? "%" : e2.percent + "", s = e2.minus === void 0 ? "\u2212" : e2.minus + "", l2 = e2.nan === void 0 ? "NaN" : e2.nan + "";
     function c(d) {
       d = Pe2(d);
-      var p = d.fill, f2 = d.align, g = d.sign, b = d.symbol, m = d.zero, v = d.width, L2 = d.comma, $ = d.precision, M2 = d.trim, T = d.type;
-      T === "n" ? (L2 = true, T = "g") : Wr[T] || ($ === void 0 && ($ = 12), M2 = true, T = "g"), (m || p === "0" && f2 === "=") && (m = true, p = "0", f2 = "=");
-      var j = b === "$" ? n : b === "#" && /[boxX]/.test(T) ? "0" + T.toLowerCase() : "", O2 = b === "$" ? r : /[%p]/.test(T) ? a : "", P3 = Wr[T], x2 = /[defgprs%]/.test(T);
-      $ = $ === void 0 ? 6 : /[gprs]/.test(T) ? Math.max(1, Math.min(21, $)) : Math.max(0, Math.min(20, $));
-      function S3(C) {
+      var p = d.fill, f2 = d.align, g = d.sign, b = d.symbol, m = d.zero, v = d.width, L2 = d.comma, $ = d.precision, M3 = d.trim, T2 = d.type;
+      T2 === "n" ? (L2 = true, T2 = "g") : Wr[T2] || ($ === void 0 && ($ = 12), M3 = true, T2 = "g"), (m || p === "0" && f2 === "=") && (m = true, p = "0", f2 = "=");
+      var j = b === "$" ? n : b === "#" && /[boxX]/.test(T2) ? "0" + T2.toLowerCase() : "", O2 = b === "$" ? r : /[%p]/.test(T2) ? a : "", P3 = Wr[T2], x2 = /[defgprs%]/.test(T2);
+      $ = $ === void 0 ? 6 : /[gprs]/.test(T2) ? Math.max(1, Math.min(21, $)) : Math.max(0, Math.min(20, $));
+      function S4(C) {
         var B2 = j, y = O2, Y, Ot, Fe2;
-        if (T === "c") y = P3(C) + y, C = "";
+        if (T2 === "c") y = P3(C) + y, C = "";
         else {
           C = +C;
           var Ve2 = C < 0 || 1 / C < 0;
-          if (C = isNaN(C) ? l2 : P3(Math.abs(C), $), M2 && (C = ya(C)), Ve2 && +C == 0 && g !== "+" && (Ve2 = false), B2 = (Ve2 ? g === "(" ? g : s : g === "-" || g === "(" ? "" : g) + B2, y = (T === "s" ? ka[8 + zr / 3] : "") + y + (Ve2 && g === "(" ? ")" : ""), x2) {
+          if (C = isNaN(C) ? l2 : P3(Math.abs(C), $), M3 && (C = ya(C)), Ve2 && +C == 0 && g !== "+" && (Ve2 = false), B2 = (Ve2 ? g === "(" ? g : s : g === "-" || g === "(" ? "" : g) + B2, y = (T2 === "s" ? ka[8 + zr / 3] : "") + y + (Ve2 && g === "(" ? ")" : ""), x2) {
             for (Y = -1, Ot = C.length; ++Y < Ot; ) if (Fe2 = C.charCodeAt(Y), 48 > Fe2 || Fe2 > 57) {
               y = (Fe2 === 46 ? o + C.slice(Y + 1) : C.slice(Y)) + y, C = C.slice(0, Y);
               break;
@@ -8645,9 +8645,9 @@
         }
         return i(C);
       }
-      return S3.toString = function() {
+      return S4.toString = function() {
         return d + "";
-      }, S3;
+      }, S4;
     }
     function u(d, p) {
       var f2 = c((d = Pe2(d), d.type = "f", d)), g = Math.max(-8, Math.min(8, Math.floor(fe2(p) / 3))) * 3, b = Math.pow(10, -g), m = ka[8 + g / 3];
@@ -9003,8 +9003,8 @@
     if (this._x1 === null) this._ += "M" + (this._x1 = e2) + "," + (this._y1 = t);
     else if (d > Ye2) if (!(Math.abs(u * s - l2 * c) > Ye2) || !o) this._ += "L" + (this._x1 = e2) + "," + (this._y1 = t);
     else {
-      var p = n - i, f2 = r - a, g = s * s + l2 * l2, b = p * p + f2 * f2, m = Math.sqrt(g), v = Math.sqrt(d), L2 = o * Math.tan((xo - Math.acos((g + d - b) / (2 * m * v))) / 2), $ = L2 / v, M2 = L2 / m;
-      Math.abs($ - 1) > Ye2 && (this._ += "L" + (e2 + $ * c) + "," + (t + $ * u)), this._ += "A" + o + "," + o + ",0,0," + +(u * p > c * f2) + "," + (this._x1 = e2 + M2 * s) + "," + (this._y1 = t + M2 * l2);
+      var p = n - i, f2 = r - a, g = s * s + l2 * l2, b = p * p + f2 * f2, m = Math.sqrt(g), v = Math.sqrt(d), L2 = o * Math.tan((xo - Math.acos((g + d - b) / (2 * m * v))) / 2), $ = L2 / v, M3 = L2 / m;
+      Math.abs($ - 1) > Ye2 && (this._ += "L" + (e2 + $ * c) + "," + (t + $ * u)), this._ += "A" + o + "," + o + ",0,0," + +(u * p > c * f2) + "," + (this._x1 = e2 + M3 * s) + "," + (this._y1 = t + M3 * l2);
     }
   }, arc: function(e2, t, n, r, o, i) {
     e2 = +e2, t = +t, n = +n, i = !!i;
@@ -9158,30 +9158,30 @@
     return { scale: a, x: r.x + (n.x - i.x - r.x) * (1 - s), y: r.y + (n.y - i.y - r.y) * (1 - s) };
   }
   function xe2({ photos: e2, start: t, title: n, detail: r, onClose: o }) {
-    let i = R2(), a = (0, import_react14.useRef)(null), s = (0, import_react14.useRef)(null), l2 = (0, import_react14.useRef)(nn), c = (0, import_react14.useRef)(/* @__PURE__ */ new Map()), u = (0, import_react14.useRef)(null), d = (0, import_react14.useRef)(null), [p, f2] = (0, import_react14.useState)(t), [g, b] = (0, import_react14.useState)(false), m = wt(a, true), v = () => m(o), L2 = (0, import_react14.useCallback)((x2, S3) => {
-      l2.current = eu(s.current, x2, S3), b(l2.current.scale > 1);
+    let i = R2(), a = (0, import_react14.useRef)(null), s = (0, import_react14.useRef)(null), l2 = (0, import_react14.useRef)(nn), c = (0, import_react14.useRef)(/* @__PURE__ */ new Map()), u = (0, import_react14.useRef)(null), d = (0, import_react14.useRef)(null), [p, f2] = (0, import_react14.useState)(t), [g, b] = (0, import_react14.useState)(false), m = wt(a, true), v = () => m(o), L2 = (0, import_react14.useCallback)((x2, S4) => {
+      l2.current = eu(s.current, x2, S4), b(l2.current.scale > 1);
     }, []);
     (0, import_react14.useEffect)(() => {
-      let x2 = a.current, S3 = (C) => {
+      let x2 = a.current, S4 = (C) => {
         C.preventDefault(), C.ctrlKey ? L2(Do(s.current, l2.current.scale * Math.exp(-C.deltaY * 0.01), { x: C.clientX, y: C.clientY }, l2.current), false) : l2.current.scale > 1 && L2({ ...l2.current, x: l2.current.x - C.deltaX, y: l2.current.y - C.deltaY }, false);
       };
-      return x2.addEventListener("wheel", S3, { passive: false }), () => x2.removeEventListener("wheel", S3);
+      return x2.addEventListener("wheel", S4, { passive: false }), () => x2.removeEventListener("wheel", S4);
     }, [L2]), (0, import_react14.useEffect)(() => {
-      let x2 = a.current, S3 = x2.ownerDocument.activeElement;
-      g && S3 !== x2 && x2.contains(S3) && x2.focus({ preventScroll: true });
+      let x2 = a.current, S4 = x2.ownerDocument.activeElement;
+      g && S4 !== x2 && x2.contains(S4) && x2.focus({ preventScroll: true });
     }, [g]), (0, import_react14.useEffect)(() => {
-      let x2 = a.current, S3 = x2.ownerDocument.activeElement;
-      (!S3 || !x2.contains(S3) || S3.matches(":disabled")) && x2.focus({ preventScroll: true });
+      let x2 = a.current, S4 = x2.ownerDocument.activeElement;
+      (!S4 || !x2.contains(S4) || S4.matches(":disabled")) && x2.focus({ preventScroll: true });
     }, [p]);
     let $ = (x2) => {
-      let S3 = Math.min(e2.length - 1, Math.max(0, p + x2));
-      S3 !== p && (l2.current = nn, b(false), f2(S3));
-    }, M2 = (x2) => {
-      let S3 = x2.target;
-      if (S3.closest("button")) return;
-      let C = S3.closest(".file-viewer-stage") ? d.current : "outside";
+      let S4 = Math.min(e2.length - 1, Math.max(0, p + x2));
+      S4 !== p && (l2.current = nn, b(false), f2(S4));
+    }, M3 = (x2) => {
+      let S4 = x2.target;
+      if (S4.closest("button")) return;
+      let C = S4.closest(".file-viewer-stage") ? d.current : "outside";
       d.current = null, !(C === null || C === "handled") && (l2.current.scale > 1 ? L2(nn, true) : C === "outside" && v());
-    }, T = (x2) => {
+    }, T2 = (x2) => {
       if (x2.target.closest("button")) return;
       x2.preventDefault(), d.current = null;
       try {
@@ -9189,41 +9189,41 @@
       } catch {
       }
       c.current.set(x2.pointerId, { x: x2.clientX, y: x2.clientY });
-      let [S3, C] = [...c.current.values()];
-      c.current.size === 1 ? u.current = { type: l2.current.scale > 1 ? "pan" : "swipe", start: S3, origin: l2.current, time: Date.now(), onPhoto: x2.target === s.current } : c.current.size === 2 && (u.current = { type: "pinch", distance: us(S3, C), middle: ds(S3, C), origin: l2.current });
+      let [S4, C] = [...c.current.values()];
+      c.current.size === 1 ? u.current = { type: l2.current.scale > 1 ? "pan" : "swipe", start: S4, origin: l2.current, time: Date.now(), onPhoto: x2.target === s.current } : c.current.size === 2 && (u.current = { type: "pinch", distance: us(S4, C), middle: ds(S4, C), origin: l2.current });
     }, j = (x2) => {
-      let S3 = u.current;
-      if (!S3 || !c.current.has(x2.pointerId)) return;
+      let S4 = u.current;
+      if (!S4 || !c.current.has(x2.pointerId)) return;
       c.current.set(x2.pointerId, { x: x2.clientX, y: x2.clientY });
       let [C, B2] = [...c.current.values()];
-      if (S3.type === "pinch" && B2) {
+      if (S4.type === "pinch" && B2) {
         let y = ds(C, B2);
-        L2(Do(s.current, S3.origin.scale * us(C, B2) / S3.distance, y, { scale: S3.origin.scale, x: S3.origin.x + y.x - S3.middle.x, y: S3.origin.y + y.y - S3.middle.y }), false);
-      } else S3.type === "pan" && L2({ scale: l2.current.scale, x: S3.origin.x + x2.clientX - S3.start.x, y: S3.origin.y + x2.clientY - S3.start.y }, false);
+        L2(Do(s.current, S4.origin.scale * us(C, B2) / S4.distance, y, { scale: S4.origin.scale, x: S4.origin.x + y.x - S4.middle.x, y: S4.origin.y + y.y - S4.middle.y }), false);
+      } else S4.type === "pan" && L2({ scale: l2.current.scale, x: S4.origin.x + x2.clientX - S4.start.x, y: S4.origin.y + x2.clientY - S4.start.y }, false);
     }, O2 = (x2) => {
       if (!c.current.delete(x2.pointerId)) return;
-      let S3 = u.current, [C] = [...c.current.values()];
+      let S4 = u.current, [C] = [...c.current.values()];
       if (C) {
-        S3?.type === "pinch" && (u.current = { type: "pan", start: C, origin: l2.current, time: Date.now(), onPhoto: true, afterPinch: true });
+        S4?.type === "pinch" && (u.current = { type: "pan", start: C, origin: l2.current, time: Date.now(), onPhoto: true, afterPinch: true });
         return;
       }
-      if (u.current = null, !S3) return;
-      if (S3.type === "pinch" || S3.afterPinch) {
+      if (u.current = null, !S4) return;
+      if (S4.type === "pinch" || S4.afterPinch) {
         l2.current.scale < 1.05 && L2(nn, true);
         return;
       }
-      let B2 = { x: x2.clientX - S3.start.x, y: x2.clientY - S3.start.y }, y = Date.now();
-      if (Math.hypot(B2.x, B2.y) < 10 && y - S3.time < 300) {
-        S3.onPhoto && l2.current.scale === 1 ? (d.current = "handled", L2(Do(s.current, 4, { x: x2.clientX, y: x2.clientY }, l2.current), true)) : d.current = S3.onPhoto ? "photo" : "outside";
+      let B2 = { x: x2.clientX - S4.start.x, y: x2.clientY - S4.start.y }, y = Date.now();
+      if (Math.hypot(B2.x, B2.y) < 10 && y - S4.time < 300) {
+        S4.onPhoto && l2.current.scale === 1 ? (d.current = "handled", L2(Do(s.current, 4, { x: x2.clientX, y: x2.clientY }, l2.current), true)) : d.current = S4.onPhoto ? "photo" : "outside";
         return;
       }
-      S3.type === "swipe" && Math.abs(B2.x) > 40 && Math.abs(B2.x) > Math.abs(B2.y) && $(B2.x < 0 ? 1 : -1);
+      S4.type === "swipe" && Math.abs(B2.x) > 40 && Math.abs(B2.x) > Math.abs(B2.y) && $(B2.x < 0 ? 1 : -1);
     }, P3 = e2[p];
-    return (0, import_jsx_runtime6.jsxs)("dialog", { ref: a, className: "file-viewer", "data-zoomed": g || void 0, "aria-label": i.photosOf(n), tabIndex: -1, onClick: M2, onCancel: (x2) => {
+    return (0, import_jsx_runtime6.jsxs)("dialog", { ref: a, className: "file-viewer", "data-zoomed": g || void 0, "aria-label": i.photosOf(n), tabIndex: -1, onClick: M3, onCancel: (x2) => {
       x2.preventDefault(), x2.stopPropagation(), v();
     }, onKeyDown: (x2) => {
       x2.key === "Escape" ? (x2.preventDefault(), x2.stopPropagation(), v()) : (x2.key === "ArrowRight" || x2.key === "ArrowLeft") && (x2.preventDefault(), $(x2.key === "ArrowRight" ? 1 : -1));
-    }, children: [(0, import_jsx_runtime6.jsx)("div", { className: "file-viewer-bar", children: (0, import_jsx_runtime6.jsx)(Je2, { className: "file-viewer-button", onClick: v }) }), (0, import_jsx_runtime6.jsx)("div", { className: "file-viewer-stage", onPointerDown: T, onPointerMove: j, onPointerUp: O2, onPointerCancel: O2, onDragStart: (x2) => x2.preventDefault(), children: (0, import_jsx_runtime6.jsx)("img", { ref: s, src: P3.src, alt: P3.alt, draggable: false }, P3.src) }), (0, import_jsx_runtime6.jsxs)("div", { className: "file-viewer-footer", children: [e2.length > 1 && (0, import_jsx_runtime6.jsxs)("div", { className: "file-viewer-steps", children: [(0, import_jsx_runtime6.jsx)(ne2, { variant: "ghost", className: "file-viewer-button", "aria-label": i.previousPhoto, disabled: p === 0, onClick: () => $(-1), children: bt2 }), (0, import_jsx_runtime6.jsx)("span", { className: "file-viewer-count", "aria-live": "polite", children: i.photoCount(p + 1, e2.length) }), (0, import_jsx_runtime6.jsx)(ne2, { variant: "ghost", className: "file-viewer-button", "aria-label": i.nextPhoto, disabled: p === e2.length - 1, onClick: () => $(1), children: yt })] }), (0, import_jsx_runtime6.jsxs)("span", { className: "file-viewer-title", children: [n, r && ` \xB7 ${r}`] })] })] });
+    }, children: [(0, import_jsx_runtime6.jsx)("div", { className: "file-viewer-bar", children: (0, import_jsx_runtime6.jsx)(Je2, { className: "file-viewer-button", onClick: v }) }), (0, import_jsx_runtime6.jsx)("div", { className: "file-viewer-stage", onPointerDown: T2, onPointerMove: j, onPointerUp: O2, onPointerCancel: O2, onDragStart: (x2) => x2.preventDefault(), children: (0, import_jsx_runtime6.jsx)("img", { ref: s, src: P3.src, alt: P3.alt, draggable: false }, P3.src) }), (0, import_jsx_runtime6.jsxs)("div", { className: "file-viewer-footer", children: [e2.length > 1 && (0, import_jsx_runtime6.jsxs)("div", { className: "file-viewer-steps", children: [(0, import_jsx_runtime6.jsx)(ne2, { variant: "ghost", className: "file-viewer-button", "aria-label": i.previousPhoto, disabled: p === 0, onClick: () => $(-1), children: bt2 }), (0, import_jsx_runtime6.jsx)("span", { className: "file-viewer-count", "aria-live": "polite", children: i.photoCount(p + 1, e2.length) }), (0, import_jsx_runtime6.jsx)(ne2, { variant: "ghost", className: "file-viewer-button", "aria-label": i.nextPhoto, disabled: p === e2.length - 1, onClick: () => $(1), children: yt })] }), (0, import_jsx_runtime6.jsxs)("span", { className: "file-viewer-title", children: [n, r && ` \xB7 ${r}`] })] })] });
   }
   var Lt = ["pointerdown", "wheel", "touchstart"];
   function ms({ atStart: e2, atEnd: t, onPrevious: n, onNext: r }) {
@@ -9456,8 +9456,8 @@
   function Hu(e2, t) {
     let r = 7 + e2 + 3, o = 7 + t + 3, i = Math.min(18, (r - 4) / 4, (o - 4) / 4), a = r - 4 - 2 * i, s = 2 * (a + o - 4 - 2 * i) + 2 * Math.PI * i, l2 = a * 0.22, c = a * 0.42, u = Math.round(Math.max(24, Math.min(160, (s + c) / 8))), d = [];
     for (let f2 = 0; f2 <= u; f2++) {
-      let g = (s + c) * f2 / u, [b, m, v, L2] = Vu(4, 4, r, o, i, (l2 + g) % s), M2 = (g < s ? -1 + 4.7 * (g / s) : 3.7 + 3.2 * ((g - s) / c)) + 0.7 * Math.sin(g / 23 + e2) + 0.4 * Math.sin(g / 9 + t);
-      d.push([b + v * M2, m + L2 * M2]);
+      let g = (s + c) * f2 / u, [b, m, v, L2] = Vu(4, 4, r, o, i, (l2 + g) % s), M3 = (g < s ? -1 + 4.7 * (g / s) : 3.7 + 3.2 * ((g - s) / c)) + 0.7 * Math.sin(g / 23 + e2) + 0.4 * Math.sin(g / 9 + t);
+      d.push([b + v * M3, m + L2 * M3]);
     }
     let p = `M${te2(d[0][0])} ${te2(d[0][1])}`;
     for (let f2 = 0; f2 < d.length - 1; f2++) {
@@ -9898,14 +9898,14 @@
     if (i.available) return { tone: "is-in", text: a.inStockIn(c) };
   }
   function mi(e2, t, n) {
-    let r = e2.options ?? [], o = r.length > 0 ? e2.variants ?? [] : [], i = e2.selection, a = r.find((M2) => M2.values.length > 0 && M2.values.every((T) => T.swatch)), s = r.length === 0 ? i?.options ?? {} : Object.fromEntries(r.flatMap((M2) => {
-      let T = t[M2.name] ?? i?.options[M2.name] ?? (M2.values.length === 1 ? M2.values[0].value : void 0);
-      return T !== void 0 && M2.values.some((j) => j.value === T) ? [[M2.name, T]] : [];
-    })), l2 = r.length === 0 ? i?.unresolvedOptions ?? [] : r.filter((M2) => s[M2.name] === void 0).map((M2) => M2.name), c = o.filter((M2) => Es(M2, s)), u = r.length > 0 && l2.length === 0 ? c[0] : void 0, d = a ? s[a.name] : void 0, p = As(c) ?? (a && d !== void 0 ? As(o.filter((M2) => M2.options[a.name] === d)) : void 0) ?? e2.photos, f2 = c.filter((M2) => M2.price !== void 0), g = f2.length > 0 && f2.every((M2) => M2.price === f2[0].price) ? f2[0].price : void 0, b = g !== void 0 && f2.every((M2) => M2.listPrice === f2[0].listPrice) ? f2[0].listPrice : void 0, m = (M2, T) => o.filter((j) => Es(j, { ...s, [M2]: T })), v = Object.entries(t).every(([M2, T]) => i?.options[M2] === T), L2 = u?.id ?? (v ? i?.variantId : void 0), $ = Object.fromEntries(Object.entries(i?.options ?? {}).filter(([M2]) => !r.some((T) => T.name === M2)));
-    return { options: r, swatches: a, swatch: d, chosen: s, unresolved: l2, variant: u, photos: p, price: g ?? e2.price, listPrice: b, merchant: e2.merchant && { name: e2.merchant.name, url: Is(c.map((M2) => M2.url)) ?? e2.merchant.url }, stock: Ld({ options: r, swatches: a, chosen: s, unresolved: l2, variants: o, variant: u }, n), soldOut: (M2, T) => {
-      let j = m(M2, T);
+    let r = e2.options ?? [], o = r.length > 0 ? e2.variants ?? [] : [], i = e2.selection, a = r.find((M3) => M3.values.length > 0 && M3.values.every((T2) => T2.swatch)), s = r.length === 0 ? i?.options ?? {} : Object.fromEntries(r.flatMap((M3) => {
+      let T2 = t[M3.name] ?? i?.options[M3.name] ?? (M3.values.length === 1 ? M3.values[0].value : void 0);
+      return T2 !== void 0 && M3.values.some((j) => j.value === T2) ? [[M3.name, T2]] : [];
+    })), l2 = r.length === 0 ? i?.unresolvedOptions ?? [] : r.filter((M3) => s[M3.name] === void 0).map((M3) => M3.name), c = o.filter((M3) => Es(M3, s)), u = r.length > 0 && l2.length === 0 ? c[0] : void 0, d = a ? s[a.name] : void 0, p = As(c) ?? (a && d !== void 0 ? As(o.filter((M3) => M3.options[a.name] === d)) : void 0) ?? e2.photos, f2 = c.filter((M3) => M3.price !== void 0), g = f2.length > 0 && f2.every((M3) => M3.price === f2[0].price) ? f2[0].price : void 0, b = g !== void 0 && f2.every((M3) => M3.listPrice === f2[0].listPrice) ? f2[0].listPrice : void 0, m = (M3, T2) => o.filter((j) => Es(j, { ...s, [M3]: T2 })), v = Object.entries(t).every(([M3, T2]) => i?.options[M3] === T2), L2 = u?.id ?? (v ? i?.variantId : void 0), $ = Object.fromEntries(Object.entries(i?.options ?? {}).filter(([M3]) => !r.some((T2) => T2.name === M3)));
+    return { options: r, swatches: a, swatch: d, chosen: s, unresolved: l2, variant: u, photos: p, price: g ?? e2.price, listPrice: b, merchant: e2.merchant && { name: e2.merchant.name, url: Is(c.map((M3) => M3.url)) ?? e2.merchant.url }, stock: Ld({ options: r, swatches: a, chosen: s, unresolved: l2, variants: o, variant: u }, n), soldOut: (M3, T2) => {
+      let j = m(M3, T2);
       return j.length > 0 && j.every((O2) => O2.available === false);
-    }, offered: (M2, T) => o.length === 0 || m(M2, T).length > 0, selection: r.length === 0 ? i : { ...i?.productId !== void 0 && { productId: i.productId }, ...L2 !== void 0 && { variantId: L2 }, options: { ...$, ...s }, unresolvedOptions: l2, ...i?.quantity !== void 0 && { quantity: i.quantity } } };
+    }, offered: (M3, T2) => o.length === 0 || m(M3, T2).length > 0, selection: r.length === 0 ? i : { ...i?.productId !== void 0 && { productId: i.productId }, ...L2 !== void 0 && { variantId: L2 }, options: { ...$, ...s }, unresolvedOptions: l2, ...i?.quantity !== void 0 && { quantity: i.quantity } } };
   }
   function hi(e2) {
     let t = R2(), [n, r] = (0, import_react25.useState)({});
@@ -9977,15 +9977,15 @@
     }, [l2, L2]);
     let $ = (P3) => {
       !l2 && !u && c({ id: P3, lifted: false });
-    }, M2 = (P3) => {
+    }, M3 = (P3) => {
       !l2 || m.current || (m.current = true, Od(v.current?.querySelector(`[data-live-id="${CSS.escape(l2.id)}"]`)), c({ ...l2, lifted: false }), setTimeout(() => {
         P3?.(), m.current = false, c(null);
       }, vi));
-    }, T = !!l2?.lifted, j = u && p, O2 = (P3) => t ? (0, import_jsx_runtime19.jsx)(Hd, { done: !!P3.done, label: P3.title, onToggle: n ? () => a.update(P3.id, { done: P3.done ? null : true }) : void 0 }) : void 0;
+    }, T2 = !!l2?.lifted, j = u && p, O2 = (P3) => t ? (0, import_jsx_runtime19.jsx)(Hd, { done: !!P3.done, label: P3.title, onToggle: n ? () => a.update(P3.id, { done: P3.done ? null : true }) : void 0 }) : void 0;
     return (0, import_jsx_runtime19.jsxs)("ul", { ref: v, ...en(e2), className: "file-list", "data-checks": t ? "" : void 0, children: [i.map((P3, x2) => {
-      let S3 = l2?.id === P3.id;
-      return (0, import_jsx_runtime19.jsx)("li", { ...en(P3.id, { mark: "stroke" }), className: "file-list-row", "data-above": T && x2 < L2 || j ? "" : void 0, "data-lifted": S3 && T ? "" : void 0, "data-quiet-line": T && (x2 === L2 || x2 === L2 + 1) ? "" : void 0, children: S3 && !De2(P3) ? (0, import_jsx_runtime19.jsx)(Ws, { item: P3, check: O2(P3), lifted: T, menu: [{ label: s.listDelete, destructive: true, onSelect: () => M2(() => a.remove(P3.id)) }], onDone: (C) => M2(() => Ed(a, P3, C)) }) : (0, import_jsx_runtime19.jsx)(Ad, { item: P3, check: O2(P3), open: S3, lifted: S3 && T, edits: n ? a : void 0, onOpen: n || De2(P3) ? () => $(P3.id) : void 0, onClose: M2 }) }, P3.id);
-    }), r && (0, import_jsx_runtime19.jsx)("li", { className: "file-list-row file-list-add-row", "data-above": j ? "" : void 0, "data-quiet-line": j || T && L2 === i.length - 1 ? "" : void 0, "data-hidden": l2 ? "" : void 0, children: u ? (0, import_jsx_runtime19.jsx)(Ws, { lifted: p, onAdd: (P3) => a.add(P3), onDone: (P3) => {
+      let S4 = l2?.id === P3.id;
+      return (0, import_jsx_runtime19.jsx)("li", { ...en(P3.id, { mark: "stroke" }), className: "file-list-row", "data-above": T2 && x2 < L2 || j ? "" : void 0, "data-lifted": S4 && T2 ? "" : void 0, "data-quiet-line": T2 && (x2 === L2 || x2 === L2 + 1) ? "" : void 0, children: S4 && !De2(P3) ? (0, import_jsx_runtime19.jsx)(Ws, { item: P3, check: O2(P3), lifted: T2, menu: [{ label: s.listDelete, destructive: true, onSelect: () => M3(() => a.remove(P3.id)) }], onDone: (C) => M3(() => Ed(a, P3, C)) }) : (0, import_jsx_runtime19.jsx)(Ad, { item: P3, check: O2(P3), open: S4, lifted: S4 && T2, edits: n ? a : void 0, onOpen: n || De2(P3) ? () => $(P3.id) : void 0, onClose: M3 }) }, P3.id);
+    }), r && (0, import_jsx_runtime19.jsx)("li", { className: "file-list-row file-list-add-row", "data-above": j ? "" : void 0, "data-quiet-line": j || T2 && L2 === i.length - 1 ? "" : void 0, "data-hidden": l2 ? "" : void 0, children: u ? (0, import_jsx_runtime19.jsx)(Ws, { lifted: p, onAdd: (P3) => a.add(P3), onDone: (P3) => {
       f2(false), setTimeout(() => {
         P3 && a.add(P3), d(false), b(!!P3);
       }, vi);
@@ -10029,10 +10029,10 @@
         let P3 = v();
         o && P3 ? (o(P3), c(""), d(""), ur(f2.current), ur(g.current), f2.current?.focus()) : L2(P3);
       }
-    }, M2 = m.current ?? { title: l2, detail: u }, T = n || !!M2.detail.trim(), j = (O2, P3, x2, S3, C) => (0, import_jsx_runtime19.jsx)("textarea", { ref: O2, rows: 1, className: P3, "data-hidden": !s && !n ? "" : void 0, "aria-label": x2, placeholder: x2 === a.listItem ? a.listAdd : a.listDetail, enterKeyHint: s ? "next" : "done", value: S3, onKeyDown: $, onChange: (B2) => {
+    }, M3 = m.current ?? { title: l2, detail: u }, T2 = n || !!M3.detail.trim(), j = (O2, P3, x2, S4, C) => (0, import_jsx_runtime19.jsx)("textarea", { ref: O2, rows: 1, className: P3, "data-hidden": !s && !n ? "" : void 0, "aria-label": x2, placeholder: x2 === a.listItem ? a.listAdd : a.listDetail, enterKeyHint: s ? "next" : "done", value: S4, onKeyDown: $, onChange: (B2) => {
       C(B2.target.value), fn(B2.target);
     } });
-    return (0, import_jsx_runtime19.jsxs)("div", { ref: p, className: "file-list-editor", "data-lifted": n ? "" : void 0, "data-done": e2?.done ? "" : void 0, children: [(0, import_jsx_runtime19.jsx)(Gs, {}), t, s && (0, import_jsx_runtime19.jsxs)("span", { "aria-hidden": "true", className: "file-list-lead", "data-gone": n || m.current ? "" : void 0, children: [(0, import_jsx_runtime19.jsx)(To, { size: 16 }), (0, import_jsx_runtime19.jsx)("span", { className: "file-list-lead-check" })] }), (0, import_jsx_runtime19.jsxs)("div", { className: "file-list-fields", children: [!s && (0, import_jsx_runtime19.jsxs)("span", { "aria-hidden": "true", className: "file-list-ghost", children: [(0, import_jsx_runtime19.jsx)("span", { className: "file-list-title", children: M2.title }), M2.detail.trim() && (0, import_jsx_runtime19.jsx)("span", { className: "file-list-sub", children: M2.detail })] }), j(f2, "file-list-field file-list-title", a.listItem, l2, c), (0, import_jsx_runtime19.jsx)("div", { className: "file-list-detail", "data-open": T ? "" : void 0, children: (0, import_jsx_runtime19.jsx)("div", { className: "file-list-detail-inner", children: j(g, "file-list-field file-list-sub", a.listDetail, u, d) }) })] }), r && (0, import_jsx_runtime19.jsx)("span", { className: "file-list-fades-in", children: (0, import_jsx_runtime19.jsx)(Xs, { entries: r }) })] });
+    return (0, import_jsx_runtime19.jsxs)("div", { ref: p, className: "file-list-editor", "data-lifted": n ? "" : void 0, "data-done": e2?.done ? "" : void 0, children: [(0, import_jsx_runtime19.jsx)(Gs, {}), t, s && (0, import_jsx_runtime19.jsxs)("span", { "aria-hidden": "true", className: "file-list-lead", "data-gone": n || m.current ? "" : void 0, children: [(0, import_jsx_runtime19.jsx)(To, { size: 16 }), (0, import_jsx_runtime19.jsx)("span", { className: "file-list-lead-check" })] }), (0, import_jsx_runtime19.jsxs)("div", { className: "file-list-fields", children: [!s && (0, import_jsx_runtime19.jsxs)("span", { "aria-hidden": "true", className: "file-list-ghost", children: [(0, import_jsx_runtime19.jsx)("span", { className: "file-list-title", children: M3.title }), M3.detail.trim() && (0, import_jsx_runtime19.jsx)("span", { className: "file-list-sub", children: M3.detail })] }), j(f2, "file-list-field file-list-title", a.listItem, l2, c), (0, import_jsx_runtime19.jsx)("div", { className: "file-list-detail", "data-open": T2 ? "" : void 0, children: (0, import_jsx_runtime19.jsx)("div", { className: "file-list-detail-inner", children: j(g, "file-list-field file-list-sub", a.listDetail, u, d) }) })] }), r && (0, import_jsx_runtime19.jsx)("span", { className: "file-list-fades-in", children: (0, import_jsx_runtime19.jsx)(Xs, { entries: r }) })] });
   }
   function Ad({ item: e2, check: t, open: n, lifted: r, edits: o, onOpen: i, onClose: a }) {
     let s = R2(), l2 = (0, import_react22.useRef)(null), c = e2.photos, u = e2.photo ?? c[0], d = e2.note?.trim(), p = De2(e2) && !!(e2.price || e2.was || e2.rating !== void 0), f2 = De2(e2) ? d || e2.detail : Rt(e2) || void 0;
@@ -13873,10 +13873,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     options: opts.map(([t, w2]) => ({ text: t, why: w2 }))
   });
   var tf = (n, text, isTrue, whyTrue, whyFalse) => {
-    const T = { text: "True (\u0635\u062D)", why: whyTrue };
+    const T2 = { text: "True (\u0635\u062D)", why: whyTrue };
     const F10 = { text: "False (\u063A\u0644\u0637)", why: whyFalse };
     const trueFirst = n % 2 === 0;
-    return { n, text, correct: (trueFirst ? isTrue : !isTrue) ? 0 : 1, options: trueFirst ? [T, F10] : [F10, T] };
+    return { n, text, correct: (trueFirst ? isTrue : !isTrue) ? 0 : 1, options: trueFirst ? [T2, F10] : [F10, T2] };
   };
   var QUIZ2 = [
     mc2(1, "Nursing in hospitals expanded in the:", 1, [
@@ -16200,6 +16200,28 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     });
   });
 
+  // src/qz-ethics.ts
+  var S3 = "\u0645\u0646 \u0645\u0644\u0641 Nursing Ethics Question Bank (With Answers). \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D \u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0627\u0644\u0645\u0644\u0641 \u0646\u0641\u0633\u0647.";
+  var ok = "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629.";
+  var mk2 = (n, text, opts, c) => ({ n, text, correct: c, options: opts.map((t, i) => ({ text: t, why: i === c ? ok : "\u063A\u0644\u0637. \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D \u062D\u0633\u0628 \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: " + opts[c] })) });
+  var CH = [[1, "Introduction to Ethics and Professional Ethics in Nursing"], [2, "Ethical Principles"], [3, "Nursing Code of Ethics"], [4, "Standard of Practices"], [5, "Crimes and Torts"], [6, "Negligence and Malpractices"], [7, "Nursing's Rights and Responsibilities"], [8, "Patient Responsibilities"], [9, "Ethical Dilemma in Nursing"], [10, "Ethical Decision Making"], [11, "Informed Consent"], [12, "Ethical Issues in Nursing"]];
+  var M2 = [[1, 1, "What do ethics prescribe regarding human actions?", ["Standards of right and wrong", "Court sentencing rules", "Hospital payroll policies", "Surgical wound steps"], 0], [2, 1, "Nursing ethics mainly emphasizes which core focus?", ["Punitive legal verdicts", "Caring, dignity, and relationships", "Hospital budget audits", "Operating room schedules"], 1], [3, 1, "Bioethics applies ethical principles to what field?", ["Commercial real estate", "Automotive engineering", "Health care problems", "Maritime navigation"], 2], [4, 1, "What is an ethical system?", ["Hospital shift roster", "Drug dosage chart", "Patient discharge form", "Formula distinguishing right from wrong"], 3], [5, 1, "An unethical act violates what?", ["Traffic speed limits", "Accepted ethical values", "Tax filing deadlines", "Building fire codes"], 1], [6, 1, "Beliefs are primarily built on what?", ["Lab blood tests", "Courtroom rulings", "Faith rather than facts", "Financial ledgers"], 2], [7, 1, "How does attitude relate to beliefs and values?", ["Replaces medical diagnosis", "Sets statutory fines", "Controls vital signs", "Expresses beliefs and values"], 3], [8, 1, "Morals are typically established by which authority?", ["Religion, society, or culture", "Insurance claim adjusters", "Equipment vendors", "Ward cleaning rosters"], 0], [9, 1, "How do personal values typically behave over time?", ["Fixed at birth", "Legally codified", "Dynamic and evolving", "Identical for everyone"], 2], [10, 1, "Behavior is defined as what kind of action?", ["Unspoken internal wish", "Written hospital statute", "Private genetic trait", "Observable action reflecting attitude"], 3], [11, 1, "What does altruism mean in nursing?", ["Concern for others' welfare", "Seeking personal profit", "Ignoring patient pain", "Refusing team support"], 0], [12, 1, "Human dignity means respecting what quality?", ["Only wealth and status", "Inherent worth of individuals", "Seniority over patients", "Administrative rank"], 1], [13, 1, "Integrity in practice means acting according to what?", ["Personal convenience", "Peer pressure alone", "Unverified rumors", "Appropriate ethical code"], 3], [14, 1, "Social justice requires fair treatment regardless of what?", ["Economic status or race", "Ward bed availability", "Shift rotation hours", "Charting ink color"], 0], [15, 1, "Early nursing ethics historically focused heavily on what?", ["Digital health records", "Loyalty to physicians", "Telehealth billing", "Genetic counseling"], 1], [16, 1, "Recent nursing ethics has shifted more toward what?", ["Strict obedience only", "Cost cutting alone", "Patient human rights", "Hardware maintenance"], 2], [17, 1, "Nursing ethics differs from medical ethics by stressing what?", ["Everyday caring and nurture", "Surgical techniques only", "Hospital mergers", "Pharmaceutical patents"], 0], [18, 1, "Which is a source of personal values?", ["Blood type", "Cultural influence", "Pulse rate", "Room number"], 1], [19, 1, "Socializing influences on values include what?", ["Bone density", "Serum electrolytes", "Role models and community", "Ward square footage"], 2], [20, 1, "Why is studying ethics vital in modern care?", ["Eliminates all charting", "Replaces nursing licensure", "Removes team duties", "Guides safe clinical choices"], 3], [21, 1, "Florence Nightingale's Notes on Nursing highlighted what?", ["Hospital stock trading", "Confidentiality and patient needs", "Courtroom cross-examination", "Pharmacy inventory"], 1], [22, 2, "Ethical principles primarily serve to do what?", ["Replace clinical skills", "Set hospital room rates", "Direct or manage actions", "Issue criminal warrants"], 2], [23, 2, "Why do ethical principles aid clinical decision-making?", ["Avoid patient contact", "Skip care documentation", "Delegate all duties", "Guide resolving dilemmas"], 3], [24, 2, "Autonomy refers to an individual's right to what?", ["Choose and act on choices", "Ignore all medical advice", "Control other patients", "Bypass safety rules"], 0], [25, 2, "Which is an element of personal autonomy?", ["Blindly following orders", "Lacking personal goals", "Understanding possible outcomes", "Ignoring treatment risks"], 2], [26, 2, "Justice in nursing centers on what concept?", ["Favoring close friends", "Ignoring patient acuity", "Equal time regardless of need", "Fairness and resource allocation"], 3], [27, 2, "A nurse applies justice daily when allocating what?", ["Care time and resources fairly", "Only luxury supplies", "Extra rest to favorites", "Unchecked overtime"], 0], [28, 2, "Veracity means telling what?", ["Comforting falsehoods", "The truth without deception", "Partial rumors", "Incomplete chart notes"], 1], [29, 2, "Why is veracity sometimes challenging in practice?", ["Spelling medical terms", "Counting IV drops", "Adjusting bed rails", "Deciding how much to share"], 3], [30, 2, "Fidelity obligates the nurse to do what?", ["Keep care promises faithfully", "Share secrets with crowds", "Ignore patient wishes", "Skip shift handoffs"], 0], [31, 2, "Fidelity in care strongly requires what trait?", ["Indifference to outcomes", "Loyalty and commitment", "Secrecy from care team", "Delayed charting"], 1], [32, 2, "Beneficence means acting in ways that what?", ["Cause avoidable pain", "Withhold helpful care", "Benefit the patient", "Increase infection risk"], 2], [33, 2, "Giving vaccinations to a population illustrates what?", ["Beneficence", "False imprisonment", "Slander", "Extortion"], 0], [34, 2, "Non-maleficence is the duty to do what?", ["Maximize physical pain", "Do no harm to others", "Ignore fall hazards", "Skip ID checks"], 1], [35, 2, "Checking side rails to prevent falls supports what?", ["Fraud", "Libel", "Non-maleficence", "Defamation"], 2], [36, 2, "Verifying patient ID before blood transfusion prevents what?", ["Patient privacy", "Family visitation", "Discharge teaching", "Harmful transfusion error"], 3], [37, 2, "Confidentiality is a moral obligation to protect what?", ["Public hospital bulletins", "Entrusted personal information", "Billing receipts", "Cafeteria menus"], 1], [38, 2, "Patient data should be shared only when what?", ["Requested by curious peers", "Posted on social media", "Necessary for care", "Discussed in hallways"], 2], [39, 2, "Using secure electronic health records supports what?", ["Assault", "Extortion", "Battery", "Confidentiality"], 3], [40, 2, "Privacy protects an individual's right to what?", ["Bodily integrity and space", "Public broadcasting", "Unannounced visitors", "Open exam doors"], 0], [41, 2, "Drawing curtains during wound care protects what?", ["Hospital revenue", "Equipment warranty", "Patient privacy", "Shift payroll"], 2], [42, 2, "Harm in non-maleficence can include which dimension?", ["Only mechanical damage", "Only financial loss", "Only equipment wear", "Psychological or social harm"], 3], [43, 3, "A code of ethics is a formal statement of what?", ["Group values and standards", "Criminal court sentences", "Hospital supply prices", "Employee tax forms"], 0], [44, 3, "How do codes of ethics relate to legal standards?", ["Lower than basic law", "Higher than or equal to law", "Unrelated to conduct", "Replacing all statutes"], 1], [45, 3, "One key purpose of a nursing code of ethics is to what?", ["Set nurse salaries", "Approve drug patents", "Assign parking spots", "Guide self-regulation"], 3], [46, 3, "A code of ethics informs the public about what?", ["Professional nursing conduct", "Private staff disputes", "Vendor contract prices", "Ward cleaning schedules"], 0], [47, 3, "Which is a listed importance of the code of ethics?", ["Eliminates clinical judgment", "Protects patient rights", "Replaces licensing exams", "Shortens nursing school"], 1], [48, 3, "In the code elements, integrity requires what?", ["Favoritism in promotions", "Hiding workplace errors", "Honesty and clear communication", "Ignoring team input"], 2], [49, 3, "Objectivity in workplace decisions avoids what?", ["Favoring liked coworkers", "Fair evaluation criteria", "Documented standards", "Team accountability"], 0], [50, 3, "Law is created and enforced by whom?", ["Individual ward nurses", "Social or governmental bodies", "Private social clubs", "Patient families"], 1], [51, 3, "How does ethics differ from law in enforcement?", ["Ethics carries prison terms", "Law is purely internal", "Ethics is internal, law external", "Law is never written"], 2], [52, 3, "Violating ethics alone usually leads to what?", ["Automatic imprisonment", "Criminal probation", "Asset seizure", "No legal punishment"], 3], [53, 3, "Violating law typically leads to what consequence?", ["Moral praise", "Legal punishment", "Higher promotion rank", "Waived licensing rules"], 1], [54, 3, "The fourfold fundamental nursing responsibility includes what?", ["Diagnosing medical law", "Auditing hospital taxes", "Alleviating suffering", "Selling medical devices"], 2], [55, 3, "Nurses are accountable for what aspect of care?", ["Weather conditions", "Public transit delays", "City zoning laws", "Professional judgment and action"], 3], [56, 3, "Respecting rights and dignity means care is free from what?", ["Bias by race or religion", "Clinical assessment", "Safety precautions", "Evidence-based plans"], 0], [57, 3, "Health records are shared outside the team only when what?", ["Asked by neighbors", "Posted online", "Permitted or legally required", "Shared casually"], 2], [58, 3, "Advocacy includes safeguarding patients when whom endangers them?", ["Only visiting relatives", "Only hospital guests", "Only delivery staff", "A coworker or anyone"], 3], [59, 3, "Respecting patient refusal applies to what situations?", ["Care or research participation", "Fire alarm drills", "Building maintenance", "Staff meetings"], 0], [60, 3, "Professional development is supported through what?", ["Avoiding new guidelines", "Continuing education", "Ignoring research", "Skipping training"], 1], [61, 3, "The ICN Code of Ethics covers relationships with whom?", ["Only equipment suppliers", "Only insurance clerks", "Only building contractors", "Patients, coworkers, and society"], 3], [62, 3, "Which professional role involves teaching patients and families?", ["Educator", "Auditor", "Prosecutor", "Cashier"], 0], [63, 3, "Which professional role coordinates care across the team?", ["Spectator", "Collaborator", "Bystander", "Outsider"], 1], [64, 4, "A standard of practice defines what?", ["Optional personal habit", "Unwritten ward rumor", "Expected performance level", "Private family rule"], 2], [65, 4, "In Egypt, who oversees nursing standards under health law?", ["College of Registered Nurses", "Ministry of Agriculture", "National Bank board", "Civil aviation authority"], 0], [66, 4, "Professional standards serve as a source of what for nurses?", ["Personal tax relief", "Legal protection", "Free housing", "Automatic seniority"], 1], [67, 4, "Deviation from a care protocol should be what?", ["Hidden from charts", "Blamed on patients", "Documented with reasons", "Ignored quietly"], 2], [68, 4, "Which is a source of nursing care standards?", ["Random social media polls", "Unverified rumors", "Personal convenience", "Licensing and statutory bodies"], 3], [69, 4, "A characteristic of a good standard is being what?", ["Vague and contradictory", "Realistic and attainable", "Secret from staff", "Unchanged for decades"], 1], [70, 4, "Standards should be revised how often?", ["Never after creation", "Only during lawsuits", "Periodically", "Every single minute"], 2], [71, 4, "One purpose of professional standards is to what?", ["Limit patient safety", "Replace nursing schools", "Hide care expectations", "Support continuing competence"], 3], [72, 4, "How do standards help the general public?", ["Clarify expected nursing care", "Set hospital meal menus", "Approve bank loans", "Manage city traffic"], 0], [73, 4, "Standard 1 focuses on responsibility and what?", ["Real estate", "Advertising", "Accountability", "Accounting"], 2], [74, 4, "Standard 2 emphasizes practice based on what?", ["Guesswork alone", "Unchecked habits", "Personal moods", "Evidence-informed knowledge"], 3], [75, 4, "Standard 3 centers on what kind of practice?", ["Client centered practice", "Staff-only convenience", "Paperwork volume", "Ward isolation"], 0], [76, 4, "Standard 4 highlights professional relationships and what?", ["Secrecy", "Leadership", "Isolation", "Favoritism"], 1], [77, 4, "Standard 5 involves collaboration, consultation, and what?", ["Concealment", "Argument", "Delay", "Referral"], 3], [78, 4, "Standard 6 covers assessment and what?", ["Diagnosis", "Billing", "Archiving", "Transport"], 0], [79, 4, "Standard 7 addresses client care what?", ["Eviction", "Management", "Taxation", "Prosecution"], 1], [80, 4, "Client care management may include which intervention?", ["Issuing court warrants", "Drafting state budgets", "Medication and wound care", "Setting utility rates"], 2], [81, 4, "Standards should allow room for what in practice?", ["Innovation and growth", "Unsafe shortcuts", "Ignoring laws", "Unchecked harm"], 0], [82, 4, "Developing nursing care standards should involve whom?", ["Unrelated outsiders", "Members of nursing profession", "Anonymous callers", "Non-clinical vendors"], 1], [83, 4, "Clear standards help resolve what kind of issues?", ["Municipal zoning disputes", "Customs tariffs", "Professional practice problems", "Airline schedules"], 2], [84, 4, "Standards should be stated in what kind of terms?", ["Confusing and hidden", "Strictly secret", "Purely informal", "Clear and unambiguous"], 3], [85, 5, "A crime violates what type of law?", ["Private club rules", "Public criminal law", "Family traditions", "Ward etiquette"], 1], [86, 5, "Does an act always require intent to be a crime?", ["Yes, always intentional", "Only written acts qualify", "No, accidents can qualify", "Only minors commit crimes"], 2], [87, 5, "Torts are typically litigated through what action?", ["Military court-martial", "Parliamentary vote", "School disciplinary board", "Civil action between parties"], 3], [88, 5, "Most torts are based on what concept?", ["Fault or wrongful act", "Lottery luck", "Weather events", "Automatic rewards"], 0], [89, 5, "Threatening to touch someone without consent is what?", ["Battery", "Libel", "Assault", "Fraud"], 2], [90, 5, "Actually touching a patient without consent is what?", ["Slander", "Accessory", "Contract", "Battery"], 3], [91, 5, "Lifting a protesting patient without consent is what?", ["Battery", "Fraud", "Contract", "Compliance"], 0], [92, 5, "Using fear to obtain money or property is what?", ["Fidelity", "Extortion", "Veracity", "Advocacy"], 1], [93, 5, "Being connected to a crime without doing it alone is what?", ["Autonomy", "Beneficence", "Standard", "Accessory"], 3], [94, 5, "Detaining a patient against their wishes is what?", ["False imprisonment", "Informed consent", "Safe delegation", "Client advocacy"], 0], [95, 5, "Photographing a child's anomaly without consent is what?", ["Beneficence", "Invasion of privacy", "Proper charting", "Fidelity"], 1], [96, 5, "Injuring reputation via falsehoods to a third party is what?", ["Consent", "Delegation", "Defamation", "Assessment"], 2], [97, 5, "Written defamation is specifically called what?", ["Libel", "Slander", "Battery", "Assault"], 0], [98, 5, "Spoken defamation is specifically called what?", ["Libel", "Slander", "Contract", "Incident"], 1], [99, 5, "False credentials claimed for a leadership post is what?", ["Veracity", "Justice", "Fraud", "Fidelity"], 2], [100, 5, "Negligence is deviating from what standard?", ["Strict criminal code", "Hospital dress code", "Shift break schedule", "Reasonable ordinary conduct"], 3], [101, 5, "Malpractice is best described as what?", ["Friendly advice", "Professional negligence", "Routine charting", "Safe delegation"], 1], [102, 5, "A valid contract requires which element?", ["Hidden coercion", "Illegal terms", "Lawful purpose", "Incompetent parties"], 2], [103, 5, "Competent practice safeguards include knowing what?", ["Other staff salaries", "Private home addresses", "Cafeteria recipes", "Personal strengths and limits"], 3], [104, 5, "An incident report documents what kind of event?", ["Out-of-ordinary harm or risk", "Routine lunch breaks", "Normal vital signs", "Scheduled holidays"], 0], [105, 5, "Accurate nursing documentation supports what goal?", ["Hiding patient errors", "Skipping assessments", "Continuity of care", "Avoiding teamwork"], 2], [106, 6, "Malpractice involves failure to meet what standard?", ["Hospital parking rule", "Cafeteria dress code", "Shift swap policy", "Professional standard of care"], 3], [107, 6, "Which is a classic example of malpractice?", ["Wrong medication given", "Greeting patient politely", "Checking vital signs", "Explaining discharge steps"], 0], [108, 6, "IV therapy errors causing phlebitis illustrate what?", ["Safe delegation", "Malpractice", "Proper consent", "Sound advocacy"], 1], [109, 6, "Leaving a sponge inside a patient post-op shows what?", ["Proper asepsis", "High clinical skill", "Safe practice", "Negligence or malpractice"], 3], [110, 6, "Improper hot water bag use causing burns shows what?", ["Careless injury risk", "Sound safety care", "Proper thermal control", "Effective prevention"], 0], [111, 6, "Excessively long shifts can increase error risk via what?", ["Higher alertness", "Fatigue", "Extra rest", "Fewer tasks"], 1], [112, 6, "Hiring undertrained staff for vacancies increases what?", ["Care quality", "Safety margins", "Error and liability risk", "Team competence"], 2], [113, 6, "Following the ten medication rights helps prevent what?", ["Medication errors", "Patient education", "Accurate charting", "Timely discharge"], 0], [114, 6, "Which is one of the ten medication rights?", ["Right salary", "Right dose", "Right room color", "Right weather"], 1], [115, 6, "Knowing personal limits and asking for help prevents what?", ["Team communication", "Accurate charting", "Unsafe care delivery", "Patient safety"], 2], [116, 6, "How many core elements define negligence and malpractice?", ["Two elements", "Seven elements", "Ten elements", "Four elements"], 3], [117, 6, "The first element of negligence is presence of what?", ["Financial profit", "Duty of care", "Court verdict", "Witness signature"], 1], [118, 6, "Breach of duty means what in negligence?", ["Following protocol", "Documenting care", "Failing care standard", "Checking patient ID"], 2], [119, 6, "For negligence to hold, breach must have what link to harm?", ["Unrelated coincidence", "Later shift change", "Distant rumor", "Direct causal connection"], 3], [120, 6, "If a patient falls without injury, what is missing?", ["Actual harm or damages", "Bed height", "Nurse presence", "Room number"], 0], [121, 6, "Legal liability requires compensating harm due to what?", ["Polite communication", "Timely charting", "Legal responsibility breach", "Safe delegation"], 2], [122, 6, "Requesting a written job description helps nurses know what?", ["Holiday bonus rules", "Parking lot layout", "Meal voucher limits", "Roles and care limits"], 3], [123, 6, "Reporting malfunctioning orthopedic traction promptly helps what?", ["Prevent patient harm", "Delay treatment", "Hide equipment faults", "Increase fall risk"], 0], [124, 6, "The saying 'if not documented, not done' stresses what?", ["Verbal guesses only", "Accurate timely charting", "Delayed memory notes", "Skipping records"], 1], [125, 6, "Proper delegation assigns tasks to whom?", ["Untrained visitors", "Random bystanders", "Unlicensed guests", "Competent qualified staff"], 3], [126, 6, "Renewing professional licensure on time protects what?", ["Legal right to practice", "Cafeteria discounts", "Extra vacation days", "Private parking"], 0], [127, 7, "Rights are defined as individual attributes that need what?", ["Removal", "Protection", "Concealment", "Auction"], 1], [128, 7, "Which is one of the three listed types of rights?", ["Tax rights", "Traffic rights", "Legal rights", "Zoning rights"], 2], [129, 7, "Legal rights are secured and enforced by what?", ["Laws and legal system", "Personal wishes alone", "Ward traditions", "Casual promises"], 0], [130, 7, "Ethical or moral rights are grounded in what?", ["Criminal fines", "Ethical principles", "Tax codes", "Lease contracts"], 1], [131, 7, "Option rights are closely tied to human freedom and what?", ["Forced obedience", "Strict censorship", "Dignity and choice", "Loss of voice"], 2], [132, 7, "Freedom to practice religious beliefs exemplifies what?", ["Criminal fine", "Tort verdict", "Incident report", "Option right"], 3], [133, 7, "Nurses have the right to practice in what environment?", ["Unsafe abusive setting", "Safe and ethical setting", "Lawless workplace", "Punitive environment"], 1], [134, 7, "Nurses can advocate for patients and self without what?", ["Clinical knowledge", "Ethical awareness", "Fear of being fired", "Team respect"], 2], [135, 7, "Nurses have the right to refuse what kind of assignment?", ["Standard vital signs", "Routine handoff", "Basic patient care", "Unsafe overload assignment"], 3], [136, 7, "Responsibility is a duty to complete tasks with what?", ["Consequent accountability", "Zero obligation", "Random effort", "Ignored outcomes"], 0], [137, 7, "Having responsibility relates strongly to which aspect?", ["Private emotion alone", "Casual mood", "Legal role and contract", "Unwritten wish"], 2], [138, 7, "Being responsible reflects what inner quality?", ["Avoidance of tasks", "Indifference to harm", "Blaming others", "Personal awareness and duty"], 3], [139, 7, "A general nurse responsibility is to do what?", ["Alleviate human suffering", "Issue court summons", "Audit bank accounts", "Set property taxes"], 0], [140, 7, "A specific nurse responsibility includes orienting whom?", ["City council members", "Client to ward routine", "Bank auditors", "Delivery drivers"], 1], [141, 7, "Ensuring safe storage of client valuables protects what?", ["Hospital stock", "Cafeteria cash", "Parking gates", "Patient property"], 3], [142, 7, "Teaching discharge instructions helps the patient do what?", ["Continue safe home care", "Skip follow-up visits", "Ignore medications", "Misuse equipment"], 0], [143, 7, "Participating in research and policy supports what?", ["Stagnant routines", "Quality practice growth", "Unsafe shortcuts", "Poor communication"], 1], [144, 7, "Documenting care plans promptly supports what?", ["Forgotten details", "Delayed decisions", "Safe care coordination", "Confused handoffs"], 2], [145, 7, "Unacknowledged rights of nurses and patients cause what?", ["Workplace conflict", "Better teamwork", "Clearer trust", "Higher safety"], 0], [146, 7, "All professional codes share emphasis on honesty and what?", ["Hiding mistakes", "Avoiding harm to others", "Favoring friends", "Ignoring rules"], 1], [147, 7, "Supervising less experienced nurses is part of what?", ["Patient responsibilities", "Criminal sentencing", "Specific nursing duties", "Tax collection"], 2], [148, 8, "Patient responsibilities serve as a companion to what?", ["Hospital tax laws", "Staff payroll rules", "Building codes", "Patient rights"], 3], [149, 8, "Why is patient participation in care encouraged?", ["Replaces medical skill", "Improves care effectiveness", "Eliminates nurse roles", "Delays recovery"], 1], [150, 8, "Patient responsibility is defined as instructions for whom?", ["Only hospital plumbers", "Only security guards", "Patients and families", "Only equipment vendors"], 2], [151, 8, "Being honest with the health team includes sharing what?", ["Neighbor's bank PIN", "Staff home addresses", "Hospital budget plans", "Past health and medications"], 3], [152, 8, "Patients should tell the team about which needs?", ["Religious or cultural needs", "Cafeteria menu prices", "Parking gate codes", "Staff shift schedules"], 0], [153, 8, "Helping in self-care includes sharing what with staff?", ["False symptom reports", "Secret outside drugs", "Ideas on personal care", "Misleading history"], 2], [154, 8, "What should a patient do if unable to follow directions?", ["Hide non-adherence", "Stop all communication", "Blame other patients", "Inform health team members"], 3], [155, 8, "Keeping follow-up appointments on time supports what?", ["Ongoing care continuity", "Missed diagnoses", "Unplanned emergencies", "Wasted resources"], 0], [156, 8, "Following hospital rules and regulations helps maintain what?", ["Ward disruption", "Safe orderly environment", "Noise and confusion", "Safety hazards"], 1], [157, 8, "Respecting other patients and families promotes what?", ["Hospital conflict", "Privacy breaches", "Emotional distress", "Mutual dignity and calm"], 3], [158, 8, "Paying the hospital bill is listed as a patient what?", ["Financial responsibility", "Clinical diagnosis", "Surgical skill", "Nursing license"], 0], [159, 8, "Notifying staff about schedule changes helps whom?", ["Street vendors", "Health care team", "Traffic police", "Bank tellers"], 1], [160, 8, "Sharing family worries with care providers helps what?", ["Ignoring emotional stress", "Hiding risks", "Holistic care planning", "Fragmented care"], 2], [161, 8, "Following the established treatment plan requires what?", ["Cooperating with care team", "Ignoring care instructions", "Self-prescribing secretly", "Skipping follow-ups"], 0], [162, 8, "Viewing the patient as a care team member fosters what?", ["Passive isolation", "Active partnership in care", "Distrust of staff", "Avoidance of care"], 1], [163, 8, "Honesty about current medications prevents what risk?", ["Accurate assessment", "Safe dosing", "Drug interactions or errors", "Clear history"], 2], [164, 8, "Respecting fellow patients includes respecting whom?", ["Only private visitors", "Only hospital staff", "Only security officers", "Other patients' families"], 3], [165, 8, "Clarifying learning needs helps patients understand what?", ["Hospital accounting", "Care steps and recovery", "Staff leave rosters", "Building blueprints"], 1], [166, 8, "Open communication about care barriers supports what?", ["Silent non-compliance", "Avoidable setbacks", "Practical care adjustments", "Poor outcomes"], 2], [167, 8, "Patient responsibilities complement rights by promoting what?", ["Unchecked demands", "Conflict in wards", "Neglected duties", "Balanced care relationships"], 3], [168, 9, "An ethical dilemma involves competing principles with what?", ["No easy clear solution", "An obvious legal rule", "Zero value tension", "A simple math answer"], 0], [169, 9, "In a dilemma, choices often feel like what?", ["Completely effortless", "Risk-free routines", "Equally unsatisfactory", "Purely clerical tasks"], 2], [170, 9, "Resolving a dilemma usually means doing what?", ["Ignoring all ethics", "Abandoning the patient", "Hiding the conflict", "Prioritizing one principle"], 3], [171, 9, "Infant vaccination causing brief pain illustrates what conflict?", ["Beneficence vs non-maleficence", "Autonomy vs justice", "Fidelity vs privacy", "Veracity vs autonomy"], 0], [172, 9, "In infant vaccination, which principle is typically favored?", ["Non-maleficence refusal", "Beneficence", "Secrecy", "Neglect"], 1], [173, 9, "A competent cancer patient refusing chemotherapy shows what?", ["Justice vs fidelity", "Privacy vs veracity", "Duty vs contract", "Autonomy vs beneficence"], 3], [174, 9, "In refusing treatment, autonomy centers on what right?", ["Right to refuse care", "Right to harm others", "Right to break law", "Right to hide records"], 0], [175, 9, "A pregnant trauma patient refusing blood transfusion shows what?", ["Justice vs veracity", "Autonomy vs non-maleficence", "Fidelity vs battery", "Assault vs libel"], 1], [176, 9, "Why is the pregnant trauma case a dilemma for clinicians?", ["No treatment exists", "Consent is automatic", "Refusal risks life and fetus", "No values conflict"], 2], [177, 9, "Two newborns switched after delivery creates what dilemma?", ["Veracity vs non-maleficence", "Autonomy vs justice", "Privacy vs contract", "Delegation vs license"], 0], [178, 9, "In the newborn switch case, veracity involves what?", ["Hiding the baby swap", "Telling truth about switch", "Blaming the parents", "Ignoring the error"], 1], [179, 9, "Protecting a coworker from fallout in the swap relates to what?", ["Patient autonomy", "Informed consent", "Non-maleficence tension", "Routine charting"], 2], [180, 9, "Ethical dilemmas arise for whom in health care?", ["Only hospital janitors", "Only medical suppliers", "Only insurance clerks", "Patients, families, and staff"], 3], [181, 9, "How often do nurses face ethical dilemmas?", ["Only once in a career", "Frequently in daily practice", "Never in clinical wards", "Only during exams"], 1], [182, 9, "Why are life-and-death decisions ethically complex?", ["Single simple rule", "No human emotion", "Mixed values, risks, benefits", "Zero consequences"], 2], [183, 9, "A core feature of a dilemma is competing what?", ["Cafeteria coupons", "Shift uniforms", "Parking spaces", "Moral obligations"], 3], [184, 9, "Choosing one duty in a dilemma often means what?", ["Straining another duty", "Pleasing everyone easily", "Avoiding all judgment", "Eliminating all risk"], 0], [185, 9, "Asking 'to whom do I owe duty?' highlights what?", ["Simple clerical routine", "Fixed equipment specs", "Competing moral loyalties", "Ward floor plans"], 2], [186, 9, "Dilemmas typically center on choosing between what?", ["Two identical recipes", "Two room colors", "Two parking spots", "Two principle options"], 3], [187, 9, "Ethical dilemmas differ from simple errors because they involve what?", ["Conflicting moral values", "Only typing mistakes", "Missing pens", "Late buses"], 0], [188, 10, "Decision making is choosing among alternatives to what?", ["Create confusion", "Solve a problem", "Avoid action", "Delay care"], 1], [189, 10, "Ethical decision making aims to do what?", ["Please loudest voice", "Avoid responsibility", "Rush clinical choices", "Right thing at right time"], 3], [190, 10, "A proper ethical decision should be based on what?", ["Evidence and sound reasoning", "Random guesswork", "Personal anger", "Unchecked rumors"], 0], [191, 10, "A proper ethical decision must also be what?", ["Impossible to carry out", "Realistic and practical", "Hidden from care team", "Legally reckless"], 1], [192, 10, "In ethical decisions, the nurse can act as what?", ["Observer only", "Punisher", "Advocator and educator", "Outsider"], 2], [193, 10, "Step 1 of ethical decision making is to do what?", ["Identify the problem", "Evaluate final outcomes", "Write discharge notes", "Close the chart"], 0], [194, 10, "Step 2 involves collecting information and identifying what?", ["Hospital parking fees", "Conflicting ethical principles", "Cafeteria menus", "Holiday rosters"], 1], [195, 10, "Step 3 focuses on generating what?", ["Final court verdicts", "Billing invoices", "Possible action alternatives", "Shift schedules"], 2], [196, 10, "Step 4, weighing alternatives, asks which question?", ["Fastest shortcut only?", "Cheapest stationery?", "Easiest excuse?", "Most good and least harm?"], 3], [197, 10, "Step 5 requires the decision maker to do what?", ["Ignore all options", "Choose among alternatives", "Forget prior analysis", "Skip implementation"], 1], [198, 10, "Step 6 puts the chosen alternative into what?", ["Secret notebook only", "Indefinite delay", "Actual real-world action", "Unrelated ward"], 2], [199, 10, "Step 7 evaluates results and addresses what?", ["Ignoring side effects", "Skipping follow-up", "Hiding problems", "Outcomes and stakeholder care"], 3], [200, 10, "In Mrs. Huda's case, she refused foot amputation after what?", ["Recovering from diabetic coma", "Having normal blood sugar", "Leaving the hospital", "Refusing admission"], 0], [201, 10, "Mrs. Huda's case highlights conflict between which principles?", ["Veracity vs privacy", "Justice vs libel", "Beneficence vs autonomy", "Fidelity vs fraud"], 2], [202, 10, "In Mrs. Huda's case, beneficence supports what action?", ["Ignoring her condition", "Discharging immediately", "Withholding information", "Amputation to save life"], 3], [203, 10, "In Mrs. Huda's case, autonomy supports what right?", ["Right to decide her care", "Family signing blindly", "Forcing signature", "Ignoring her voice"], 0], [204, 10, "Alternative 1 in Mrs. Huda's case focused on what?", ["Forcing family signature", "Informing and persuading gently", "Abandoning care completely", "Hiding test results"], 1], [205, 10, "Why was Alternative 1 chosen in Mrs. Huda's case?", ["Violates autonomy openly", "Ignores life risk", "Creates team conflict", "Balances life and autonomy"], 3], [206, 10, "Alternative 3 in Mrs. Huda's case was flawed because it what?", ["Bypassed patient autonomy", "Explained risks clearly", "Respected her voice", "Offered time to think"], 0], [207, 10, "After implementing a choice, nurses should also what?", ["Stop all observation", "Monitor patient and support", "Ignore concerns", "Leave the unit"], 1], [208, 10, "Good ethical decision making requires eliminating what?", ["All care plans", "Patient questions", "Unethical options", "Team discussion"], 2], [209, 11, "Consent is defined as permission, approval, or what?", ["Assent", "Refusal", "Coercion", "Deception"], 0], [210, 11, "Informed consent requires knowing risks, benefits, and what?", ["Nurse salary details", "Treatment alternatives", "Hospital stock price", "Staff lunch plans"], 1], [211, 11, "A good consent form uses what kind of language?", ["Obscure legal traps", "Tiny unreadable print", "Simple understandable terms", "Hostile threats"], 2], [212, 11, "Basic consent requirements include explaining what?", ["Staff vacation dates", "Ward paint color", "Parking rates", "Diagnosis, risks, alternatives"], 3], [213, 11, "Expressed consent can be given how?", ["Only via telepathy", "Orally or in writing", "Through silent staring", "By a stranger"], 1], [214, 11, "Verbal consent is often adequate for what?", ["Major open-heart surgery", "Unexplained risky trials", "Routine diagnostic care", "Coerced procedures"], 2], [215, 11, "Implied consent occurs when a patient does what?", ["Signs a formal refusal", "Argues against care", "Leaves the building", "Cooperates without formal form"], 3], [216, 11, "Holding out an arm for a TB skin test shows what?", ["Implied consent", "Battery", "Libel", "Extortion"], 0], [217, 11, "Does implied consent usually need formal chart signing?", ["Yes, always notarized", "Yes, by three lawyers", "No, not typically", "Yes, before walking"], 2], [218, 11, "Invasive procedures or surgery typically require what?", ["Casual hallway nod", "Silent assumption", "Neighbor's approval", "Written informed consent"], 3], [219, 11, "Who is first in statutory surrogate priority order?", ["Spouse unless separated", "Close neighbor", "Distant cousin", "Hospital clerk"], 0], [220, 11, "If no spouse is available, who comes next?", ["Stranger in lobby", "Adult child or majority", "Delivery courier", "Security guard"], 1], [221, 11, "For valid consent, the person must be what?", ["Heavily sedated", "Severely confused", "Unconscious", "Mentally competent adult"], 3], [222, 11, "When a language or hearing barrier exists, provide what?", ["Qualified interpreter", "Guesswork hand signs", "Rushed jargon", "No explanation"], 0], [223, 11, "Consent must be given how to be valid?", ["Under physical threat", "Voluntarily without force", "Under heavy sedation", "Without answers"], 1], [224, 11, "Preoperative consent should be signed before what?", ["Surgery ends completely", "Discharge home", "Pre-op medications given", "Billing starts"], 2], [225, 11, "In an emergency with no surrogate, a surgeon may what?", ["Act to save life", "Wait for paperwork", "Leave patient untreated", "Ask random passerby"], 0], [226, 11, "What is a key nursing role in informed consent?", ["Performing surgery alone", "Witnessing and verifying", "Coercing signature", "Hiding risks"], 1], [227, 11, "Consent is invalid if the client is under what state?", ["Alert and informed", "Calm and consenting", "Sedated or disoriented", "Questioning clearly"], 2], [228, 11, "Seven steps of informed consent include having what?", ["Hidden fine print", "Rushed verbal hints", "Unanswered doubts", "Advance forms and copies"], 3], [229, 11, "State laws regulate age limits and rules for what?", ["Cafeteria coffee prices", "Informed consent validity", "Ward curtain colors", "Shift bell tones"], 1], [230, 12, "An ethical issue requires choosing between what?", ["Two identical towels", "Two lunch forks", "Right and wrong options", "Two wall clocks"], 2], [231, 12, "Abortion and stem cell research are examples of what?", ["Routine vitals", "Shift schedules", "Supply lists", "Ethical issues"], 3], [232, 12, "Confidentiality allows disclosure without consent when what?", ["Required by law or court", "Requested by gossip", "Posted on social media", "Asked out of curiosity"], 0], [233, 12, "Public interest disclosure without consent applies to what?", ["Routine office gossip", "Personal curiosity", "Epidemic disease spread", "Casual chatter"], 2], [234, 12, "Patient advocacy is vital partly because patients are what?", ["Always medical experts", "Immune to stress", "Never needing support", "Vulnerable in illness"], 3], [235, 12, "Advocacy helps improve care where there is what?", ["Lack of fairness or access", "Complete perfection", "Zero need for help", "Full resources"], 0], [236, 12, "Nurse-physician relationships can face tension over what?", ["Cafeteria seating", "Nursing autonomy", "Parking stickers", "Uniform buttons"], 1], [237, 12, "Nursing autonomy means making decisions based on what?", ["Random guesswork", "Ignoring safety rules", "Personal anger", "Professional nursing knowledge"], 3], [238, 12, "Greater nursing autonomy helps improve what?", ["Patient care outcomes", "Careless mistakes", "Team hostility", "Charting omissions"], 0], [239, 12, "Tension among nurses often arises from what?", ["Identical shifts always", "Overlapping roles and supervision", "Zero teamwork", "Empty wards"], 1], [240, 12, "An employer has authority to do what?", ["Set personal beliefs", "Rewrite human anatomy", "Hire and fire staff", "Issue court sentences"], 2], [241, 12, "The nurse-employer relationship is primarily based on what?", ["Formal employment contract", "Casual street friendship", "Family inheritance", "Secret verbal pact"], 0], [242, 12, "Employer-nurse conflicts often stem from what?", ["Shared goals only", "Competing demands and needs", "Identical schedules", "Zero rules"], 1], [243, 12, "Standards of care help nursing practice to do what?", ["Stagnate over time", "Ignore patient safety", "Guide and evaluate care", "Skip accountability"], 2], [244, 12, "Accountability means answering for actions and what?", ["Other people's crimes", "Weather forecasts", "Traffic jams", "Outcomes of those actions"], 3], [245, 12, "Legal accountability relates to training and what?", ["Personal hobbies", "Professional role duties", "Family birthdays", "Favorite colors"], 1], [246, 12, "Moral accountability connects to principles like what?", ["Deception and harm", "Favoritism and bias", "Justice, respect, honesty", "Neglect and silence"], 2], [247, 12, "Responsibility and accountability are best viewed as what?", ["Completely unrelated", "Opposite concepts", "Optional traits", "Closely intertwined"], 3], [248, 12, "Strikes are organized work actions to press what?", ["Employment demands", "Patient harm", "Care neglect", "Law breaking"], 0], [249, 12, "During a strike, nurses should protect whom?", ["Only striking leaders", "Only outside critics", "Patients and community", "No one in care"], 2], [250, 12, "Professionalism principles include appearance, behavior, and what?", ["Carelessness and rudeness", "Secrecy and bias", "Neglect and delay", "Ethics and education"], 3]];
+  var T = [[1, 1, "Ethics prescribes standards of right and wrong human conduct.", 1], [2, 1, "Nursing ethics focuses more on curing disease than caring.", 0], [3, 1, "Bioethics applies ethical principles to health care issues.", 1], [4, 1, "Beliefs are always proven by laboratory experiments.", 0], [5, 1, "Attitude reflects how a person expresses beliefs and values.", 1], [6, 1, "Values remain completely static and never change with maturity.", 0], [7, 1, "Behavior refers to observable actions reflecting attitude.", 1], [8, 1, "Altruism means prioritizing concern for others' well-being.", 1], [9, 1, "Human dignity honors the inherent worth of every person.", 1], [10, 1, "Integrity means acting contrary to ethical standards.", 0], [11, 1, "Social justice supports fair care regardless of background.", 1], [12, 1, "Culture and socializing influence how values develop.", 1], [13, 1, "Technical skill alone replaces ethical grounding in nursing.", 0], [14, 2, "Ethical principles guide thinking in clinical dilemmas.", 1], [15, 2, "Autonomy means allowing a patient to make informed choices.", 1], [16, 2, "Justice in care ignores patient needs when sharing time.", 0], [17, 2, "Veracity requires honesty and avoiding intentional deception.", 1], [18, 2, "Fidelity obligates nurses to honor care commitments faithfully.", 1], [19, 2, "Beneficence means acting to benefit others and prevent harm.", 1], [20, 2, "Non-maleficence means causing harm whenever convenient.", 0], [21, 2, "Confidentiality protects entrusted personal health information.", 1], [22, 2, "Privacy includes protecting bodily integrity during care.", 1], [23, 2, "Patient information may be shared freely with any visitor.", 0], [24, 2, "Drawing curtains during procedures supports patient privacy.", 1], [25, 2, "Verifying patient ID before transfusion protects safety.", 1], [26, 2, "Ethical principles help translate theories into practice.", 1], [27, 3, "A code of ethics states a profession's values and standards.", 1], [28, 3, "Ethical codes may be lower than minimum legal standards.", 0], [29, 3, "One purpose of a nursing code is guiding self-regulation.", 1], [30, 3, "Ethics is external and enforced by government courts.", 0], [31, 3, "Violating ethics automatically carries a criminal sentence.", 0], [32, 3, "Violating the law can lead to legal punishment.", 1], [33, 3, "The fourfold nursing duty includes alleviating suffering.", 1], [34, 3, "Nurses are accountable for their professional judgments.", 1], [35, 3, "Care should be restricted by a patient's religion or race.", 0], [36, 3, "Health records leave the team only by consent or law.", 1], [37, 3, "Advocacy includes protecting patients from unsafe care.", 1], [38, 3, "Continuing education supports professional development.", 1], [39, 3, "The ICN code guides relationships with patients and peers.", 1], [40, 4, "A standard is an expected level of clinical performance.", 1], [41, 4, "Professional standards offer no legal protection to nurses.", 0], [42, 4, "Deviating from a protocol should be documented clearly.", 1], [43, 4, "Standards should be rigid and never allow growth.", 0], [44, 4, "Licensing bodies are one source of care standards.", 1], [45, 4, "Good standards should be realistic and attainable.", 1], [46, 4, "Standards should be reviewed and updated periodically.", 1], [47, 4, "Standards help the public understand expected care.", 1], [48, 4, "Standard 1 addresses responsibility and accountability.", 1], [49, 4, "Standard 2 focuses on knowledge-based practice.", 1], [50, 4, "Standard 4 excludes leadership from nursing practice.", 0], [51, 4, "Standard 6 includes assessment and diagnosis in scope.", 1], [52, 4, "Standard 7 covers client care management interventions.", 1], [53, 5, "A crime violates public law and may bring fines or prison.", 1], [54, 5, "A crime can never occur without prior malicious intent.", 0], [55, 5, "Torts are usually addressed in civil court actions.", 1], [56, 5, "Assault requires actual physical contact with the patient.", 0], [57, 5, "Battery involves touching someone without their consent.", 1], [58, 5, "Extortion uses fear to obtain money or property illegally.", 1], [59, 5, "An accessory is never connected to a wrongful act.", 0], [60, 5, "False imprisonment is unlawful detention against wishes.", 1], [61, 5, "Taking patient photos without consent invades privacy.", 1], [62, 5, "Libel refers to spoken defamation rather than written.", 0], [63, 5, "Slander refers to oral defamation to a third party.", 1], [64, 5, "Fraud involves willful misrepresentation causing harm.", 1], [65, 5, "Incident reports document unusual events with harm risk.", 1], [66, 6, "Malpractice is a form of professional negligence.", 1], [67, 6, "Giving the wrong medication is an example of malpractice.", 1], [68, 6, "Following the ten medication rights reduces error risk.", 1], [69, 6, "Long work shifts and fatigue have no effect on errors.", 0], [70, 6, "Negligence requires four elements to be established.", 1], [71, 6, "Duty of care is the first element of negligence.", 1], [72, 6, "Breach of duty means meeting every care standard.", 0], [73, 6, "Causation requires a link between breach and harm.", 1], [74, 6, "Without harm or damages, a claim of harm fails.", 1], [75, 6, "Legal liability involves compensating harm from breach.", 1], [76, 6, "Prompt documentation supports continuity and protection.", 1], [77, 6, "Delegating tasks to untrained staff is safe practice.", 0], [78, 7, "Rights are individual attributes deserving protection.", 1], [79, 7, "Legal rights are backed by law and legal enforcement.", 1], [80, 7, "Ethical rights always carry criminal court penalties.", 0], [81, 7, "Option rights relate to human freedom and dignity.", 1], [82, 7, "Nurses have the right to a safe working environment.", 1], [83, 7, "Nurses must accept unsafe overloads without question.", 0], [84, 7, "Having responsibility relates to formal duty and role.", 1], [85, 7, "Being responsible reflects personal moral engagement.", 1], [86, 7, "Promoting health and preventing illness are general duties.", 1], [87, 7, "Orienting patients to ward routines is a specific duty.", 1], [88, 7, "Safeguarding client valuables is part of nursing care.", 1], [89, 7, "Ignoring patient rights causes no workplace tension.", 0], [90, 8, "Patient responsibilities complement patient rights.", 1], [91, 8, "Active patient participation improves care delivery.", 1], [92, 8, "Patients should withhold medication history from nurses.", 0], [93, 8, "Sharing cultural or religious needs helps care planning.", 1], [94, 8, "Patients should report when they cannot follow care plans.", 1], [95, 8, "Keeping follow-up appointments supports safe recovery.", 1], [96, 8, "Patients are expected to follow hospital rules.", 1], [97, 8, "Respecting other patients and families is encouraged.", 1], [98, 8, "Paying the hospital bill is a patient responsibility.", 1], [99, 8, "Notifying staff of date changes aids coordination.", 1], [100, 8, "Patient duties apply only to hospital administrators.", 0], [101, 8, "Honesty with the care team supports safe decisions.", 1], [102, 9, "An ethical dilemma involves competing moral principles.", 1], [103, 9, "Dilemmas always have an easy, universally agreed answer.", 0], [104, 9, "A dilemma often presents equally difficult choices.", 1], [105, 9, "Resolving a dilemma may favor one principle over another.", 1], [106, 9, "Infant vaccination illustrates beneficence vs non-maleficence.", 1], [107, 9, "Refusing treatment can create autonomy vs beneficence tension.", 1], [108, 9, "Refusing emergency blood transfusion can create autonomy vs non-maleficence conflict.", 1], [109, 9, "Switching newborns at delivery can create a veracity dilemma.", 1], [110, 9, "Ethical dilemmas can affect patients, families, and nurses.", 1], [111, 9, "Nurses rarely face ethical dilemmas in clinical settings.", 0], [112, 9, "Dilemmas involve weighing values, risks, and benefits.", 1], [113, 9, "Choosing one obligation in a dilemma may strain another.", 1], [114, 10, "Decision making selects a course of action among options.", 1], [115, 10, "Ethical decision making aims to do what is right timely.", 1], [116, 10, "Sound ethical decisions ignore evidence and feasibility.", 0], [117, 10, "Nurses can serve as advocates and educators in decisions.", 1], [118, 10, "Identifying the problem is the first step in the process.", 1], [119, 10, "Collecting information precedes weighing alternatives.", 1], [120, 10, "Weighing alternatives asks which option does least harm.", 1], [121, 10, "Implementing a choice is the final step of the process.", 0], [122, 10, "Evaluating results checks outcomes and stakeholder concerns.", 1], [123, 10, "Mrs. Huda refused foot amputation after regaining consciousness.", 1], [124, 10, "Mrs. Huda's case involved beneficence versus autonomy.", 1], [125, 10, "Unethical options should be identified and ruled out.", 1], [126, 11, "Consent means permission, approval, or assent.", 1], [127, 11, "Informed consent omits risks and treatment alternatives.", 0], [128, 11, "Consent forms should use clear, understandable language.", 1], [129, 11, "Expressed consent can be either oral or written.", 1], [130, 11, "Verbal consent is often used for routine procedures.", 1], [131, 11, "Implied consent requires a formal signed contract.", 0], [132, 11, "Offering an arm for a TB test shows implied consent.", 1], [133, 11, "A patient's spouse is first in statutory surrogate order.", 1], [134, 11, "An interpreter should assist when language barriers exist.", 1], [135, 11, "Sedated or confused clients can give valid consent.", 0], [136, 11, "Pre-op consent is signed before pre-op medications.", 1], [137, 11, "Nurses verify and witness informed consent processes.", 1], [138, 12, "An ethical issue requires choosing between moral options.", 1], [139, 12, "Abortion and stem cell research are ethical issues.", 1], [140, 12, "Confidentiality never permits disclosure without consent.", 0], [141, 12, "Public health epidemics may justify non-consensual disclosure.", 1], [142, 12, "Patients are often vulnerable and need nursing advocacy.", 1], [143, 12, "Nursing autonomy means independent judgment within scope.", 1], [144, 12, "Overlapping roles and supervision can cause nurse tension.", 1], [145, 12, "An employer has authority to hire and fire staff.", 1], [146, 12, "The nurse-employer relationship is based on a contract.", 1], [147, 12, "Accountability means answering for actions and outcomes.", 1], [148, 12, "During strikes, nurses must still safeguard patients.", 1], [149, 12, "Professionalism includes appearance, ethics, and continuing education.", 1], [150, 12, "Benefits of professionalism include greater respect from peers.", 1]];
+  function split(rows) {
+    const p = Math.ceil(rows.length / 10), sz = Math.ceil(rows.length / p);
+    return Array.from({ length: p }, (_2, k3) => rows.slice(k3 * sz, (k3 + 1) * sz));
+  }
+  var tfq = (i, r) => ({ n: i + 1, text: r[2], correct: r[3] === 1 ? 0 : 1, options: [
+    { text: "True (\u0635\u062D)", why: r[3] === 1 ? ok : "\u063A\u0644\u0637. \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D \u062D\u0633\u0628 \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: False" },
+    { text: "False (\u063A\u0644\u0637)", why: r[3] === 0 ? ok : "\u063A\u0644\u0637. \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D \u062D\u0633\u0628 \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: True" }
+  ] });
+  var ETHICS = CH.flatMap(([c, name]) => {
+    const group = `Chapter ${c}: ${name}`;
+    const mq = split(M2.filter((r) => r[1] === c)).map((part, k3) => quiz(`ethics-c${c}-mcq-${k3 + 1}`, group, `MCQ \xB7 \u0627\u062E\u062A\u0628\u0627\u0631 ${k3 + 1} \xB7 \u0623\u0633\u0626\u0644\u0629 ${part[0][0]} \u0625\u0644\u0649 ${part[part.length - 1][0]}`, S3, part.map((r, i) => mk2(i + 1, r[2], r[3], r[4]))));
+    const tq = split(T.filter((r) => r[1] === c)).map((part, k3) => quiz(`ethics-c${c}-tf-${k3 + 1}`, group, `True/False \xB7 \u0627\u062E\u062A\u0628\u0627\u0631 ${k3 + 1} \xB7 \u0623\u0633\u0626\u0644\u0629 ${part[0][0]} \u0625\u0644\u0649 ${part[part.length - 1][0]}`, S3, part.map((r, i) => tfq(i, r))));
+    return [...mq, ...tq];
+  });
+
   // src/questions-data.ts
   var SUBJECT_QUIZZES = [
     {
@@ -16337,6 +16359,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   SUBJECT_QUIZZES[0].lectures.push(...INFECTION, ...VITAL, ...NEEDS, ...PROCESS, ...COMM, ...DOC, ...PAIN, ...HEALTH);
   SUBJECT_QUIZZES.push({ key: "biochemistry", title: "Biochemistry & Nutrition", hint: "MED123", lectures: BIOCHEM });
   SUBJECT_QUIZZES.splice(1, 0, { key: "nursing-clinical", title: "Fundamentals of Nursing (\u0639\u0645\u0644\u064A)", hint: "AHN1412", lectures: CLINICAL });
+  SUBJECT_QUIZZES.push({ key: "nursing-ethics", title: "Nursing Ethics", hint: "Dr. Noha Omer", lectures: ETHICS });
   var MAX_Q = 10;
   for (const subj of SUBJECT_QUIZZES) {
     subj.lectures = subj.lectures.flatMap((l2) => {
@@ -17023,7 +17046,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var LETTERS = ["A", "B", "C", "D", "E"];
   function QuestionItem({ q: q3, picked, onPick, onReset }) {
     const done = picked !== null;
-    const ok = picked === q3.correct;
+    const ok2 = picked === q3.correct;
     const noKey = q3.correct < 0;
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "sab-q", children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { className: "sab-q-text", dir: "ltr", children: [
@@ -17050,9 +17073,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         q3.note ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "sab-q-note", children: q3.note }) : null,
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button is-compact", onClick: onReset, children: "\u062C\u0631\u0651\u0628 \u062A\u0627\u0646\u064A" })
       ] }) : null,
-      done && !noKey ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "sab-q-exp " + (ok ? "is-right" : "is-wrong"), children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { children: ok ? "\u0625\u062C\u0627\u0628\u062A\u0643 \u0635\u062D \u2705" : "\u0625\u062C\u0627\u0628\u062A\u0643 \u063A\u0644\u0637 \u274C" }),
-        !ok ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: q3.options[picked].why.replace(/^غلط\.\s*/, "\u0644\u064A\u0647 \u063A\u0644\u0637\u061F ") }) : null,
+      done && !noKey ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "sab-q-exp " + (ok2 ? "is-right" : "is-wrong"), children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { children: ok2 ? "\u0625\u062C\u0627\u0628\u062A\u0643 \u0635\u062D \u2705" : "\u0625\u062C\u0627\u0628\u062A\u0643 \u063A\u0644\u0637 \u274C" }),
+        !ok2 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { children: q3.options[picked].why.replace(/^غلط\.\s*/, "\u0644\u064A\u0647 \u063A\u0644\u0637\u061F ") }) : null,
         /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("p", { children: [
           /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { children: "\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D:" }),
           " ",
@@ -17082,8 +17105,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           el2.select();
           el2.setSelectionRange(0, text.length + 1);
         }
-        const ok = document.execCommand && document.execCommand("copy");
-        setState(ok ? "ok" : "fail");
+        const ok2 = document.execCommand && document.execCommand("copy");
+        setState(ok2 ? "ok" : "fail");
       } catch {
         setState("fail");
       }
