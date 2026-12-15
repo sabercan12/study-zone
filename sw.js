@@ -1,5 +1,5 @@
 /* Study Zone PWA mirror - offline cache */
-const CACHE = 'studyzone-v16';
+const CACHE = 'studyzone-v17';
 const ASSETS = [
   './',
   'index.html',
@@ -30,7 +30,14 @@ const ASSETS = [
   'assets/TJS74L7U.ttf',
   'assets/WM77GZQE.ttf',
   'assets/YJC34LE6.ttf',
-  'assets/ZITNQAWX.woff2'
+  'assets/ZITNQAWX.woff2',
+  'prayer/assets/ReadexPro-arabic-DiwT_uOQ.woff2',
+  'prayer/assets/ReadexPro-latin--ekFhJJC.woff2',
+  'prayer/assets/index-4UqaDo3n.css',
+  'prayer/assets/index-BruW3pFh.js',
+  'prayer/',
+  'prayer/index.html',
+  'prayer/quran.json'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(
@@ -48,9 +55,13 @@ self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET' || url.origin !== location.origin) return;
   if (event.request.mode === 'navigate') {
-    event.respondWith(
-      caches.match('index.html', { ignoreSearch: true }).then(hit => hit || fetch(event.request))
-    );
+    // صفحة الصلاة ليها شِل لوحدها، والباقي بيروح لشِل التطبيق.
+    event.respondWith((async () => {
+      const isPrayer = /\/prayer\/(index\.html)?$/.test(url.pathname);
+      const key = isPrayer ? 'prayer/index.html' : 'index.html';
+      const hit = await caches.match(key, { ignoreSearch: true });
+      return hit || fetch(event.request);
+    })());
     return;
   }
   event.respondWith(
