@@ -17848,7 +17848,6 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var import_jsx_runtime28 = __toESM(require_jsx_runtime());
   var DEBUG_OPEN = null;
   var DEBUG_Q = 0;
-  var DEBUG_CAMP_FORM = false;
   var DEBUG_FILES = null;
   var DEBUG_A = {};
   function ansOf(res, l2) {
@@ -18503,8 +18502,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const link = Array.from(document.querySelectorAll("nav a")).find((a) => (a.textContent ?? "").includes("\u0623\u0633\u0626\u0644\u062A\u064A"));
     link?.click();
   }
-  function CampView({ camp, done, toggle, onDelete }) {
-    const [confirming, setConfirming] = import_react31.default.useState(false);
+  function CampView({ camp, done, toggle }) {
     const [expanded, setExpanded] = import_react31.default.useState({});
     const files = campFiles(camp.subject);
     const plan = splitDays(files.length, camp.days);
@@ -18512,23 +18510,14 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const doneCount = files.filter((f2) => done[`${camp.id}:${f2.id}`]).length;
     const pct = files.length ? Math.round(doneCount / files.length * 100) : 0;
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("section", { className: "sab-camp", style: { ["--acc"]: ACC[camp.subject] }, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "sab-camp-head", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { dir: "auto", children: AR_NAMES[camp.subject] }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-lec-size", children: [
-            camp.days,
-            " \u064A\u0648\u0645 \xB7 \u0628\u064A\u0628\u062F\u0623 ",
-            arDate(camp.start)
-          ] })
-        ] }),
-        confirming ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-camp-confirm", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: "\u062A\u0645\u0633\u062D \u0627\u0644\u0645\u0639\u0633\u0643\u0631 \u062F\u0647\u061F" }),
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button is-compact sab-camp-del", onClick: onDelete, children: "\u0623\u064A\u0648\u0647\u060C \u0627\u0645\u0633\u062D" }),
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button is-compact", onClick: () => setConfirming(false), children: "\u0644\u0623" })
-        ] }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button is-compact sab-camp-del", onClick: () => setConfirming(true), children: "\u0627\u0645\u0633\u062D" })
-      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "sab-camp-head", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { dir: "auto", children: AR_NAMES[camp.subject] }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-lec-size", children: [
+          camp.days,
+          " \u064A\u0648\u0645 \xB7 \u0628\u064A\u0628\u062F\u0623 ",
+          arDate(camp.start)
+        ] })
+      ] }) }),
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "sab-camp-bar", role: "progressbar", "aria-valuenow": pct, "aria-valuemin": 0, "aria-valuemax": 100, children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { style: { width: pct + "%" } }) }),
       /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-camp-pct", children: [
         "\u062E\u0644\u0635\u062A ",
@@ -18612,10 +18601,61 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       })
     ] });
   }
+  var CAMP_TABS = [
+    { key: "days", label: "\u0627\u0644\u0623\u064A\u0627\u0645", hint: "\u062E\u0637\u0629 \u0643\u0644 \u064A\u0648\u0645 \u0648\u0645\u062D\u0627\u0636\u0631\u0627\u062A\u0647" },
+    { key: "pour", label: "\u0635\u0628 \u0627\u0644\u0645\u0648\u0627\u062F", hint: "\u0627\u062E\u062A\u0627\u0631 \u0627\u0644\u0645\u0627\u062F\u0629 \u0648\u0648\u0632\u0651\u0639\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u0623\u064A\u0627\u0645" },
+    { key: "settings", label: "\u0625\u0639\u062F\u0627\u062F\u0627\u062A", hint: "\u0639\u062F\u0651\u0644 \u0627\u0644\u0623\u064A\u0627\u0645 \u0648\u0627\u0644\u0628\u062F\u0627\u064A\u0629 \u0623\u0648 \u0627\u0645\u0633\u062D \u0627\u0644\u0645\u0639\u0633\u0643\u0631" }
+  ];
+  function StackedTabs({ tabs, active, onPick, panels }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "sab-stack", children: tabs.map((t) => {
+      const open = active === t.key;
+      return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "sab-stack-item" + (open ? " is-open" : ""), children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: "sab-stack-row", "aria-expanded": open, onClick: () => onPick(t.key), children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-stack-text", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { dir: "auto", children: t.label }),
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "sab-lec-size", children: t.hint })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "sab-stack-chev", "aria-hidden": "true", children: open ? "\u25B2" : "\u25BC" })
+        ] }),
+        open ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("div", { className: "sab-stack-body", children: panels[t.key] }) : null
+      ] }, t.key);
+    }) });
+  }
+  function CampSettingsRow({ camp, onChange, onDelete }) {
+    const [confirming, setConfirming] = import_react31.default.useState(false);
+    const n = campFiles(camp.subject).length;
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("li", { className: "sab-camp-set", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "sab-camp-set-head", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { dir: "auto", children: AR_NAMES[camp.subject] }),
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-lec-size", children: [
+          n,
+          " \u0645\u0644\u0641 \xB7 ",
+          camp.days,
+          " \u064A\u0648\u0645 \xB7 \u0628\u064A\u0628\u062F\u0623 ",
+          arDate(camp.start)
+        ] })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("label", { children: [
+        "\u0639\u062F\u062F \u0627\u0644\u0623\u064A\u0627\u0645",
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("input", { type: "number", min: 1, max: 60, value: camp.days, onChange: (e2) => onChange({ days: Math.max(1, Math.min(60, Math.floor(Number(e2.target.value)) || 1)) }) })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("label", { children: [
+        "\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0628\u062F\u0627\u064A\u0629",
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("input", { type: "date", value: camp.start, onChange: (e2) => onChange({ start: e2.target.value }) })
+      ] }),
+      confirming ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-camp-confirm", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { children: "\u062A\u0645\u0633\u062D \u0627\u0644\u0645\u0639\u0633\u0643\u0631 \u062F\u0647\u061F" }),
+        " ",
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button is-compact sab-camp-del", onClick: onDelete, children: "\u0623\u064A\u0648\u0647\u060C \u0627\u0645\u0633\u062D" }),
+        " ",
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button is-compact", onClick: () => setConfirming(false), children: "\u0644\u0623" })
+      ] }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button is-compact sab-camp-del", onClick: () => setConfirming(true), children: "\u0627\u0645\u0633\u062D \u0627\u0644\u0645\u0639\u0633\u0643\u0631" })
+    ] });
+  }
   function Camp() {
     const [camps, setCamps] = yl("camp.list.v1", []);
     const [done, setDone] = yl("camp.done.v1", {});
-    const [creating, setCreating] = import_react31.default.useState(DEBUG_CAMP_FORM);
+    const [tab, setTab] = import_react31.default.useState("days");
     const [subject, setSubject] = import_react31.default.useState("nursing");
     const [days, setDays] = import_react31.default.useState(7);
     const [start, setStart] = import_react31.default.useState(() => cairoDay(/* @__PURE__ */ new Date()));
@@ -18623,45 +18663,51 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const create = () => {
       const d = Math.max(1, Math.min(60, Math.floor(days) || 1));
       setCamps((c) => [...c, { id: "c" + Date.now().toString(36), subject, days: d, start }]);
-      setCreating(false);
+      setTab("days");
+    };
+    const patch = (id2, p) => setCamps((l2) => l2.map((c) => c.id === id2 ? { ...c, ...p } : c));
+    const remove = (id2) => setCamps((l2) => l2.filter((c) => c.id !== id2));
+    const panels = {
+      days: camps.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "sab-empty", children: "\u0645\u0641\u064A\u0634 \u0645\u0639\u0633\u0643\u0631\u0627\u062A \u0644\u0633\u0647. \u0627\u0641\u062A\u062D \xAB\u0635\u0628 \u0627\u0644\u0645\u0648\u0627\u062F\xBB \u0648\u0627\u0639\u0645\u0644 \u0623\u0648\u0644 \u0645\u0639\u0633\u0643\u0631." }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(import_jsx_runtime28.Fragment, { children: camps.map((c) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CampView, { camp: c, done, toggle: (k3) => setDone((d) => ({ ...d, [k3]: !d[k3] })) }, c.id)) }),
+      pour: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "sab-camp-form", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("label", { children: [
+            "\u0627\u0644\u0645\u0627\u062F\u0629",
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("select", { value: subject, onChange: (e2) => setSubject(e2.target.value), children: Object.keys(AR_NAMES).filter((k3) => (LECTURES[k3] ?? []).length > 0).map((k3) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("option", { value: k3, children: AR_NAMES[k3] }, k3)) })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("label", { children: [
+            "\u0639\u062F\u062F \u0627\u0644\u0623\u064A\u0627\u0645",
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("input", { type: "number", min: 1, max: 60, value: days, onChange: (e2) => setDays(Number(e2.target.value)) })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("label", { children: [
+            "\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0628\u062F\u0627\u064A\u0629",
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("input", { type: "date", value: start, onChange: (e2) => setStart(e2.target.value) })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-lec-size", children: [
+            "\u0647\u064A\u062A\u0648\u0632\u0639 ",
+            nFiles,
+            " \u0645\u0644\u0641 \u0639\u0644\u0649 ",
+            Math.max(1, Math.floor(days) || 1),
+            " \u064A\u0648\u0645."
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "sab-camp-actions", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button", onClick: create, children: "\u0635\u0628\u0651\u0647\u0627 \u0648\u0627\u0628\u062F\u0623 \u0627\u0644\u0645\u0639\u0633\u0643\u0631" }) })
+        ] }),
+        camps.length ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ul", { className: "sab-camp-sum", children: camps.map((c) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("li", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { dir: "auto", children: AR_NAMES[c.subject] }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-lec-size", children: [
+            campFiles(c.subject).length,
+            " \u0645\u0644\u0641 \u0639\u0644\u0649 ",
+            c.days,
+            " \u064A\u0648\u0645 \xB7 \u0628\u064A\u0628\u062F\u0623 ",
+            arDate(c.start)
+          ] })
+        ] }, c.id)) }) : null
+      ] }),
+      settings: camps.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "sab-empty", children: "\u0645\u0641\u064A\u0634 \u0645\u0639\u0633\u0643\u0631 \u062A\u0639\u062F\u0651\u0644 \u0625\u0639\u062F\u0627\u062F\u0627\u062A\u0647." }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ul", { className: "sab-camp-sets", children: camps.map((c) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(CampSettingsRow, { camp: c, onChange: (p) => patch(c.id, p), onDelete: () => remove(c.id) }, c.id)) })
     };
     return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(Vo, { label: "\u0627\u0644\u0645\u0639\u0633\u0643\u0631", heading: "\u0645\u0639\u0633\u0643\u0631 \u0627\u0644\u0645\u0630\u0627\u0643\u0631\u0629", children: [
       /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(qo, { children: "\u0627\u062E\u062A\u0627\u0631 \u0645\u0627\u062F\u0629 \u0648\u0639\u062F\u062F \u0623\u064A\u0627\u0645 \u0648\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0628\u062F\u0627\u064A\u0629\u060C \u0648\u0627\u0644\u0635\u0641\u062D\u0629 \u0628\u062A\u0648\u0632\u0651\u0639 \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0645\u0627\u062F\u0629 \u0639\u0644\u0649 \u0627\u0644\u0623\u064A\u0627\u0645. \u0639\u0644\u0651\u0645 \u0639\u0644\u0649 \u0643\u0644 \u0645\u062D\u0627\u0636\u0631\u0629 \u0644\u0645\u0627 \u062A\u062E\u0644\u0635\u0647\u0627. \u0627\u0644\u0645\u0639\u0633\u0643\u0631\u0627\u062A \u0628\u062A\u062A\u062D\u0641\u0638 \u0641\u064A \u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0628\u062A\u0627\u0639\u0643 \u0628\u0633 (\u0632\u064A \u0646\u062A\u0627\u064A\u062C \u0627\u0644\u0623\u0633\u0626\u0644\u0629)\u060C \u064A\u0639\u0646\u064A \u0639\u0644\u0649 \u0646\u0641\u0633 \u0627\u0644\u062C\u0647\u0627\u0632 \u0648\u0627\u0644\u0645\u062A\u0635\u0641\u062D." }),
-      !creating ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "sab-open", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button", onClick: () => setCreating(true), children: "\u0645\u0639\u0633\u0643\u0631 \u062C\u062F\u064A\u062F" }) }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: "sab-camp-form", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("label", { children: [
-          "\u0627\u0644\u0645\u0627\u062F\u0629",
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("select", { value: subject, onChange: (e2) => setSubject(e2.target.value), children: Object.keys(AR_NAMES).filter((k3) => (LECTURES[k3] ?? []).length > 0).map((k3) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("option", { value: k3, children: AR_NAMES[k3] }, k3)) })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("label", { children: [
-          "\u0639\u062F\u062F \u0627\u0644\u0623\u064A\u0627\u0645",
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("input", { type: "number", min: 1, max: 60, value: days, onChange: (e2) => setDays(Number(e2.target.value)) })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("label", { children: [
-          "\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0628\u062F\u0627\u064A\u0629",
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("input", { type: "date", value: start, onChange: (e2) => setStart(e2.target.value) })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-lec-size", children: [
-          "\u0647\u064A\u062A\u0648\u0632\u0639 ",
-          nFiles,
-          " \u0645\u0644\u0641 \u0639\u0644\u0649 ",
-          Math.max(1, Math.floor(days) || 1),
-          " \u064A\u0648\u0645."
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-camp-actions", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button", onClick: create, children: "\u0627\u0628\u062F\u0623 \u0627\u0644\u0645\u0639\u0633\u0643\u0631" }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "file-button is-compact", onClick: () => setCreating(false), children: "\u0625\u0644\u063A\u0627\u0621" })
-        ] })
-      ] }),
-      camps.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "sab-empty", children: "\u0645\u0641\u064A\u0634 \u0645\u0639\u0633\u0643\u0631\u0627\u062A \u0644\u0633\u0647. \u0627\u0639\u0645\u0644 \u0623\u0648\u0644 \u0645\u0639\u0633\u0643\u0631." }) : camps.map((c) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(
-        CampView,
-        {
-          camp: c,
-          done,
-          toggle: (k3) => setDone((d) => ({ ...d, [k3]: !d[k3] })),
-          onDelete: () => setCamps((l2) => l2.filter((x2) => x2.id !== c.id))
-        },
-        c.id
-      ))
+      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(StackedTabs, { tabs: CAMP_TABS, active: tab, onPick: setTab, panels })
     ] });
   }
   var cairoToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(/* @__PURE__ */ new Date());

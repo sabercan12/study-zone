@@ -1,5 +1,5 @@
 /* Study Zone PWA mirror - offline cache */
-const CACHE = 'studyzone-v16';
+const CACHE = 'studyzone-v19';
 const ASSETS = [
   './',
   'index.html',
@@ -30,7 +30,7 @@ const ASSETS = [
   'assets/TJS74L7U.ttf',
   'assets/WM77GZQE.ttf',
   'assets/YJC34LE6.ttf',
-  'assets/ZITNQAWX.woff2'
+  'assets/ZITNQAWX.woff2',
 ];
 self.addEventListener('install', event => {
   event.waitUntil(
