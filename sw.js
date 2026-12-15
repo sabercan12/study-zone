@@ -1,5 +1,5 @@
 /* Study Zone PWA mirror - offline cache */
-const CACHE = 'studyzone-v20';
+const CACHE = 'studyzone-v21';
 const ASSETS = [
   './',
   'index.html',
@@ -30,7 +30,7 @@ const ASSETS = [
   'assets/TJS74L7U.ttf',
   'assets/WM77GZQE.ttf',
   'assets/YJC34LE6.ttf',
-  'assets/ZITNQAWX.woff2',,
+  'assets/ZITNQAWX.woff2',
   'prayer/assets/ReadexPro-arabic-DiwT_uOQ.woff2',
   'prayer/assets/ReadexPro-latin--ekFhJJC.woff2',
   'prayer/assets/index-BHzAWVNM.js',
