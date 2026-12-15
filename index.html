@@ -448,23 +448,4 @@
  void loadStyles().then(loadScript).catch(() => send('load-failed', null));
  send('handshake', null);
  if (!nativeHost) send('modal-viewport', null);
-})();</script><script>
-/* قسم الصلاة: بيتضاف في نفس قائمة الأقسام، وبيتبني تاني لو التطبيق عمل ريندر. */
-(function () {
-  function inject() {
-    var nav = document.querySelector('.sab-menu-list');
-    if (!nav || nav.querySelector('#sz-prayer-link')) return;
-    var tpl = nav.querySelector('a');
-    if (!tpl) return;
-    var a = tpl.cloneNode(true);
-    a.id = 'sz-prayer-link';
-    a.href = 'prayer/';
-    a.removeAttribute('aria-current');
-    a.className = (tpl.className || '').replace(/\b(is-active|active)\b/g, '').trim();
-    a.textContent = '🕌 الصلاة';
-    nav.appendChild(a);
-  }
-  inject();
-  new MutationObserver(inject).observe(document.documentElement, { childList: true, subtree: true });
-})();
-</script></body></html>
+})();</script></body></html>
