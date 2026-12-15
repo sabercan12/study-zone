@@ -16222,6 +16222,1132 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     return [...mq, ...tq];
   });
 
+  // src/qz-anatomy.ts
+  var ANATOMY = [
+    {
+      id: "anat-b2-0",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0623\u0646\u0648\u0627\u0639 \u0627\u0644\u0639\u0638\u0627\u0645",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 2\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Which of the following is an example of a long bone?", correct: -1, options: [{ text: "Vertebra", why: "" }, { text: "Femur", why: "" }, { text: "Patella", why: "" }, { text: "Maxilla", why: "" }] },
+        { n: 2, text: "What is the shaft of a long bone called?", correct: -1, options: [{ text: "Epiphysis", why: "" }, { text: "Diaphysis", why: "" }, { text: "Periosteum", why: "" }, { text: "Endosteum", why: "" }] },
+        { n: 3, text: "Which type of cartilage covers the articular surface of epiphysis?", correct: -1, options: [{ text: "Elastic cartilage", why: "" }, { text: "Fibrocartilage", why: "" }, { text: "Hyaline cartilage", why: "" }, { text: "Calcified cartilage", why: "" }] },
+        { n: 4, text: "What structure separates the epiphysis and diaphysis in growing long bones?", correct: -1, options: [{ text: "Periosteum", why: "" }, { text: "Medullary cavity", why: "" }, { text: "Epiphyseal plate", why: "" }, { text: "Endosteum", why: "" }] },
+        { n: 5, text: "Which of the following is a short bone?", correct: -1, options: [{ text: "Scapula", why: "" }, { text: "Carpal bone", why: "" }, { text: "Vertebra", why: "" }, { text: "Femur", why: "" }] },
+        { n: 6, text: "Flat bones include which of the following?", correct: -1, options: [{ text: "Patella", why: "" }, { text: "Skull roof bones", why: "" }, { text: "Carpal bones", why: "" }, { text: "Vertebrae", why: "" }] },
+        { n: 7, text: "Pneumatic bones are characterized by:", correct: -1, options: [{ text: "Having irregular shapes", why: "" }, { text: "Containing air sinuses", why: "" }, { text: "Being embedded in tendons", why: "" }, { text: "Forming the shaft of long bones", why: "" }] },
+        { n: 8, text: "Which of the following is a function of pneumatic bones?", correct: -1, options: [{ text: "Increase bone length", why: "" }, { text: "Decrease skull weight", why: "" }, { text: "Protect tendons", why: "" }, { text: "Store bone marrow", why: "" }] },
+        { n: 9, text: "Which bone type is represented by the vertebrae?", correct: -1, options: [{ text: "Long bone", why: "" }, { text: "Flat bone", why: "" }, { text: "Irregular bone", why: "" }, { text: "Sesamoid bone", why: "" }] },
+        { n: 10, text: "Sesamoid bones are typically found embedded in:", correct: -1, options: [{ text: "Ligaments", why: "" }, { text: "Muscle tendons", why: "" }, { text: "Cartilage plates", why: "" }, { text: "Bone marrow", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b2-1",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0648\u0638\u0627\u0626\u0641 \u0627\u0644\u0647\u064A\u0643\u0644 \u0627\u0644\u0639\u0638\u0645\u064A",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 2\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Which of the following is NOT a function of the skeleton?", correct: -1, options: [{ text: "Protecting vital organs", why: "" }, { text: "Forming blood elements", why: "" }, { text: "Producing hormones", why: "" }, { text: "Storing calcium salts", why: "" }] },
+        { n: 2, text: "Which part of the skeleton protects the brain?", correct: -1, options: [{ text: "Thoracic cage", why: "" }, { text: "Skull", why: "" }, { text: "Vertebral column", why: "" }, { text: "Pelvis", why: "" }] },
+        { n: 3, text: "The thoracic cage mainly protects which organs?", correct: -1, options: [{ text: "Brain and spinal cord", why: "" }, { text: "Heart and lungs", why: "" }, { text: "Stomach and intestines", why: "" }, { text: "kidneys and liver", why: "" }] },
+        { n: 4, text: "Which of the following transmits the weight of the head and trunk to the pelvis?", correct: -1, options: [{ text: "Skull", why: "" }, { text: "Sternum", why: "" }, { text: "Vertebral column", why: "" }, { text: "Ribs", why: "" }] },
+        { n: 5, text: "Bone marrow is responsible for:", correct: -1, options: [{ text: "Storing calcium salts", why: "" }, { text: "Forming blood elements", why: "" }, { text: "Producing cartilage", why: "" }, { text: "Supporting body weight", why: "" }] },
+        { n: 6, text: "Which of the following is part of the axial skeleton?", correct: -1, options: [{ text: "Femur", why: "" }, { text: "Mandible", why: "" }, { text: "Humerus", why: "" }, { text: "Tibia", why: "" }] },
+        { n: 7, text: "The appendicular skeleton includes:", correct: -1, options: [{ text: "Skull and ribs", why: "" }, { text: "Sternum and vertebral column", why: "" }, { text: "Bones of upper and lower limbs", why: "" }, { text: "Mandible and hyoid bone", why: "" }] },
+        { n: 8, text: "Which of the following bones belongs to the axial skeleton?", correct: -1, options: [{ text: "Scapula", why: "" }, { text: "Radius", why: "" }, { text: "Hyoid bone", why: "" }, { text: "Fibula", why: "" }] },
+        { n: 9, text: "Which of the following bones is part of the appendicular skeleton?", correct: -1, options: [{ text: "Sternum", why: "" }, { text: "Ribs", why: "" }, { text: "Vertebral column", why: "" }, { text: "Humerus", why: "" }] },
+        { n: 10, text: "The skeleton provides surface area for:", correct: -1, options: [{ text: "Calcium storage", why: "" }, { text: "Muscular attachment", why: "" }, { text: "Hormone secretion", why: "" }, { text: "Nerve conduction", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b2-2",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u063A\u0636\u0627\u0631\u064A\u0641",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 2\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Which of the following is NOT a property of cartilage?", correct: -1, options: [{ text: "Tough and resilient", why: "" }, { text: "Contains blood vessels", why: "" }, { text: "Provides resistance to compression", why: "" }, { text: "Has chondrocytes and matrix", why: "" }] },
+        { n: 2, text: "How does cartilage receive its nutrition?", correct: -1, options: [{ text: "Direct blood supply", why: "" }, { text: "Diffusion from perichondrium vessels", why: "" }, { text: "Through lymphatic drainage", why: "" }, { text: "Via nerve endings", why: "" }] },
+        { n: 3, text: "Which cells are found in cartilage?", correct: -1, options: [{ text: "Osteocytes", why: "" }, { text: "Chondrocytes", why: "" }, { text: "Fibroblasts", why: "" }, { text: "Adipocytes", why: "" }] },
+        { n: 4, text: "What is the main function of cartilage?", correct: -1, options: [{ text: "Hormone secretion", why: "" }, { text: "Prevent friction and resist compression", why: "" }, { text: "Calcium storage", why: "" }, { text: "Blood formation", why: "" }] },
+        { n: 5, text: "Which type of cartilage has a glass-like translucent matrix?", correct: -1, options: [{ text: "White fibrocartilage", why: "" }, { text: "Yellow elastic fibrocartilage", why: "" }, { text: "Hyaline cartilage", why: "" }, { text: "Calcified cartilage", why: "" }] },
+        { n: 6, text: "Where is hyaline cartilage found?", correct: -1, options: [{ text: "Intervertebral discs", why: "" }, { text: "Epiphyseal plates of long bones", why: "" }, { text: "Auricle of ear", why: "" }, { text: "Symphysis pubis", why: "" }] },
+        { n: 7, text: "Which type of cartilage is rich in collagen fibers?", correct: -1, options: [{ text: "Hyaline cartilage", why: "" }, { text: "White fibrocartilage", why: "" }, { text: "Yellow elastic fibrocartilage", why: "" }, { text: "None of the above", why: "" }] },
+        { n: 8, text: "White fibrocartilage is present in which of the following?", correct: -1, options: [{ text: "Costal cartilage", why: "" }, { text: "Tracheal rings", why: "" }, { text: "Intervertebral discs", why: "" }, { text: "Epiglottis", why: "" }] },
+        { n: 9, text: "Which type of cartilage is rich in elastic fibers?", correct: -1, options: [{ text: "Hyaline cartilage", why: "" }, { text: "White fibrocartilage", why: "" }, { text: "Yellow elastic fibrocartilage", why: "" }, { text: "Calcified cartilage", why: "" }] },
+        { n: 10, text: "Yellow elastic fibrocartilage can be found in:", correct: -1, options: [{ text: "Symphysis pubis", why: "" }, { text: "Tip of nose and auricle of ear", why: "" }, { text: "Costal cartilage", why: "" }, { text: "Vertebral column", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b2-3",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0644\u0641\u0627\u0641\u0629 (Fascia)",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 2\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "What is fascia?", correct: -1, options: [{ text: "A type of bone tissue", why: "" }, { text: "A collection of connective tissue under the skin", why: "" }, { text: "A type of cartilage", why: "" }, { text: "A muscle fiber covering", why: "" }] },
+        { n: 2, text: "Which layer of fascia lies immediately deep to the skin?", correct: -1, options: [{ text: "Deep fascia", why: "" }, { text: "Superficial fascia", why: "" }, { text: "Perichondrium", why: "" }, { text: "Endosteum", why: "" }] },
+        { n: 3, text: "Superficial fascia contains a variable quantity of:", correct: -1, options: [{ text: "Collagen fibers", why: "" }, { text: "Elastic fibers", why: "" }, { text: "Fat", why: "" }, { text: "Bone marrow", why: "" }] },
+        { n: 4, text: "Which of the following is NOT a function of superficial fascia?", correct: -1, options: [{ text: "Preventing heat loss", why: "" }, { text: "Conducting cutaneous nerves and vessels", why: "" }, { text: "Surrounding muscles of limbs", why: "" }, { text: "Facilitating skin movement", why: "" }] },
+        { n: 5, text: "Superficial fascia acts as a thermal insulator due to the presence of:", correct: -1, options: [{ text: "Collagen", why: "" }, { text: "Fat", why: "" }, { text: "Sweat glands", why: "" }, { text: "Elastic fibers", why: "" }] },
+        { n: 6, text: "Which structures can be found within superficial fascia?", correct: -1, options: [{ text: "Mammary glands and sweat glands", why: "" }, { text: "Interosseous membranes", why: "" }, { text: "Compact collagen fibers", why: "" }, { text: "Bone marrow", why: "" }] },
+        { n: 7, text: "Deep fascia is composed of:", correct: -1, options: [{ text: "Loose connective tissue", why: "" }, { text: "Compact and regular collagen fibers", why: "" }, { text: "Elastic cartilage", why: "" }, { text: "Fat and skin muscles", why: "" }] },
+        { n: 8, text: "Where is deep fascia absent?", correct: -1, options: [{ text: "Limbs", why: "" }, { text: "Palm and sole", why: "" }, { text: "Face and anterior abdominal wall", why: "" }, { text: "Back", why: "" }] },
+        { n: 9, text: "Which of the following is an example of deep fascia function?", correct: -1, options: [{ text: "Softening the body surface", why: "" }, { text: "Formation of broad sheets surrounding muscles", why: "" }, { text: "Acting as a thermal insulator", why: "" }, { text: "Containing mammary glands", why: "" }] },
+        { n: 10, text: "Deep fascia forms septa and interosseous membranes that:", correct: -1, options: [{ text: "Store calcium salts", why: "" }, { text: "Separate muscle groups with different actions and nerve supply", why: "" }, { text: "Produce blood elements", why: "" }, { text: "Prevent friction in joints", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b2-4",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u062C\u0644\u062F",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 2\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Which type of epithelium forms the epidermis?", correct: -1, options: [{ text: "Simple squamous epithelium", why: "" }, { text: "Keratinized stratified squamous epithelium", why: "" }, { text: "Cuboidal epithelium", why: "" }, { text: "Transitional epithelium", why: "" }] },
+        { n: 2, text: "What makes the epidermis waterproof?", correct: -1, options: [{ text: "Sebaceous glands", why: "" }, { text: "Keratin layer", why: "" }, { text: "Sweat glands", why: "" }, { text: "Collagen fibers", why: "" }] },
+        { n: 3, text: "Epidermal ridges are found on:", correct: -1, options: [{ text: "Face and scalp", why: "" }, { text: "Palmar aspect of hands and feet", why: "" }, { text: "Back and chest", why: "" }, { text: "Neck and abdomen", why: "" }] },
+        { n: 4, text: "Which fibers are present in the dermis?", correct: -1, options: [{ text: "Collagen and elastic fibers", why: "" }, { text: "Reticular fibers only", why: "" }, { text: "Muscle fibers only", why: "" }, { text: "Cartilage fibers", why: "" }] },
+        { n: 5, text: "The arrector pili muscle connects:", correct: -1, options: [{ text: "Sebaceous gland to sweat gland", why: "" }, { text: "Hair follicle to dermis-epidermis junction", why: "" }, { text: "Nail root to epidermis", why: "" }, { text: "Blood vessel to epidermis", why: "" }] },
+        { n: 6, text: "Which of the following is NOT a skin appendage?", correct: -1, options: [{ text: "Hair", why: "" }, { text: "Nails", why: "" }, { text: "Sweat glands", why: "" }, { text: "Blood vessels", why: "" }] },
+        { n: 7, text: "Nails develop from:", correct: -1, options: [{ text: "Dermis", why: "" }, { text: "Epidermis", why: "" }, { text: "Sebaceous glands", why: "" }, { text: "Sweat glands", why: "" }] },
+        { n: 8, text: "Sebaceous gland ducts open into:", correct: -1, options: [{ text: "Sweat pores", why: "" }, { text: "Hair follicles", why: "" }, { text: "Nail bed", why: "" }, { text: "Dermis surface", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b2-5",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0645\u0635\u0637\u0644\u062D\u0627\u062A \u0627\u0644\u062A\u0634\u0631\u064A\u062D\u064A\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 2\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Which term means \u201Cin front of\u201D or nearer to the front of the body?", correct: -1, options: [{ text: "Posterior", why: "" }, { text: "Anterior", why: "" }, { text: "Superior", why: "" }, { text: "Inferior", why: "" }] },
+        { n: 2, text: "Which term refers to \u201Cbehind\u201D or nearer to the back of the body?", correct: -1, options: [{ text: "Ventral", why: "" }, { text: "Median", why: "" }, { text: "Posterior", why: "" }, { text: "Lateral", why: "" }] },
+        { n: 3, text: "Superior means:", correct: -1, options: [{ text: "Nearer to the lower end of the body", why: "" }, { text: "Nearer to the upper end of the body", why: "" }, { text: "Away from the median plane", why: "" }, { text: "Inside the organ", why: "" }] },
+        { n: 4, text: "Inferior is defined as:", correct: -1, options: [{ text: "Nearer to the root of the limb", why: "" }, { text: "Away from the root of the limb", why: "" }, { text: "Nearer to the lower end of the body", why: "" }, { text: "Exactly in the middle line", why: "" }] },
+        { n: 5, text: "Which term means \u201Cexactly in the middle line\u201D?", correct: -1, options: [{ text: "Medial", why: "" }, { text: "Median", why: "" }, { text: "Lateral", why: "" }, { text: "Distal", why: "" }] },
+        { n: 6, text: "Medial refers to:", correct: -1, options: [{ text: "Away from the median plane", why: "" }, { text: "Nearer to the median plane", why: "" }, { text: "Nearer to the root of the limb", why: "" }, { text: "Further away from the skin", why: "" }] },
+        { n: 7, text: "Lateral means:", correct: -1, options: [{ text: "Away from the median plane", why: "" }, { text: "Nearer to the median plane", why: "" }, { text: "Inside the organ", why: "" }, { text: "On the surface of the organ", why: "" }] },
+        { n: 8, text: "Proximal is defined as:", correct: -1, options: [{ text: "Away from the root of the limb", why: "" }, { text: "Nearer to the root of the limb", why: "" }, { text: "Nearer to the upper end of the body", why: "" }, { text: "Further away from the skin", why: "" }] },
+        { n: 9, text: "Distal refers to:", correct: -1, options: [{ text: "Away from the root of the limb", why: "" }, { text: "Nearer to the root of the limb", why: "" }, { text: "Inside the organ", why: "" }, { text: "Nearer to the surface of the body", why: "" }] },
+        { n: 10, text: "Which term means \u201Ctowards the skin or surface of the body\u201D?", correct: -1, options: [{ text: "Deep", why: "" }, { text: "Internal", why: "" }, { text: "Superficial", why: "" }, { text: "External", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b2-6",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0645\u0633\u062A\u0648\u064A\u0627\u062A \u0648\u0623\u0648\u0636\u0627\u0639 \u0627\u0644\u062C\u0633\u0645",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 2\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Which plane divides the body into equal right and left halves?", correct: -1, options: [{ text: "Coronal plane", why: "" }, { text: "Horizontal plane", why: "" }, { text: "Median (Sagittal) plane", why: "" }, { text: "Para median plane", why: "" }] },
+        { n: 2, text: "The coronal (frontal) plane divides the body into:", correct: -1, options: [{ text: "Upper and lower parts", why: "" }, { text: "Right and left halves", why: "" }, { text: "Anterior and posterior parts", why: "" }, { text: "Internal and external parts", why: "" }] },
+        { n: 3, text: "Which plane runs horizontally and divides the body into superior and inferior parts?", correct: -1, options: [{ text: "Median plane", why: "" }, { text: "Para median plane", why: "" }, { text: "Horizontal plane", why: "" }, { text: "Coronal plane", why: "" }] },
+        { n: 4, text: "In the supine position, the body lies:", correct: -1, options: [{ text: "On its face", why: "" }, { text: "On its back", why: "" }, { text: "On its side", why: "" }, { text: "With flexed hips and knees", why: "" }] },
+        { n: 5, text: "The lithotomy position is characterized by:", correct: -1, options: [{ text: "Lying on the face", why: "" }, { text: "Lying on the back with flexion of hip and knee and abduction of hip joints", why: "" }, { text: "Lying on the side", why: "" }, { text: "Standing upright", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-0",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0642\u0641\u0635 \u0627\u0644\u0635\u062F\u0631\u064A",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The thoracic cage is bounded anteriorly by:", correct: -1, options: [{ text: "Vertebrae", why: "" }, { text: "Sternum", why: "" }, { text: "Ribs", why: "" }, { text: "Diaphragm", why: "" }] },
+        { n: 2, text: "How many thoracic vertebrae form the posterior boundary of the thoracic cage?", correct: -1, options: [{ text: "10", why: "" }, { text: "11", why: "" }, { text: "12", why: "" }, { text: "13", why: "" }] },
+        { n: 3, text: "The thoracic inlet communicates with which region?", correct: -1, options: [{ text: "Abdomen", why: "" }, { text: "Neck", why: "" }, { text: "Pelvis", why: "" }, { text: "Upper limb", why: "" }] },
+        { n: 4, text: "The thoracic outlet is closed by:", correct: -1, options: [{ text: "Sternum", why: "" }, { text: "Diaphragm", why: "" }, { text: "Xiphoid process", why: "" }, { text: "Manubrium", why: "" }] },
+        { n: 5, text: "Which cavity contains the lungs, pleura, pericardium, and heart?", correct: -1, options: [{ text: "Thoracic cavity", why: "" }, { text: "Abdominal cavity", why: "" }, { text: "Pelvic cavity", why: "" }, { text: "Cranial cavity", why: "" }] },
+        { n: 6, text: "The sternum consists of how many parts?", correct: -1, options: [{ text: "2", why: "" }, { text: "3", why: "" }, { text: "4", why: "" }, { text: "5", why: "" }] },
+        { n: 7, text: "The manubrium articulates with:", correct: -1, options: [{ text: "Clavicles and ribs 1\u20137", why: "" }, { text: "Clavicles and ribs 1\u20132", why: "" }, { text: "Clavicles only", why: "" }, { text: "Ribs only", why: "" }] },
+        { n: 8, text: "The sternal angle is formed between:", correct: -1, options: [{ text: "Manubrium and clavicle", why: "" }, { text: "Manubrium and body of sternum", why: "" }, { text: "Body and xiphoid process", why: "" }, { text: "Rib and costal cartilage", why: "" }] },
+        { n: 9, text: "Which part of the sternum is the most inferior?", correct: -1, options: [{ text: "Manubrium", why: "" }, { text: "Body", why: "" }, { text: "Xiphoid process", why: "" }, { text: "Sternal angle", why: "" }] },
+        { n: 10, text: "The thoracic cage laterally consists of:", correct: -1, options: [{ text: "10 pairs of ribs", why: "" }, { text: "11 pairs of ribs", why: "" }, { text: "12 pairs of ribs", why: "" }, { text: "13 pairs of ribs", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-2",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0636\u0644\u0648\u0639",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627. \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0623\u0635\u0644\u064A \u0641\u064A\u0647 \u0667 \u0623\u0633\u0626\u0644\u0629 \u0628\u0633 \u0641\u064A \u0627\u0644\u0642\u0633\u0645 \u062F\u0647 (\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0667 \u0648\u0668 \u0648\u0669 \u0646\u0627\u0642\u0635\u0629 \u0645\u0646 \u0627\u0644\u0645\u0644\u0641 \u0646\u0641\u0633\u0647).",
+      questions: [
+        { n: 1, text: "How many pairs of ribs are present in the human body?", correct: -1, options: [{ text: "10", why: "" }, { text: "11", why: "" }, { text: "12", why: "" }, { text: "13", why: "" }] },
+        { n: 2, text: "Which ribs are classified as true ribs?", correct: -1, options: [{ text: "Upper 5", why: "" }, { text: "Upper 7", why: "" }, { text: "Lower 5", why: "" }, { text: "Last 2", why: "" }] },
+        { n: 3, text: "True ribs are attached to the sternum by:", correct: -1, options: [{ text: "Ligaments", why: "" }, { text: "Costal cartilages", why: "" }, { text: "Tendons", why: "" }, { text: "Muscles", why: "" }] },
+        { n: 4, text: "How many ribs are classified as false ribs?", correct: -1, options: [{ text: "3", why: "" }, { text: "5", why: "" }, { text: "7", why: "" }, { text: "2", why: "" }] },
+        { n: 5, text: "Which ribs are called floating ribs?", correct: -1, options: [{ text: "9 and 10", why: "" }, { text: "10 and 11", why: "" }, { text: "11 and 12", why: "" }, { text: "7 and 8", why: "" }] },
+        { n: 6, text: "Floating ribs have:", correct: -1, options: [{ text: "Direct attachment to sternum", why: "" }, { text: "Indirect attachment to sternum", why: "" }, { text: "Free anterior ends", why: "" }, { text: "No posterior ends", why: "" }] },
+        { n: 7, text: "Which of the following is not part of rib classification?", correct: -1, options: [{ text: "True ribs", why: "" }, { text: "False ribs", why: "" }, { text: "Floating ribs", why: "" }, { text: "Accessory ribs", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-4",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u062C\u0645\u062C\u0645\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "How many bones form the skull?", correct: -1, options: [{ text: "18", why: "" }, { text: "19", why: "" }, { text: "21", why: "" }, { text: "22", why: "" }] },
+        { n: 2, text: "The skull bones are joined together by:", correct: -1, options: [{ text: "Cartilage", why: "" }, { text: "Sutures", why: "" }, { text: "Ligaments", why: "" }, { text: "Tendons", why: "" }] },
+        { n: 3, text: "Which bones are visible in the Norma Verticalis?", correct: -1, options: [{ text: "Frontal, parietal, occipital", why: "" }, { text: "Temporal, sphenoid, ethmoid", why: "" }, { text: "Maxilla, mandible, nasal", why: "" }, { text: "Zygomatic, lacrimal, vomer", why: "" }] },
+        { n: 4, text: "The sagittal suture lies between:", correct: -1, options: [{ text: "Frontal and parietal bones", why: "" }, { text: "Parietal and occipital bones", why: "" }, { text: "Two parietal bones", why: "" }, { text: "Frontal and occipital bones", why: "" }] },
+        { n: 5, text: "The coronal suture connects:", correct: -1, options: [{ text: "Frontal and occipital bones", why: "" }, { text: "Frontal and parietal bones", why: "" }, { text: "Parietal and occipital bones", why: "" }, { text: "Temporal and parietal bones", why: "" }] },
+        { n: 6, text: "The lambdoid suture is located between:", correct: -1, options: [{ text: "Frontal and parietal bones", why: "" }, { text: "Parietal and occipital bones", why: "" }, { text: "Temporal and occipital bones", why: "" }, { text: "Frontal and occipital bones", why: "" }] },
+        { n: 7, text: "The point where the sagittal and coronal sutures meet is called:", correct: -1, options: [{ text: "Lambda", why: "" }, { text: "Bregma", why: "" }, { text: "Fontanelle", why: "" }, { text: "Vertex", why: "" }] },
+        { n: 8, text: "The point where the sagittal and lambdoid sutures meet is called:", correct: -1, options: [{ text: "Bregma", why: "" }, { text: "Lambda", why: "" }, { text: "Pterion", why: "" }, { text: "Nasion", why: "" }] },
+        { n: 9, text: "The anterior fontanelle ossifies at:", correct: -1, options: [{ text: "Birth", why: "" }, { text: "3 months", why: "" }, { text: "18 months", why: "" }, { text: "2 years", why: "" }] },
+        { n: 10, text: "The posterior fontanelle ossifies at:", correct: -1, options: [{ text: "Birth", why: "" }, { text: "3 months", why: "" }, { text: "18 months", why: "" }, { text: "12 months", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-6",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u062C\u0645\u062C\u0645\u0629 \u0645\u0646 \u0627\u0644\u062C\u0627\u0646\u0628 (Norma Lateralis)",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627. \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0623\u0635\u0644\u064A \u0646\u0627\u0642\u0635 \u0641\u064A\u0647 \u062C\u0632\u0621 \u0645\u0646 \u0642\u0633\u0645 \u0627\u0644\u0639\u0645\u0648\u062F \u0627\u0644\u0641\u0642\u0631\u064A \u0627\u0644\u0644\u064A \u0628\u0639\u062F\u0647\u060C \u0641\u0627\u062A\u0646\u0642\u0644 \u0632\u064A \u0645\u0627 \u0647\u0648.",
+      questions: [
+        { n: 1, text: "The side view of the skull is called:", correct: -1, options: [{ text: "Norma Verticalis", why: "" }, { text: "Norma Lateralis", why: "" }, { text: "Norma Basalis", why: "" }, { text: "Norma Frontalis", why: "" }] },
+        { n: 2, text: "Which bone forms the lower jaw?", correct: -1, options: [{ text: "Maxilla", why: "" }, { text: "Mandible", why: "" }, { text: "Zygomatic", why: "" }, { text: "Temporal", why: "" }] },
+        { n: 3, text: "The zygomatic arch is part of the:", correct: -1, options: [{ text: "Frontal bone", why: "" }, { text: "Temporal bone", why: "" }, { text: "Occipital bone", why: "" }, { text: "Parietal bone", why: "" }] },
+        { n: 4, text: "The mastoid process belongs to the:", correct: -1, options: [{ text: "Frontal bone", why: "" }, { text: "Temporal bone", why: "" }, { text: "Occipital bone", why: "" }, { text: "Sphenoid bone", why: "" }] },
+        { n: 5, text: "The external auditory meatus is located in the:", correct: -1, options: [{ text: "Temporal bone", why: "" }, { text: "Occipital bone", why: "" }, { text: "Parietal bone", why: "" }, { text: "Frontal bone", why: "" }] },
+        { n: 6, text: "The pterion is the meeting point of:", correct: -1, options: [{ text: "Frontal, parietal, sphenoid, temporal", why: "" }, { text: "Frontal, occipital, parietal, temporal", why: "" }, { text: "Frontal, maxilla, zygomatic, sphenoid", why: "" }, { text: "Parietal, occipital, temporal, sphenoid", why: "" }] },
+        { n: 7, text: "The pterion is clinically important because it marks:", correct: -1, options: [{ text: "The anterior division of middle meningeal artery", why: "" }, { text: "The posterior division of middle meningeal artery", why: "" }, { text: "The jugular vein", why: "" }, { text: "The carotid artery", why: "" }] },
+        { n: 8, text: "Which bone forms the cheek prominence?", correct: -1, options: [{ text: "Maxilla", why: "" }, { text: "Zygomatic", why: "" }, { text: "Mandible", why: "" }, { text: "Frontal", why: "" }] },
+        { n: 9, text: "The styloid process is part of the:", correct: -1, options: [{ text: "Occipital bone", why: "" }, { text: "Temporal bone", why: "" }, { text: "Mandible", why: "" }, { text: "Sphenoid bone", why: "" }] },
+        { n: 10, text: "The occipital bone is located at the:", correct: -1, options: [{ text: "Front of skull", why: "" }, { text: "Side of skull", why: "" }, { text: "Back of skull", why: "" }, { text: "Base of skull", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-8",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0639\u0645\u0648\u062F \u0627\u0644\u0641\u0642\u0631\u064A: \u0627\u0644\u0623\u0642\u0627\u0644\u064A\u0645 \u0648\u0627\u0644\u0627\u0646\u062D\u0646\u0627\u0621\u0627\u062A",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627. \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0623\u0635\u0644\u064A \u0641\u064A\u0647 \u0665 \u0623\u0633\u0626\u0644\u0629 \u0628\u0633 \u0641\u064A \u0627\u0644\u0642\u0633\u0645 \u062F\u0647 (\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0661 \u0644\u0640\u0665 \u0646\u0627\u0642\u0635\u0629 \u0645\u0646 \u0627\u0644\u0645\u0644\u0641 \u0646\u0641\u0633\u0647).",
+      questions: [
+        { n: 1, text: "The sacral region consists of:", correct: -1, options: [{ text: "3 vertebrae", why: "" }, { text: "4 vertebrae", why: "" }, { text: "5 vertebrae", why: "" }, { text: "6 vertebrae", why: "" }] },
+        { n: 2, text: "The coccygeal region consists of:", correct: -1, options: [{ text: "3 vertebrae", why: "" }, { text: "4 vertebrae", why: "" }, { text: "5 vertebrae", why: "" }, { text: "6 vertebrae", why: "" }] },
+        { n: 3, text: "Which curve is found in the neck region?", correct: -1, options: [{ text: "Thoracic curve", why: "" }, { text: "Lumbar curve", why: "" }, { text: "Cervical curve", why: "" }, { text: "Sacral curve", why: "" }] },
+        { n: 4, text: "Which curve is found in the chest region?", correct: -1, options: [{ text: "Cervical curve", why: "" }, { text: "Thoracic curve", why: "" }, { text: "Lumbar curve", why: "" }, { text: "Sacral curve", why: "" }] },
+        { n: 5, text: "Intervertebral discs are located between:", correct: -1, options: [{ text: "Sacral vertebrae only", why: "" }, { text: "Coccygeal vertebrae only", why: "" }, { text: "Adjacent vertebrae (except sacrum and coccyx)", why: "" }, { text: "Only cervical vertebrae", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-10",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0639\u0645\u0648\u062F \u0627\u0644\u0641\u0642\u0631\u064A: \u0639\u062F\u062F \u0627\u0644\u0641\u0642\u0631\u0627\u062A",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The vertebrae comprise about what fraction of the vertebral column\u2019s length?", correct: -1, options: [{ text: "1/2", why: "" }, { text: "2/3", why: "" }, { text: "3/4", why: "" }, { text: "Entire length", why: "" }] },
+        { n: 2, text: "How many cervical vertebrae are present?", correct: -1, options: [{ text: "5", why: "" }, { text: "7", why: "" }, { text: "12", why: "" }, { text: "14", why: "" }] },
+        { n: 3, text: "How many thoracic vertebrae are present?", correct: -1, options: [{ text: "7", why: "" }, { text: "10", why: "" }, { text: "12", why: "" }, { text: "14", why: "" }] },
+        { n: 4, text: "How many lumbar vertebrae are present?", correct: -1, options: [{ text: "3", why: "" }, { text: "5", why: "" }, { text: "7", why: "" }, { text: "9", why: "" }] },
+        { n: 5, text: "The sacrum is formed by fusion of:", correct: -1, options: [{ text: "3 vertebrae", why: "" }, { text: "4 vertebrae", why: "" }, { text: "5 vertebrae", why: "" }, { text: "6 vertebrae", why: "" }] },
+        { n: 6, text: "The coccyx is formed by fusion of:", correct: -1, options: [{ text: "2\u20133 vertebrae", why: "" }, { text: "3 (\xB11) vertebrae", why: "" }, { text: "5 vertebrae", why: "" }, { text: "7 vertebrae", why: "" }] },
+        { n: 7, text: "The primary curvature of the vertebral column is:", correct: -1, options: [{ text: "C-shaped, concavity anterior", why: "" }, { text: "S-shaped, concavity posterior", why: "" }, { text: "Convex anterior", why: "" }, { text: "Convex posterior", why: "" }] },
+        { n: 8, text: "The cervical convexity appears at:", correct: -1, options: [{ text: "Birth", why: "" }, { text: "1 month", why: "" }, { text: "3\u20134 months", why: "" }, { text: "12 months", why: "" }] },
+        { n: 9, text: "The lumbar convexity appears at:", correct: -1, options: [{ text: "Birth", why: "" }, { text: "3\u20134 months", why: "" }, { text: "6 months", why: "" }, { text: "12\u201318 months", why: "" }] },
+        { n: 10, text: "In right-handed people, the vertebral column is slightly convex:", correct: -1, options: [{ text: "To the left side", why: "" }, { text: "To the right side", why: "" }, { text: "Anteriorly", why: "" }, { text: "Posteriorly", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-12",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0645\u0641\u0627\u0635\u0644 \u0627\u0644\u0644\u064A\u0641\u064A\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "A joint is defined as:", correct: -1, options: [{ text: "The contact between two muscles", why: "" }, { text: "The contact between two bones or more", why: "" }, { text: "The contact between ligaments and tendons", why: "" }, { text: "The contact between cartilage and bone", why: "" }] },
+        { n: 2, text: "How many main types of joints are there?", correct: -1, options: [{ text: "2", why: "" }, { text: "3", why: "" }, { text: "4", why: "" }, { text: "5", why: "" }] },
+        { n: 3, text: "Fibrous joints are:", correct: -1, options: [{ text: "Movable joints", why: "" }, { text: "Semi-movable joints", why: "" }, { text: "Fixed joints", why: "" }, { text: "Synovial joints", why: "" }] },
+        { n: 4, text: "In fibrous joints, bones are connected by:", correct: -1, options: [{ text: "Cartilage", why: "" }, { text: "Fibrous tissue", why: "" }, { text: "Ligaments", why: "" }, { text: "Tendons", why: "" }] },
+        { n: 5, text: "An example of fibrous joints in the skull is:", correct: -1, options: [{ text: "Gomphosis", why: "" }, { text: "Coronal suture", why: "" }, { text: "Synovial joint", why: "" }, { text: "Ball-and-socket joint", why: "" }] },
+        { n: 6, text: "Gomphosis is found in:", correct: -1, options: [{ text: "Skull sutures", why: "" }, { text: "Teeth and alveolar bone", why: "" }, { text: "Vertebral column", why: "" }, { text: "Shoulder joint", why: "" }] },
+        { n: 7, text: "The coronal suture lies between:", correct: -1, options: [{ text: "Frontal and parietal bones", why: "" }, { text: "Parietal and occipital bones", why: "" }, { text: "Temporal and occipital bones", why: "" }, { text: "Maxilla and mandible", why: "" }] },
+        { n: 8, text: "The sagittal suture lies between:", correct: -1, options: [{ text: "Frontal and occipital bones", why: "" }, { text: "Two parietal bones", why: "" }, { text: "Parietal and temporal bones", why: "" }, { text: "Maxilla and zygomatic bones", why: "" }] },
+        { n: 9, text: "The lambdoid suture lies between:", correct: -1, options: [{ text: "Frontal and parietal bones", why: "" }, { text: "Parietal and occipital bones", why: "" }, { text: "Temporal and parietal bones", why: "" }, { text: "Maxilla and nasal bones", why: "" }] },
+        { n: 10, text: "Periodontal ligaments are part of:", correct: -1, options: [{ text: "Sutures", why: "" }, { text: "Gomphosis", why: "" }, { text: "Synovial joints", why: "" }, { text: "Cartilaginous joints", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-14",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0645\u0641\u0627\u0635\u0644 \u0627\u0644\u063A\u0636\u0631\u0648\u0641\u064A\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "In cartilaginous joints, the articulating bones are united by:", correct: -1, options: [{ text: "Fibrous tissue", why: "" }, { text: "Cartilaginous tissue", why: "" }, { text: "Ligaments", why: "" }, { text: "Tendons", why: "" }] },
+        { n: 2, text: "How many types of cartilaginous joints are there?", correct: -1, options: [{ text: "1", why: "" }, { text: "2", why: "" }, { text: "3", why: "" }, { text: "4", why: "" }] },
+        { n: 3, text: "A primary cartilaginous joint is formed of:", correct: -1, options: [{ text: "Fibrous tissue", why: "" }, { text: "Plate of hyaline cartilage", why: "" }, { text: "White fibrocartilage", why: "" }, { text: "Elastic cartilage", why: "" }] },
+        { n: 4, text: "Primary cartilaginous joints are found between:", correct: -1, options: [{ text: "Epiphysis and diaphysis", why: "" }, { text: "Vertebrae and discs", why: "" }, { text: "Skull sutures", why: "" }, { text: "Teeth and alveolar bone", why: "" }] },
+        { n: 5, text: "Primary cartilaginous joints normally disappear in adults due to:", correct: -1, options: [{ text: "Ossification", why: "" }, { text: "Fusion", why: "" }, { text: "Calcification", why: "" }, { text: "Degeneration", why: "" }] },
+        { n: 6, text: "Secondary cartilaginous joints are found between:", correct: -1, options: [{ text: "Epiphysis and diaphysis", why: "" }, { text: "Bodies of vertebrae", why: "" }, { text: "Skull bones", why: "" }, { text: "Teeth and alveolar bone", why: "" }] },
+        { n: 7, text: "In secondary cartilaginous joints, the bones are separated by:", correct: -1, options: [{ text: "Hyaline cartilage only", why: "" }, { text: "White fibrocartilage discs", why: "" }, { text: "Elastic cartilage", why: "" }, { text: "Ligaments", why: "" }] },
+        { n: 8, text: "The surfaces of bones in secondary cartilaginous joints are covered by:", correct: -1, options: [{ text: "Fibrous tissue", why: "" }, { text: "Hyaline cartilage", why: "" }, { text: "Elastic cartilage", why: "" }, { text: "Tendons", why: "" }] },
+        { n: 9, text: "Secondary cartilaginous joints are:", correct: -1, options: [{ text: "Fixed joints", why: "" }, { text: "Slightly mobile joints", why: "" }, { text: "Freely mobile joints", why: "" }, { text: "Immovable joints", why: "" }] },
+        { n: 10, text: "Secondary cartilaginous joints are usually located:", correct: -1, options: [{ text: "In the limbs", why: "" }, { text: "In the midline", why: "" }, { text: "In the skull", why: "" }, { text: "In the ribs", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-16",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0645\u0641\u0627\u0635\u0644 \u0627\u0644\u0632\u0644\u0627\u0644\u064A\u0629 (Synovial)",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Synovial joints are:", correct: -1, options: [{ text: "Fixed joints", why: "" }, { text: "Slightly mobile joints", why: "" }, { text: "Freely mobile joints", why: "" }, { text: "Immovable joints", why: "" }] },
+        { n: 2, text: "Synovial joints are mostly found in:", correct: -1, options: [{ text: "Skull", why: "" }, { text: "Limbs", why: "" }, { text: "Vertebral column", why: "" }, { text: "Teeth", why: "" }] },
+        { n: 3, text: "The fibrous capsule of a synovial joint is:", correct: -1, options: [{ text: "Thin and weak", why: "" }, { text: "Strong and supported by ligaments", why: "" }, { text: "Absent", why: "" }, { text: "Made of cartilage", why: "" }] },
+        { n: 4, text: "The fibrous capsule is lined by:", correct: -1, options: [{ text: "Articular cartilage", why: "" }, { text: "Synovial membrane", why: "" }, { text: "Ligaments", why: "" }, { text: "Tendons", why: "" }] },
+        { n: 5, text: "The articular surfaces of bones in synovial joints are covered by:", correct: -1, options: [{ text: "Fibrous tissue", why: "" }, { text: "Hyaline cartilage", why: "" }, { text: "Elastic cartilage", why: "" }, { text: "White fibrocartilage", why: "" }] },
+        { n: 6, text: "The joint cavity contains:", correct: -1, options: [{ text: "Blood", why: "" }, { text: "Synovial fluid", why: "" }, { text: "Ligaments", why: "" }, { text: "Nerve endings", why: "" }] },
+        { n: 7, text: "The synovial membrane:", correct: -1, options: [{ text: "Covers articular surfaces", why: "" }, { text: "Secretes and absorbs synovial fluid", why: "" }, { text: "Forms ligaments", why: "" }, { text: "Ossifies with age", why: "" }] },
+        { n: 8, text: "Synovial fluid is:", correct: -1, options: [{ text: "Clear and watery", why: "" }, { text: "Pale yellow and viscous", why: "" }, { text: "Red and thick", why: "" }, { text: "White and solid", why: "" }] },
+        { n: 9, text: "Which of the following is not a function of synovial fluid?", correct: -1, options: [{ text: "Lubricates articular cartilage", why: "" }, { text: "Reduces erosion of cartilage", why: "" }, { text: "Provides nutrition to cartilage", why: "" }, { text: "Forms ligaments", why: "" }] },
+        { n: 10, text: "Ligaments in synovial joints are:", correct: -1, options: [{ text: "Only extracapsular", why: "" }, { text: "Only intracapsular", why: "" }, { text: "Both extracapsular and intracapsular", why: "" }, { text: "Absent", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-18",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0645\u062D\u062A\u0648\u064A\u0627\u062A \u0627\u0644\u0645\u0641\u0635\u0644 \u0627\u0644\u0632\u0644\u0627\u0644\u064A",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Which of the following may be present inside the cavity of synovial joints?", correct: -1, options: [{ text: "Articular disc", why: "" }, { text: "Menisci", why: "" }, { text: "Ligaments", why: "" }, { text: "Tendons", why: "" }, { text: "All of the above", why: "" }] },
+        { n: 2, text: "The articular disc is made of:", correct: -1, options: [{ text: "Hyaline cartilage", why: "" }, { text: "Fibrocartilage", why: "" }, { text: "Elastic cartilage", why: "" }, { text: "Bone", why: "" }] },
+        { n: 3, text: "The articular disc divides the joint cavity into:", correct: -1, options: [{ text: "Three compartments", why: "" }, { text: "Two compartments", why: "" }, { text: "Four compartments", why: "" }, { text: "One compartment", why: "" }] },
+        { n: 4, text: "An example of a joint containing an articular disc is:", correct: -1, options: [{ text: "Knee joint", why: "" }, { text: "Shoulder joint", why: "" }, { text: "Temporomandibular joint", why: "" }, { text: "Hip joint", why: "" }] },
+        { n: 5, text: "Menisci are found in:", correct: -1, options: [{ text: "Shoulder joint", why: "" }, { text: "Knee joint", why: "" }, { text: "Hip joint", why: "" }, { text: "Elbow joint", why: "" }] },
+        { n: 6, text: "Menisci are also called:", correct: -1, options: [{ text: "Synovial membranes", why: "" }, { text: "Semilunar cartilages", why: "" }, { text: "Fibrous capsules", why: "" }, { text: "Ligamentous bands", why: "" }] },
+        { n: 7, text: "Cruciate ligaments are located inside the:", correct: -1, options: [{ text: "Shoulder joint", why: "" }, { text: "Knee joint", why: "" }, { text: "Hip joint", why: "" }, { text: "Elbow joint", why: "" }] },
+        { n: 8, text: "The tendon of the long head of the biceps is found inside the:", correct: -1, options: [{ text: "Knee joint", why: "" }, { text: "Shoulder joint", why: "" }, { text: "Hip joint", why: "" }, { text: "Temporomandibular joint", why: "" }] },
+        { n: 9, text: "The intra-articular tendon of the biceps passes through the:", correct: -1, options: [{ text: "Glenoid cavity", why: "" }, { text: "Mandibular fossa", why: "" }, { text: "Acetabulum", why: "" }, { text: "Vertebral body", why: "" }] },
+        { n: 10, text: "Which intra-articular structure is made of fibrocartilage and provides shock absorption?", correct: -1, options: [{ text: "Ligament", why: "" }, { text: "Articular disc", why: "" }, { text: "Meniscus", why: "" }, { text: "Tendon", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-20",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u062D\u0631\u0643\u0627\u062A \u0627\u0644\u0645\u0641\u0627\u0635\u0644",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Rotation of the shoulder joint occurs around which axis?", correct: -1, options: [{ text: "Horizontal axis", why: "" }, { text: "Vertical axis", why: "" }, { text: "Transverse axis", why: "" }, { text: "Oblique axis", why: "" }] },
+        { n: 2, text: "Medial rotation of the shoulder joint moves the limb:", correct: -1, options: [{ text: "Away from the midline", why: "" }, { text: "Toward the midline", why: "" }, { text: "Upward", why: "" }, { text: "Downward", why: "" }] },
+        { n: 3, text: "Lateral rotation of the shoulder joint moves the limb:", correct: -1, options: [{ text: "Toward the midline", why: "" }, { text: "Away from the midline", why: "" }, { text: "Forward", why: "" }, { text: "Backward", why: "" }] },
+        { n: 4, text: "Circumduction is defined as:", correct: -1, options: [{ text: "Rotation only", why: "" }, { text: "Flexion and extension only", why: "" }, { text: "Combination of all movements", why: "" }, { text: "Abduction only", why: "" }] },
+        { n: 5, text: "Which of the following is not part of circumduction?", correct: -1, options: [{ text: "Flexion", why: "" }, { text: "Extension", why: "" }, { text: "Rotation", why: "" }, { text: "Ossification", why: "" }] },
+        { n: 6, text: "Circumduction results in the limb moving in:", correct: -1, options: [{ text: "A straight line", why: "" }, { text: "A circular motion", why: "" }, { text: "A zigzag motion", why: "" }, { text: "A spiral motion", why: "" }] },
+        { n: 7, text: "Medial rotation of the shoulder joint involves:", correct: -1, options: [{ text: "Turning the anterior surface outward", why: "" }, { text: "Turning the anterior surface inward", why: "" }, { text: "Moving the limb upward", why: "" }, { text: "Moving the limb downward", why: "" }] },
+        { n: 8, text: "Lateral rotation of the shoulder joint involves:", correct: -1, options: [{ text: "Turning the anterior surface inward", why: "" }, { text: "Turning the anterior surface outward", why: "" }, { text: "Flexion of the limb", why: "" }, { text: "Extension of the limb", why: "" }] },
+        { n: 9, text: "Circumduction is commonly seen in:", correct: -1, options: [{ text: "Shoulder joint", why: "" }, { text: "Elbow joint", why: "" }, { text: "Knee joint", why: "" }, { text: "Skull sutures", why: "" }] },
+        { n: 10, text: "Which movement allows the arm to trace a cone-shaped path?", correct: -1, options: [{ text: "Flexion", why: "" }, { text: "Extension", why: "" }, { text: "Circumduction", why: "" }, { text: "Rotation", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-22",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u062D\u0631\u0643\u0627\u062A \u0627\u0644\u0645\u0641\u0627\u0635\u0644 \u0662 (Supination \u0648 Inversion)",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Supination of the forearm is:", correct: -1, options: [{ text: "Medial rotation", why: "" }, { text: "Lateral rotation", why: "" }, { text: "Flexion", why: "" }, { text: "Extension", why: "" }] },
+        { n: 2, text: "Pronation of the forearm is:", correct: -1, options: [{ text: "Lateral rotation", why: "" }, { text: "Medial rotation", why: "" }, { text: "Flexion", why: "" }, { text: "Abduction", why: "" }] },
+        { n: 3, text: "Inversion of the foot directs the sole:", correct: -1, options: [{ text: "Outwards", why: "" }, { text: "Inwards", why: "" }, { text: "Upwards", why: "" }, { text: "Downwards", why: "" }] },
+        { n: 4, text: "Eversion of the foot directs the sole:", correct: -1, options: [{ text: "Inwards", why: "" }, { text: "Outwards", why: "" }, { text: "Upwards", why: "" }, { text: "Downwards", why: "" }] },
+        { n: 5, text: "Opposition is the movement of the:", correct: -1, options: [{ text: "Thumb toward the other fingers", why: "" }, { text: "Fingers toward the palm", why: "" }, { text: "Wrist toward the forearm", why: "" }, { text: "Foot toward the midline", why: "" }] },
+        { n: 6, text: "Supination rotates the forearm so the palm faces:", correct: -1, options: [{ text: "Downward", why: "" }, { text: "Upward", why: "" }, { text: "Backward", why: "" }, { text: "Sideways", why: "" }] },
+        { n: 7, text: "Pronation rotates the forearm so the palm faces:", correct: -1, options: [{ text: "Upward", why: "" }, { text: "Downward", why: "" }, { text: "Forward", why: "" }, { text: "Backward", why: "" }] },
+        { n: 8, text: "Inversion is commonly tested in:", correct: -1, options: [{ text: "Shoulder joint", why: "" }, { text: "Knee joint", why: "" }, { text: "Foot movements", why: "" }, { text: "Hand movements", why: "" }] },
+        { n: 9, text: "Eversion is the opposite of:", correct: -1, options: [{ text: "Supination", why: "" }, { text: "Pronation", why: "" }, { text: "Inversion", why: "" }, { text: "Opposition", why: "" }] },
+        { n: 10, text: "Opposition allows the thumb to:", correct: -1, options: [{ text: "Touch the palm only", why: "" }, { text: "Touch the other four fingers", why: "" }, { text: "Move away from the hand", why: "" }, { text: "Rotate laterally", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b5-24",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u0623\u0646\u0633\u062C\u0629 \u0627\u0644\u0639\u0636\u0644\u064A\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 5\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Muscle tissue is characterized by the property of:", correct: -1, options: [{ text: "Flexibility", why: "" }, { text: "Contraction", why: "" }, { text: "Elasticity", why: "" }, { text: "Rigidity", why: "" }] },
+        { n: 2, text: "Skeletal muscles are attached to:", correct: -1, options: [{ text: "Heart", why: "" }, { text: "Blood vessels", why: "" }, { text: "Skeleton (bones)", why: "" }, { text: "Viscera", why: "" }] },
+        { n: 3, text: "Skeletal muscle contraction is:", correct: -1, options: [{ text: "Voluntary", why: "" }, { text: "Involuntary", why: "" }, { text: "Automatic", why: "" }, { text: "Reflex only", why: "" }] },
+        { n: 4, text: "Smooth muscles are found in:", correct: -1, options: [{ text: "Skeleton", why: "" }, { text: "Heart", why: "" }, { text: "Walls of blood vessels and viscera", why: "" }, { text: "Skin", why: "" }] },
+        { n: 5, text: "Smooth muscle contraction is:", correct: -1, options: [{ text: "Voluntary", why: "" }, { text: "Involuntary", why: "" }, { text: "Reflex only", why: "" }, { text: "None of the above", why: "" }] },
+        { n: 6, text: "Cardiac muscle is found in:", correct: -1, options: [{ text: "Skeletal system", why: "" }, { text: "Myocardium of heart", why: "" }, { text: "Digestive tract", why: "" }, { text: "Blood vessels", why: "" }] },
+        { n: 7, text: "Cardiac muscle contraction is:", correct: -1, options: [{ text: "Voluntary", why: "" }, { text: "Involuntary", why: "" }, { text: "Reflex only", why: "" }, { text: "Controlled by somatic nerves", why: "" }] },
+        { n: 8, text: "Skeletal muscle fibers are:", correct: -1, options: [{ text: "Spindle-shaped with single nucleus", why: "" }, { text: "Multinucleated with peripheral nuclei", why: "" }, { text: "Branched with single nucleus", why: "" }, { text: "Circular with central nuclei", why: "" }] },
+        { n: 9, text: "Smooth muscle fibers are:", correct: -1, options: [{ text: "Multinucleated", why: "" }, { text: "Spindle-shaped with single nucleus", why: "" }, { text: "Branched with multiple nuclei", why: "" }, { text: "Cylindrical with peripheral nuclei", why: "" }] },
+        { n: 10, text: "Cardiac muscle fibers are:", correct: -1, options: [{ text: "Multinucleated with peripheral nuclei", why: "" }, { text: "Spindle-shaped with single nucleus", why: "" }, { text: "Branched and fused with single nucleus", why: "" }, { text: "Cylindrical with multiple nuclei", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b4-0",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)",
+      title: "\u0627\u0644\u062D\u062C\u0627\u0628 \u0627\u0644\u062D\u0627\u062C\u0632 (Diaphragm)",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      explainNote: "\u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0635\u062D \u0645\u0646 \u0627\u0644\u0645\u0644\u0641 \u0646\u0641\u0633\u0647 (\u0645\u0643\u062A\u0648\u0628\u0629 Answer: \u2026)\u060C \u0648\u0645\u0641\u064A\u0634 \u0634\u0631\u062D \u0645\u0636\u0627\u0641 \u0645\u0646 \u0639\u0646\u062F\u064A.",
+      questions: [
+        { n: 1, text: "Through which opening does the inferior vena cava pass through the diaphragm?", correct: 2, options: [{ text: "Aortic opening", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Oesophageal opening", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Caval opening", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: C." }, { text: "Costal opening", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }] },
+        { n: 2, text: "At which vertebral level is the aortic opening of the diaphragm located?", correct: 2, options: [{ text: "T8", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "T10", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "T12", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: C." }, { text: "L1", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }] },
+        { n: 3, text: "The oesophageal opening transmits all of the following EXCEPT:", correct: 2, options: [{ text: "Oesophagus", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Vagus nerves", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Phrenic nerve", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: C." }, { text: "Oesophageal branches of left gastric vessels", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }] },
+        { n: 4, text: "The caval opening is located at the level of:", correct: 0, options: [{ text: "T8 vertebra", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: A." }, { text: "T10 vertebra", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }, { text: "T12 vertebra", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }, { text: "L1 vertebra", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }] },
+        { n: 5, text: "Which structure is described as dome-shaped, higher on the right side than the left?", correct: 1, options: [{ text: "Liver", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Diaphragm", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Heart", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Spleen", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 6, text: "The phrenic nerve supplies the diaphragm and mainly enters the thorax through:", correct: 3, options: [{ text: "Aortic opening", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "Oesophageal opening", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "Caval opening", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "Neither of the three major openings", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: D." }] },
+        { n: 7, text: "During inspiration, the diaphragm:", correct: 1, options: [{ text: "Ascends and becomes more dome-shaped", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Descends and flattens", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Remains at the same level", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Moves laterally only", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 8, text: "Which of the following is correct about the position of the caval opening relative to the midline?", correct: 2, options: [{ text: "It lies exactly in the midline", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "It lies slightly to the left of the midline", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "It lies to the right of the midline", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: C." }, { text: "It is posterior to the oesophagus", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }] },
+        { n: 9, text: "The aortic opening transmits:", correct: 0, options: [{ text: "Aorta, thoracic duct, azygos vein", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: A." }, { text: "Aorta only", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }, { text: "Oesophagus and vagus nerves", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }, { text: "Inferior vena cava and phrenic nerve", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }] },
+        { n: 10, text: "The right dome of the diaphragm is higher than the left mainly because of:", correct: 1, options: [{ text: "The presence of the heart", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "The presence of the liver", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "The position of the spleen", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "The attachment to the sternum", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] }
+      ]
+    },
+    {
+      id: "anat-b4-2",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)",
+      title: "\u062A\u062C\u0648\u064A\u0641 \u0627\u0644\u0641\u0645",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      explainNote: "\u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0635\u062D \u0645\u0646 \u0627\u0644\u0645\u0644\u0641 \u0646\u0641\u0633\u0647 (\u0645\u0643\u062A\u0648\u0628\u0629 Answer: \u2026)\u060C \u0648\u0645\u0641\u064A\u0634 \u0634\u0631\u062D \u0645\u0636\u0627\u0641 \u0645\u0646 \u0639\u0646\u062F\u064A.",
+      questions: [
+        { n: 1, text: "The mouth cavity is divided into how many main parts?", correct: 1, options: [{ text: "One", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Two", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Three", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Four", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 2, text: "The vestibule of the mouth is bounded by:", correct: 0, options: [{ text: "Teeth and gums internally, lips and cheeks externally", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: A." }, { text: "Hard palate superiorly and tongue inferiorly", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }, { text: "Soft palate and uvula posteriorly", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }, { text: "Pharynx and tonsils", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }] },
+        { n: 3, text: "Which of the following is NOT a boundary of the oral cavity proper?", correct: 2, options: [{ text: "Teeth and gums", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Hard and soft palate (roof)", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Lips and cheeks", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: C." }, { text: "Tongue (floor)", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }] },
+        { n: 4, text: "The hard palate forms the anterior part of the roof of the:", correct: 1, options: [{ text: "Vestibule", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Oral cavity proper", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Oropharynx", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Nasal cavity", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 5, text: "The uvula is a structure hanging from the:", correct: 1, options: [{ text: "Hard palate", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Soft palate", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Tongue dorsum", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Lower lip", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 6, text: "Milk teeth (deciduous teeth) are also known as:", correct: 2, options: [{ text: "Permanent teeth", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Secondary teeth", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Deciduous teeth", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: C." }, { text: "Wisdom teeth", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }] },
+        { n: 7, text: "Compared to permanent teeth, milk (deciduous) teeth are generally:", correct: 1, options: [{ text: "Larger and more numerous", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Smaller and fewer in number", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "The same size but fewer", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Stronger with thicker enamel", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 8, text: "The contents of the oral cavity proper include all EXCEPT:", correct: 3, options: [{ text: "Tongue", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "Teeth", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "Hard and soft palate", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "Parotid gland duct opening (mainly in vestibule)", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: D." }] },
+        { n: 9, text: "The posterior wall of the oral cavity proper communicates with the:", correct: 1, options: [{ text: "Nasal cavity", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Oropharynx", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Larynx", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Esophagus directly", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 10, text: "The dorsum of the tongue is visible in diagrams of the:", correct: 1, options: [{ text: "Vestibule only", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Oral cavity proper", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "External lips", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Salivary gland openings", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] }
+      ]
+    },
+    {
+      id: "anat-b4-4",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)",
+      title: "\u0627\u0644\u0644\u0633\u0627\u0646",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      explainNote: "\u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0635\u062D \u0645\u0646 \u0627\u0644\u0645\u0644\u0641 \u0646\u0641\u0633\u0647 (\u0645\u0643\u062A\u0648\u0628\u0629 Answer: \u2026)\u060C \u0648\u0645\u0641\u064A\u0634 \u0634\u0631\u062D \u0645\u0636\u0627\u0641 \u0645\u0646 \u0639\u0646\u062F\u064A.",
+      questions: [
+        { n: 1, text: "The tongue is primarily a:", correct: 1, options: [{ text: "Glandular organ", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Muscular organ covered by mucous membrane", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Bony structure", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Cartilaginous organ", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 2, text: "The tongue consists of how many main parts?", correct: 1, options: [{ text: "Two (tip and root)", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Three (tip, root, and body)", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Four (tip, body, root, base)", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "One continuous part", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 3, text: "The dorsal surface of the tongue is divided by the V-shaped sulcus terminalis into:", correct: 1, options: [{ text: "Anterior 1/3 (oral) and posterior 2/3 (pharyngeal)", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Anterior 2/3 (oral) and posterior 1/3 (pharyngeal)", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Equal halves", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Smooth anterior and rough posterior parts", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 4, text: "The anterior 2/3 (oral part) of the dorsal surface of the tongue is:", correct: 1, options: [{ text: "Smooth and directed backwards", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Rough and papillated due to lingual papillae", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Lies in the oropharynx", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Contains the lingual tonsil", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 5, text: "The ventral surface of the tongue is:", correct: 1, options: [{ text: "Rough and covered with papillae", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Smooth and connected to the floor of the mouth by the frenulum linguae", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Divided by the sulcus terminalis", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Directed upwards", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 6, text: "Intrinsic muscles of the tongue primarily:", correct: 1, options: [{ text: "Move the tongue in all directions", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Change the shape of the tongue (e.g., turn tip up/down, alter borders)", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Attach to the hyoid bone", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Are responsible for protrusion only", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 7, text: "Extrinsic muscles of the tongue are responsible for:", correct: 1, options: [{ text: "Altering the shape only", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Moving the tongue in all directions", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Forming the bulk without attachment outside", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Taste sensation", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 8, text: "Which of the following is NOT a function of the tongue?", correct: 3, options: [{ text: "Chewing", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "Speech", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "Taste", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "Hearing", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: D." }] },
+        { n: 9, text: "How many milk (deciduous) teeth are present in children?", correct: 1, options: [{ text: "32 (16 above, 16 below)", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "20 (10 above, 10 below)", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "28", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "24", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 10, text: "In each half of the jaw, the permanent teeth arrangement is:", correct: 0, options: [{ text: "2 incisors, 1 canine, 2 premolars, 3 molars", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: A." }, { text: "3 incisors, 1 canine, 3 premolars, 2 molars", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }, { text: "2 incisors, 2 canines, 2 premolars, 3 molars", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }, { text: "1 incisor, 1 canine, 3 premolars, 4 molars", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 A." }] }
+      ]
+    },
+    {
+      id: "anat-b4-6",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)",
+      title: "\u0627\u0644\u063A\u062F\u062F \u0627\u0644\u0644\u0639\u0627\u0628\u064A\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      explainNote: "\u0627\u0644\u0625\u062C\u0627\u0628\u0627\u062A \u0627\u0644\u0635\u062D \u0645\u0646 \u0627\u0644\u0645\u0644\u0641 \u0646\u0641\u0633\u0647 (\u0645\u0643\u062A\u0648\u0628\u0629 Answer: \u2026)\u060C \u0648\u0645\u0641\u064A\u0634 \u0634\u0631\u062D \u0645\u0636\u0627\u0641 \u0645\u0646 \u0639\u0646\u062F\u064A.",
+      questions: [
+        { n: 1, text: "Which of the following is the largest salivary gland?", correct: 2, options: [{ text: "Sublingual gland", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Submandibular gland", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Parotid gland", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: C." }, { text: "Accessory salivary glands", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }] },
+        { n: 2, text: "The parotid gland is located:", correct: 1, options: [{ text: "In the floor of the mouth under the tongue", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "In the submandibular depression between the mandible and the mastoid process", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Wedge-shaped, deep below the cheek, lying in the vestibule", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "On the side of the mandible opposite the tongue", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 3, text: "The duct of the parotid gland (parotid duct) opens:", correct: 1, options: [{ text: "In the floor of the mouth opposite the tongue", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Opposite the upper second molar tooth in the vestibule", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Under the tongue at the frenulum", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Into the sublingual fold", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 4, text: "The submandibular gland is described as:", correct: 1, options: [{ text: "The smallest salivary gland", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Nearly horizontal, about the size of the parotid", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "The smallest major salivary gland, lying deep under the sublingual fold", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "About 1/2 the horizontal size of the upper part of the mouth", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 5, text: "The sublingual gland opens via:", correct: 2, options: [{ text: "One large duct only", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Its duct in the frenulum of the tongue", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }, { text: "Several small ducts and a few in the sublingual fold", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: C." }, { text: "The parotid papilla", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 C." }] },
+        { n: 6, text: "The parotid duct is also pierced by:", correct: 3, options: [{ text: "The submandibular duct", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "The buccal branch of the facial nerve", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "Accessory ducts", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 D." }, { text: "12-15 small mucous ducts", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: D." }] },
+        { n: 7, text: "The submandibular duct opens:", correct: 1, options: [{ text: "Opposite the second molar", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "In the floor of the mouth on the sublingual papilla", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Into the vestibule near the cheek", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Deep into the sublingual gland", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 8, text: "The sublingual gland lies:", correct: 1, options: [{ text: "Deep below the cheek", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "In the sublingual fold, deep to the mucous membrane", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Between the mandible and mastoid", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Wedge-shaped under the parotid", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 9, text: "Accessory salivary glands are mentioned as:", correct: 1, options: [{ text: "Part of the parotid only", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Small mucous glands opening on the mucous membrane", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "The main submandibular glands", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Located only in the vestibule", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] },
+        { n: 10, text: "Which gland has its duct opening opposite the tongue in the floor of the mouth?", correct: 1, options: [{ text: "Parotid gland", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Submandibular gland", why: "\u0635\u062D. \u062F\u064A \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629: B." }, { text: "Sublingual gland", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }, { text: "Both B and C", why: "\u063A\u0644\u0637. \u0627\u0644\u0645\u0644\u0641 \u0643\u062A\u0628 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 B." }] }
+      ]
+    },
+    {
+      id: "anat-b4-8",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)",
+      title: "\u0627\u0644\u0628\u0644\u0639\u0648\u0645",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The pharynx is described as a:", correct: -1, options: [{ text: "Cylindrical bony structure", why: "" }, { text: "Funnel-shaped muscular tube", why: "" }, { text: "Cartilaginous tube", why: "" }, { text: "Flat membranous sheet", why: "" }] },
+        { n: 2, text: "Approximately how long is the pharynx according to the text?", correct: -1, options: [{ text: "3 inches", why: "" }, { text: "5 inches", why: "" }, { text: "7 inches", why: "" }, { text: "9 inches", why: "" }] },
+        { n: 3, text: "Which part of the pharynx contains the pharyngeal tonsil (adenoids)?", correct: -1, options: [{ text: "Oropharynx", why: "" }, { text: "Laryngopharynx", why: "" }, { text: "Nasopharynx", why: "" }, { text: "Oral pharynx", why: "" }] },
+        { n: 4, text: "The Eustachian tube (pharyngotympanic tube) opens into which part of the pharynx?", correct: -1, options: [{ text: "Oropharynx", why: "" }, { text: "Laryngopharynx", why: "" }, { text: "Nasopharynx", why: "" }, { text: "Hypopharynx", why: "" }] },
+        { n: 5, text: "Which part of the pharynx lies behind the oral (mouth) cavity and contains the palatine tonsils?", correct: -1, options: [{ text: "Nasopharynx", why: "" }, { text: "Oropharynx", why: "" }, { text: "Laryngopharynx", why: "" }, { text: "Esophagus", why: "" }] },
+        { n: 6, text: "The laryngopharynx primarily functions as a passage for:", correct: -1, options: [{ text: "Air only", why: "" }, { text: "Food only", why: "" }, { text: "Both food and air", why: "" }, { text: "Neither food nor air", why: "" }] },
+        { n: 7, text: "Which structure is located at the lower end of the laryngopharynx and helps prevent food from entering the larynx?", correct: -1, options: [{ text: "Uvula", why: "" }, { text: "Epiglottis", why: "" }, { text: "Soft palate", why: "" }, { text: "Hyoid bone", why: "" }] },
+        { n: 8, text: "The nasopharynx lies:", correct: -1, options: [{ text: "Behind the larynx", why: "" }, { text: "Behind the nasal cavity and above the soft palate", why: "" }, { text: "Below the hyoid bone", why: "" }, { text: "Directly behind the tongue", why: "" }] },
+        { n: 9, text: "Which tonsil is found on the lateral wall of the oropharynx?", correct: -1, options: [{ text: "Pharyngeal tonsil", why: "" }, { text: "Lingual tonsil", why: "" }, { text: "Palatine tonsil", why: "" }, { text: "Tubal tonsil", why: "" }] },
+        { n: 10, text: "The oropharynx and laryngopharynx both serve as passages for:", correct: -1, options: [{ text: "Air only", why: "" }, { text: "Food and air", why: "" }, { text: "Food only", why: "" }, { text: "Saliva only", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b4-10",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)",
+      title: "\u0627\u0644\u0645\u0631\u064A\u0621 \u0648\u0627\u0644\u0645\u0639\u062F\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The oesophagus is described as a:", correct: -1, options: [{ text: "Short dilated muscular bag", why: "" }, { text: "Muscular tube about 25 cm long", why: "" }, { text: "J-shaped organ in the abdomen", why: "" }, { text: "Flat membranous passage", why: "" }] },
+        { n: 2, text: "The oesophagus begins in the:", correct: -1, options: [{ text: "Abdomen", why: "" }, { text: "Neck", why: "" }, { text: "Thorax only", why: "" }, { text: "Diaphragm", why: "" }] },
+        { n: 3, text: "How many parts is the oesophagus divided into according to its course?", correct: -1, options: [{ text: "2 parts", why: "" }, { text: "3 parts", why: "" }, { text: "4 parts", why: "" }, { text: "5 parts", why: "" }] },
+        { n: 4, text: "The stomach is approximately how long?", correct: -1, options: [{ text: "10 cm", why: "" }, { text: "25 cm", why: "" }, { text: "Variable, but described as short", why: "" }, { text: "50 cm", why: "" }] },
+        { n: 5, text: "The shape of the stomach is most commonly described as:", correct: -1, options: [{ text: "Spherical", why: "" }, { text: "J-shaped", why: "" }, { text: "Linear", why: "" }, { text: "Triangular", why: "" }] },
+        { n: 6, text: "Which part guards the pyloric end of the stomach?", correct: -1, options: [{ text: "Cardiac sphincter", why: "" }, { text: "Pyloric sphincter", why: "" }, { text: "Fundus", why: "" }, { text: "Lesser curvature", why: "" }] },
+        { n: 7, text: "The stomach has how many curvatures (borders)?", correct: -1, options: [{ text: "1", why: "" }, { text: "2", why: "" }, { text: "3", why: "" }, { text: "4", why: "" }] },
+        { n: 8, text: "The lesser curvature of the stomach is described as:", correct: -1, options: [{ text: "Convex and long", why: "" }, { text: "Concave (right border)", why: "" }, { text: "The longer border", why: "" }, { text: "Anterior only", why: "" }] },
+        { n: 9, text: "Which of the following is NOT one of the three main parts of the stomach mentioned?", correct: -1, options: [{ text: "Fundus", why: "" }, { text: "Body", why: "" }, { text: "Antrum", why: "" }, { text: "Cardia", why: "" }] },
+        { n: 10, text: "The position of the stomach varies depending on whether it is:", correct: -1, options: [{ text: "Empty or filled", why: "" }, { text: "In the neck or thorax", why: "" }, { text: "Horizontal or vertical only", why: "" }, { text: "Connected to the spleen only", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b4-12",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)",
+      title: "\u0627\u0644\u0623\u0645\u0639\u0627\u0621 \u0627\u0644\u062F\u0642\u064A\u0642\u0629 \u0648\u0627\u0644\u063A\u0644\u064A\u0638\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The small intestine is divided into how many main parts?", correct: -1, options: [{ text: "2 parts", why: "" }, { text: "3 parts", why: "" }, { text: "4 parts", why: "" }, { text: "5 parts", why: "" }] },
+        { n: 2, text: 'Which part of the small intestine is the shortest and widest, shaped like a "C"?', correct: -1, options: [{ text: "Jejunum", why: "" }, { text: "Ileum", why: "" }, { text: "Duodenum", why: "" }, { text: "Cecum", why: "" }] },
+        { n: 3, text: "The jejunum and ileum together occupy what proportion of the small intestine's length?", correct: -1, options: [{ text: "Proximal 1/5", why: "" }, { text: "Proximal 2/5 (jejunum) and distal 3/5 (ileum)", why: "" }, { text: "Equal halves", why: "" }, { text: "Distal 1/3 only", why: "" }] },
+        { n: 4, text: "Which characteristic is typical of the jejunum compared to the ileum?", correct: -1, options: [{ text: "Narrower lumen and thinner wall", why: "" }, { text: "Wider lumen, thicker wall, and more vascular", why: "" }, { text: "More mesenteric fat and freely mobile", why: "" }, { text: "Attached to the pancreas", why: "" }] },
+        { n: 5, text: "The large intestine is approximately how long?", correct: -1, options: [{ text: "1.5 meters", why: "" }, { text: "3 meters", why: "" }, { text: "6 meters", why: "" }, { text: "25 cm", why: "" }] },
+        { n: 6, text: "Which feature is characteristic of the large intestine but absent in the small intestine?", correct: -1, options: [{ text: "Villi", why: "" }, { text: "Taeniae coli (three bands)", why: "" }, { text: "Circular folds", why: "" }, { text: "Plicae circulares", why: "" }] },
+        { n: 7, text: "The appendix (vermiform appendix) is attached to which part of the large intestine?", correct: -1, options: [{ text: "Sigmoid colon", why: "" }, { text: "Transverse colon", why: "" }, { text: "Cecum", why: "" }, { text: "Rectum", why: "" }] },
+        { n: 8, text: "Which part of the large intestine lies below the right colic flexure and is continuous with the cecum?", correct: -1, options: [{ text: "Descending colon", why: "" }, { text: "Ascending colon", why: "" }, { text: "Sigmoid colon", why: "" }, { text: "Transverse colon", why: "" }] },
+        { n: 9, text: "The sigmoid colon is also known as:", correct: -1, options: [{ text: "Pelvic colon", why: "" }, { text: "Right colic flexure", why: "" }, { text: "Anal canal", why: "" }, { text: "Cecal pouch", why: "" }] },
+        { n: 10, text: "The rectum is described as:", correct: -1, options: [{ text: "A short dilated canal opening to the anus", why: "" }, { text: "The longest part of the large intestine", why: "" }, { text: "C-shaped and attached to the pancreas", why: "" }, { text: "Having taeniae coli throughout its length", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b4-14",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)",
+      title: "\u0627\u0644\u0643\u0628\u062F \u0648\u0627\u0644\u0645\u0631\u0627\u0631\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The liver is described as a large wedge-shaped organ weighing about:", correct: -1, options: [{ text: "0.5 kg", why: "" }, { text: "1.5 kg", why: "" }, { text: "3 kg", why: "" }, { text: "5 kg", why: "" }] },
+        { n: 2, text: "The liver lies mainly in the:", correct: -1, options: [{ text: "Lower abdominal cavity", why: "" }, { text: "Upper right part below the diaphragm", why: "" }, { text: "Left upper quadrant", why: "" }, { text: "Pelvic cavity", why: "" }] },
+        { n: 3, text: "Which part of the liver is larger according to the description?", correct: -1, options: [{ text: "Left lobe", why: "" }, { text: "Right lobe", why: "" }, { text: "Caudate lobe", why: "" }, { text: "Quadrate lobe", why: "" }] },
+        { n: 4, text: "The gallbladder is a pear-shaped (piriform) sac that:", correct: -1, options: [{ text: "Produces bile", why: "" }, { text: "Stores and concentrates bile", why: "" }, { text: "Secretes pancreatic juice", why: "" }, { text: "Filters blood", why: "" }] },
+        { n: 5, text: "The gallbladder lies in a special fossa on the:", correct: -1, options: [{ text: "Diaphragmatic surface of the liver", why: "" }, { text: "Visceral (lower) surface of the liver", why: "" }, { text: "Posterior surface only", why: "" }, { text: "Superior border", why: "" }] },
+        { n: 6, text: "Bile from the liver drains through the right and left hepatic ducts, which unite to form the:", correct: -1, options: [{ text: "Cystic duct", why: "" }, { text: "Common hepatic duct", why: "" }, { text: "Pancreatic duct", why: "" }, { text: "Main pancreatic duct", why: "" }] },
+        { n: 7, text: "The cystic duct from the gallbladder unites with the common hepatic duct to form the:", correct: -1, options: [{ text: "Hepatopancreatic duct", why: "" }, { text: "Common bile duct", why: "" }, { text: "Right hepatic duct", why: "" }, { text: "Left hepatic duct", why: "" }] },
+        { n: 8, text: "The common bile duct opens into the duodenum at the:", correct: -1, options: [{ text: "Major duodenal papilla", why: "" }, { text: "Minor duodenal papilla", why: "" }, { text: "Pyloric sphincter", why: "" }, { text: "Ileocecal valve", why: "" }] },
+        { n: 9, text: "The hepatopancreatic duct (or ampulla) is formed by the union of the:", correct: -1, options: [{ text: "Common bile duct and main pancreatic duct", why: "" }, { text: "Cystic duct and hepatic artery", why: "" }, { text: "Right and left hepatic ducts only", why: "" }, { text: "Gallbladder neck and body", why: "" }] },
+        { n: 10, text: "The pancreas is shown with its parts including head, body, neck, and:", correct: -1, options: [{ text: "Fundus", why: "" }, { text: "Tail", why: "" }, { text: "Antrum", why: "" }, { text: "Isthmus", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b4-16",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)",
+      title: "\u0627\u0644\u0628\u0646\u0643\u0631\u064A\u0627\u0633",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The pancreas is described as a soft lobulated gland that extends across the:", correct: -1, options: [{ text: "Upper right abdomen", why: "" }, { text: "Middle of the abdomen behind the stomach", why: "" }, { text: "Lower left quadrant", why: "" }, { text: "Pelvic region", why: "" }] },
+        { n: 2, text: "Approximately how long is the pancreas?", correct: -1, options: [{ text: "5\u20138 cm", why: "" }, { text: "12\u201315 cm", why: "" }, { text: "20\u201325 cm", why: "" }, { text: "30 cm", why: "" }] },
+        { n: 3, text: "The pancreas is divided into how many main parts?", correct: -1, options: [{ text: "3 parts", why: "" }, { text: "4 parts", why: "" }, { text: "5 parts", why: "" }, { text: "6 parts", why: "" }] },
+        { n: 4, text: "Which part of the pancreas lies within the curve of the duodenum (C-shaped loop)?", correct: -1, options: [{ text: "Tail", why: "" }, { text: "Body", why: "" }, { text: "Neck", why: "" }, { text: "Head", why: "" }] },
+        { n: 5, text: "The main pancreatic duct opens into the duodenum together with the:", correct: -1, options: [{ text: "Cystic duct", why: "" }, { text: "Common hepatic duct", why: "" }, { text: "Common bile duct (forming the hepatopancreatic duct)", why: "" }, { text: "Right hepatic duct", why: "" }] },
+        { n: 6, text: "Which hormone secreted by the pancreas lowers blood glucose level?", correct: -1, options: [{ text: "Glucagon", why: "" }, { text: "Insulin", why: "" }, { text: "Somatostatin", why: "" }, { text: "Gastrin", why: "" }] },
+        { n: 7, text: "Which hormone secreted by the pancreas elevates (raises) blood glucose level?", correct: -1, options: [{ text: "Insulin", why: "" }, { text: "Glucagon", why: "" }, { text: "Cortisol", why: "" }, { text: "Epinephrine", why: "" }] },
+        { n: 8, text: "The exocrine function of the pancreas is to secrete:", correct: -1, options: [{ text: "Hormones into the blood", why: "" }, { text: "Pancreatic juice (enzymes) into the duodenum", why: "" }, { text: "Bile into the gallbladder", why: "" }, { text: "Mucus into the stomach", why: "" }] },
+        { n: 9, text: "The common bile duct is formed by the union of the:", correct: -1, options: [{ text: "Cystic duct and main pancreatic duct", why: "" }, { text: "Right and left hepatic ducts", why: "" }, { text: "Common hepatic duct and cystic duct", why: "" }, { text: "Hepatopancreatic duct and cystic duct", why: "" }] },
+        { n: 10, text: "The gallbladder receives and concentrates bile from the liver through the:", correct: -1, options: [{ text: "Main pancreatic duct", why: "" }, { text: "Common hepatic duct", why: "" }, { text: "Cystic duct", why: "" }, { text: "Hepatopancreatic ampulla", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b4-18",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)",
+      title: "\u0627\u0644\u0642\u0644\u0628: \u0627\u0644\u0623\u062C\u0632\u0627\u0621 \u0648\u0627\u0644\u0635\u0645\u0627\u0645\u0627\u062A",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The heart lies behind the:", correct: -1, options: [{ text: "2nd to 6th costal cartilages", why: "" }, { text: "2nd to 7th costal cartilages", why: "" }, { text: "3rd to 6th costal cartilages", why: "" }, { text: "1st to 5th costal cartilages", why: "" }] },
+        { n: 2, text: "Approximately what proportion of the heart lies to the left of the median plane?", correct: -1, options: [{ text: "1/3", why: "" }, { text: "1/2", why: "" }, { text: "2/3", why: "" }, { text: "3/4", why: "" }] },
+        { n: 3, text: "The heart is covered by a double-layered sac called the:", correct: -1, options: [{ text: "Myocardium", why: "" }, { text: "Endocardium", why: "" }, { text: "Pericardium", why: "" }, { text: "Epicardium", why: "" }] },
+        { n: 4, text: "How many chambers does the heart consist of?", correct: -1, options: [{ text: "2 chambers", why: "" }, { text: "3 chambers", why: "" }, { text: "4 chambers", why: "" }, { text: "5 chambers", why: "" }] },
+        { n: 5, text: "Which chamber receives oxygenated blood from the lungs via the pulmonary veins?", correct: -1, options: [{ text: "Right atrium", why: "" }, { text: "Left atrium", why: "" }, { text: "Right ventricle", why: "" }, { text: "Left ventricle", why: "" }] },
+        { n: 6, text: "Which chamber pumps deoxygenated blood to the lungs through the pulmonary artery?", correct: -1, options: [{ text: "Left ventricle", why: "" }, { text: "Right ventricle", why: "" }, { text: "Left atrium", why: "" }, { text: "Right atrium", why: "" }] },
+        { n: 7, text: "The valve between the right atrium and right ventricle is called the:", correct: -1, options: [{ text: "Mitral valve", why: "" }, { text: "Aortic valve", why: "" }, { text: "Tricuspid valve", why: "" }, { text: "Pulmonary valve", why: "" }] },
+        { n: 8, text: "The valve that guards the opening between the left atrium and left ventricle is the:", correct: -1, options: [{ text: "Tricuspid valve", why: "" }, { text: "Pulmonary valve", why: "" }, { text: "Mitral valve (bicuspid)", why: "" }, { text: "Aortic valve", why: "" }] },
+        { n: 9, text: "Deoxygenated blood returns to the heart through the:", correct: -1, options: [{ text: "Pulmonary veins", why: "" }, { text: "Aorta", why: "" }, { text: "Superior and inferior venae cavae", why: "" }, { text: "Pulmonary artery", why: "" }] },
+        { n: 10, text: "Oxygenated blood is pumped from the left ventricle to the body through the:", correct: -1, options: [{ text: "Pulmonary artery", why: "" }, { text: "Superior vena cava", why: "" }, { text: "Aorta", why: "" }, { text: "Pulmonary veins", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b4-20",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)",
+      title: "\u0627\u0644\u0642\u0644\u0628: \u0645\u0633\u0627\u0631 \u0627\u0644\u062F\u0645",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "Deoxygenated blood from the upper and lower parts of the body returns to the heart through the:", correct: -1, options: [{ text: "Pulmonary veins", why: "" }, { text: "Superior and inferior venae cavae", why: "" }, { text: "Pulmonary artery", why: "" }, { text: "Aorta", why: "" }] },
+        { n: 2, text: "Oxygenated blood returns from the lungs to the heart via:", correct: -1, options: [{ text: "Superior vena cava", why: "" }, { text: "Inferior vena cava", why: "" }, { text: "Four pulmonary veins", why: "" }, { text: "Aortic branches", why: "" }] },
+        { n: 3, text: "The right atrium receives deoxygenated blood from:", correct: -1, options: [{ text: "Pulmonary veins", why: "" }, { text: "Superior vena cava, inferior vena cava, and coronary sinus", why: "" }, { text: "Aorta", why: "" }, { text: "Pulmonary artery", why: "" }] },
+        { n: 4, text: "Which valve separates the right atrium from the right ventricle?", correct: -1, options: [{ text: "Mitral valve", why: "" }, { text: "Aortic valve", why: "" }, { text: "Tricuspid valve", why: "" }, { text: "Pulmonary valve", why: "" }] },
+        { n: 5, text: "The valve that prevents backflow from the pulmonary artery into the right ventricle is the:", correct: -1, options: [{ text: "Tricuspid valve", why: "" }, { text: "Pulmonary valve", why: "" }, { text: "Mitral valve", why: "" }, { text: "Aortic valve", why: "" }] },
+        { n: 6, text: "Oxygenation of blood (exchange of gases) occurs in the:", correct: -1, options: [{ text: "Right atrium", why: "" }, { text: "Lungs", why: "" }, { text: "Left ventricle", why: "" }, { text: "Aorta", why: "" }] },
+        { n: 7, text: "The left atrium receives oxygenated blood from:", correct: -1, options: [{ text: "Superior vena cava", why: "" }, { text: "Four pulmonary veins", why: "" }, { text: "Inferior vena cava", why: "" }, { text: "Coronary sinus", why: "" }] },
+        { n: 8, text: "Which valve guards the opening between the left atrium and left ventricle?", correct: -1, options: [{ text: "Tricuspid valve", why: "" }, { text: "Pulmonary valve", why: "" }, { text: "Mitral valve (bicuspid valve)", why: "" }, { text: "Aortic valve", why: "" }] },
+        { n: 9, text: "The left ventricle pumps oxygenated blood into the:", correct: -1, options: [{ text: "Pulmonary artery", why: "" }, { text: "Pulmonary veins", why: "" }, { text: "Aorta", why: "" }, { text: "Superior vena cava", why: "" }] },
+        { n: 10, text: "The valve that prevents backflow from the aorta into the left ventricle is called the:", correct: -1, options: [{ text: "Pulmonary valve", why: "" }, { text: "Tricuspid valve", why: "" }, { text: "Mitral valve", why: "" }, { text: "Aortic valve", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b4-22",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)",
+      title: "\u0627\u0644\u062F\u0648\u0631\u0627\u062A \u0627\u0644\u062F\u0645\u0648\u064A\u0629 \u0648\u0627\u0644\u0623\u0648\u0631\u0637\u0649",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "How many main types of circulation are described in the text?", correct: -1, options: [{ text: "2", why: "" }, { text: "3", why: "" }, { text: "4", why: "" }, { text: "5", why: "" }] },
+        { n: 2, text: "Systemic circulation begins in the:", correct: -1, options: [{ text: "Right ventricle", why: "" }, { text: "Left ventricle", why: "" }, { text: "Right atrium", why: "" }, { text: "Pulmonary artery", why: "" }] },
+        { n: 3, text: "In systemic circulation, oxygenated blood is carried from the heart to the body tissues through the:", correct: -1, options: [{ text: "Pulmonary artery", why: "" }, { text: "Aorta and its branches", why: "" }, { text: "Pulmonary veins", why: "" }, { text: "Superior vena cava", why: "" }] },
+        { n: 4, text: "Pulmonary circulation carries:", correct: -1, options: [{ text: "Oxygenated blood from the lungs to the heart", why: "" }, { text: "Deoxygenated blood from the heart to the lungs", why: "" }, { text: "Oxygenated blood from the heart to the body", why: "" }, { text: "Nutrient-rich blood from the intestines to the liver", why: "" }] },
+        { n: 5, text: "The portal circulation (hepatic portal system) involves blood collected from:", correct: -1, options: [{ text: "The lungs", why: "" }, { text: "The stomach, intestines, spleen, and pancreas", why: "" }, { text: "The head and neck only", why: "" }, { text: "The lower limbs only", why: "" }] },
+        { n: 6, text: "In portal circulation, venous blood from the digestive organs passes through the:", correct: -1, options: [{ text: "Pulmonary vein", why: "" }, { text: "Hepatic portal vein", why: "" }, { text: "Inferior vena cava directly", why: "" }, { text: "Aorta", why: "" }] },
+        { n: 7, text: "After passing through the liver sinusoids in portal circulation, blood eventually drains into the:", correct: -1, options: [{ text: "Hepatic veins \u2192 inferior vena cava \u2192 right atrium", why: "" }, { text: "Pulmonary artery", why: "" }, { text: "Superior vena cava", why: "" }, { text: "Aorta", why: "" }] },
+        { n: 8, text: "The aorta is divided into three main parts:", correct: -1, options: [{ text: "Ascending aorta, arch of aorta, descending aorta", why: "" }, { text: "Pulmonary trunk, aortic arch, abdominal aorta", why: "" }, { text: "Brachiocephalic trunk, left common carotid, left subclavian", why: "" }, { text: "Coronary arteries, renal arteries, iliac arteries", why: "" }] },
+        { n: 9, text: "The ascending aorta gives rise to:", correct: -1, options: [{ text: "Right and left coronary arteries", why: "" }, { text: "Brachiocephalic trunk and left subclavian artery", why: "" }, { text: "Hepatic portal vein", why: "" }, { text: "Pulmonary arteries", why: "" }] },
+        { n: 10, text: "The arch of the aorta gives off branches that supply:", correct: -1, options: [{ text: "The abdomen and lower limbs only", why: "" }, { text: "The head, neck, and upper limbs", why: "" }, { text: "The lungs", why: "" }, { text: "The liver and spleen only", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b4-24",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)",
+      title: "\u0634\u0631\u0627\u064A\u064A\u0646 \u0627\u0644\u062C\u0633\u0645",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The abdominal aorta divides into:", correct: -1, options: [{ text: "Right and left common iliac arteries", why: "" }, { text: "External and internal iliac arteries", why: "" }, { text: "Femoral and popliteal arteries", why: "" }, { text: "Brachial and radial arteries", why: "" }] },
+        { n: 2, text: "Which artery is the main continuation of the external iliac artery into the lower limb?", correct: -1, options: [{ text: "Popliteal artery", why: "" }, { text: "Femoral artery", why: "" }, { text: "Posterior tibial artery", why: "" }, { text: "Anterior tibial artery", why: "" }] },
+        { n: 3, text: "The femoral artery passes:", correct: -1, options: [{ text: "In front of the knee", why: "" }, { text: "Through the popliteal fossa", why: "" }, { text: "In the front of the thigh", why: "" }, { text: "Behind the medial malleolus", why: "" }] },
+        { n: 4, text: "The popliteal artery is located:", correct: -1, options: [{ text: "In the front of the knee", why: "" }, { text: "In the popliteal fossa (back of the knee)", why: "" }, { text: "In the medial side of the leg", why: "" }, { text: "On the dorsum of the foot", why: "" }] },
+        { n: 5, text: "The popliteal artery divides into:", correct: -1, options: [{ text: "Anterior tibial and posterior tibial arteries", why: "" }, { text: "Femoral and profunda femoris arteries", why: "" }, { text: "Radial and ulnar arteries", why: "" }, { text: "Common iliac and external iliac arteries", why: "" }] },
+        { n: 6, text: "Which artery supplies the lateral side of the forearm and continues to form part of the superficial palmar arch?", correct: -1, options: [{ text: "Ulnar artery", why: "" }, { text: "Radial artery", why: "" }, { text: "Brachial artery", why: "" }, { text: "Axillary artery", why: "" }] },
+        { n: 7, text: "The radial artery is felt for pulsation:", correct: -1, options: [{ text: "On the medial side of the wrist", why: "" }, { text: "On the lateral side of the wrist (over the radius)", why: "" }, { text: "In the cubital fossa", why: "" }, { text: "In the axilla", why: "" }] },
+        { n: 8, text: "The ulnar artery:", correct: -1, options: [{ text: "Lies on the lateral side of the forearm", why: "" }, { text: "Passes medially and contributes to the superficial palmar arch", why: "" }, { text: "Is the continuation of the axillary artery", why: "" }, { text: "Divides into anterior and posterior tibial arteries", why: "" }] },
+        { n: 9, text: "The brachial artery is the continuation of:", correct: -1, options: [{ text: "The axillary artery", why: "" }, { text: "The radial artery", why: "" }, { text: "The subclavian artery", why: "" }, { text: "The ulnar artery", why: "" }] },
+        { n: 10, text: "The axillary artery is the continuation of:", correct: -1, options: [{ text: "The subclavian artery", why: "" }, { text: "The brachial artery", why: "" }, { text: "The femoral artery", why: "" }, { text: "The common iliac artery", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b4-26",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)",
+      title: "\u0627\u0644\u0634\u0631\u064A\u0627\u0646 \u0627\u0644\u0633\u0628\u0627\u062A\u064A \u0648\u0627\u0644\u0623\u0648\u0631\u062F\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 4\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The common carotid artery divides into:", correct: -1, options: [{ text: "External and internal carotid arteries", why: "" }, { text: "External carotid and subclavian arteries", why: "" }, { text: "Internal carotid and vertebral arteries", why: "" }, { text: "Brachiocephalic and subclavian arteries", why: "" }] },
+        { n: 2, text: "Which artery supplies structures outside the skull (e.g., face, scalp, neck muscles)?", correct: -1, options: [{ text: "Internal carotid artery", why: "" }, { text: "External carotid artery", why: "" }, { text: "Subclavian artery", why: "" }, { text: "Vertebral artery", why: "" }] },
+        { n: 3, text: "The internal carotid artery mainly supplies:", correct: -1, options: [{ text: "The face and scalp", why: "" }, { text: "The brain, eye, and pituitary gland", why: "" }, { text: "The upper limb", why: "" }, { text: "The thyroid gland only", why: "" }] },
+        { n: 4, text: "The right common carotid artery arises from:", correct: -1, options: [{ text: "The arch of the aorta directly", why: "" }, { text: "The brachiocephalic trunk", why: "" }, { text: "The left subclavian artery", why: "" }, { text: "The descending aorta", why: "" }] },
+        { n: 5, text: "The left common carotid artery arises directly from:", correct: -1, options: [{ text: "The brachiocephalic trunk", why: "" }, { text: "The arch of the aorta", why: "" }, { text: "The right subclavian artery", why: "" }, { text: "The descending thoracic aorta", why: "" }] },
+        { n: 6, text: "A major characteristic of most veins (except pulmonary veins) is that they carry:", correct: -1, options: [{ text: "Oxygenated blood", why: "" }, { text: "Deoxygenated blood", why: "" }, { text: "Mixed blood", why: "" }, { text: "Lymph", why: "" }] },
+        { n: 7, text: "Which feature helps prevent the backflow (reflux) of blood in most veins?", correct: -1, options: [{ text: "Thick muscular wall", why: "" }, { text: "Valves", why: "" }, { text: "High blood pressure", why: "" }, { text: "Pulsation", why: "" }] },
+        { n: 8, text: "Compared to arteries, veins generally have:", correct: -1, options: [{ text: "Thicker walls and narrower lumen", why: "" }, { text: "Thinner walls and wider lumen", why: "" }, { text: "The same wall thickness and lumen size", why: "" }, { text: "No wall and very narrow lumen", why: "" }] },
+        { n: 9, text: "Veins do NOT usually:", correct: -1, options: [{ text: "Have valves", why: "" }, { text: "Pulsate", why: "" }, { text: "Carry blood toward the heart", why: "" }, { text: "Have a wide lumen", why: "" }] },
+        { n: 10, text: "The flow of blood in many veins (especially those of the lower limbs) is assisted by:", correct: -1, options: [{ text: "High arterial pressure", why: "" }, { text: "Gravity", why: "" }, { text: "Skeletal muscle contraction and valves", why: "" }, { text: "Pulsation of the vein wall", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b1-0",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)",
+      title: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0646\u0627\u0642\u0644 \u0644\u0644\u0642\u0644\u0628 (Conducting system)",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 1\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The conducting system of the heart is formed of:", correct: -1, options: [{ text: "Nervous tissue", why: "" }, { text: "Specialized cardiac muscle fibers", why: "" }, { text: "Connective tissue", why: "" }, { text: "Smooth muscle fibers", why: "" }] },
+        { n: 2, text: "The pacemaker of the heart is:", correct: -1, options: [{ text: "A.V. node", why: "" }, { text: "Purkinje fibers", why: "" }, { text: "S.A. node", why: "" }, { text: "A.V. bundle", why: "" }] },
+        { n: 3, text: "The S.A. node is located in:", correct: -1, options: [{ text: "Left atrium wall", why: "" }, { text: "Upper part of right atrium near S.V.C. orifice", why: "" }, { text: "Lower part of interatrial septum", why: "" }, { text: "Apex of the heart", why: "" }] },
+        { n: 4, text: "The A.V. node lies in:", correct: -1, options: [{ text: "Upper part of right atrium", why: "" }, { text: "Lower part of interatrial septum", why: "" }, { text: "Left ventricle wall", why: "" }, { text: "Pulmonary trunk", why: "" }] },
+        { n: 5, text: "The A.V. bundle is also called:", correct: -1, options: [{ text: "Purkinje system", why: "" }, { text: "Bundle of His", why: "" }, { text: "Pacemaker bundle", why: "" }, { text: "Septal fibers", why: "" }] },
+        { n: 6, text: "The A.V. bundle divides into:", correct: -1, options: [{ text: "Two atrial branches", why: "" }, { text: "Right and left ventricular branches", why: "" }, { text: "Coronary branches", why: "" }, { text: "Pulmonary branches", why: "" }] },
+        { n: 7, text: "Purkinje fibers arise from:", correct: -1, options: [{ text: "S.A. node", why: "" }, { text: "A.V. node", why: "" }, { text: "Right and left A.V. bundles", why: "" }, { text: "Coronary sinus", why: "" }] },
+        { n: 8, text: "Purkinje fibers spread into:", correct: -1, options: [{ text: "Atrial muscle fibers", why: "" }, { text: "Ventricular muscle fibers", why: "" }, { text: "Coronary arteries", why: "" }, { text: "Pulmonary veins", why: "" }] },
+        { n: 9, text: "The electric impulse passes from S.A. node to A.V. node through:", correct: -1, options: [{ text: "Purkinje fibers", why: "" }, { text: "Muscle fibers of both atria", why: "" }, { text: "Coronary vessels", why: "" }, { text: "Ventricular septum", why: "" }] },
+        { n: 10, text: "The final destination of the conduction pathway is:", correct: -1, options: [{ text: "A.V. node", why: "" }, { text: "A.V. bundle", why: "" }, { text: "Purkinje fibers and ventricular muscle fibers", why: "" }, { text: "Coronary sinus", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b1-2",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062A\u0646\u0641\u0633\u064A (Respiratory system)",
+      title: "\u0627\u0644\u0623\u0646\u0641 \u0648\u062A\u062C\u0627\u0648\u064A\u0641 \u0627\u0644\u0623\u0646\u0641",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 1\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The external nose is pyramidal in shape and consists of:", correct: -1, options: [{ text: "Upper cartilaginous part only", why: "" }, { text: "Upper bony part and lower cartilaginous part", why: "" }, { text: "Lower bony part only", why: "" }, { text: "Cartilaginous septum", why: "" }] },
+        { n: 2, text: "The nasal cavities are separated by:", correct: -1, options: [{ text: "Nasal conchae", why: "" }, { text: "Nasal septum", why: "" }, { text: "Maxillary sinus", why: "" }, { text: "Frontal bone", why: "" }] },
+        { n: 3, text: "Each nasal cavity opens posteriorly into:", correct: -1, options: [{ text: "Oral cavity", why: "" }, { text: "Nasopharynx", why: "" }, { text: "Larynx", why: "" }, { text: "Trachea", why: "" }] },
+        { n: 4, text: "The curved bony projections from the lateral wall of the nasal cavity are called:", correct: -1, options: [{ text: "Meatuses", why: "" }, { text: "Conchae", why: "" }, { text: "Sinuses", why: "" }, { text: "Turbulence folds", why: "" }] },
+        { n: 5, text: "The nasal conchae primarily function to:", correct: -1, options: [{ text: "Decrease skull weight", why: "" }, { text: "Increase surface area and turbulence", why: "" }, { text: "Produce mucus", why: "" }, { text: "Support the pituitary gland", why: "" }] },
+        { n: 6, text: "Which of the following is NOT a function of the nose?", correct: -1, options: [{ text: "Smell", why: "" }, { text: "Filtration of air", why: "" }, { text: "Resonance of voice", why: "" }, { text: "Warming of inspired air", why: "" }] },
+        { n: 7, text: "Paranasal sinuses are located in:", correct: -1, options: [{ text: "Pneumatic bones surrounding the nose", why: "" }, { text: "Cartilaginous septum", why: "" }, { text: "Nasopharynx", why: "" }, { text: "Oral cavity", why: "" }] },
+        { n: 8, text: "One function of paranasal sinuses is:", correct: -1, options: [{ text: "Aid in swallowing", why: "" }, { text: "Act as air cushions for brain and eye", why: "" }, { text: "Produce saliva", why: "" }, { text: "Support nasal septum", why: "" }] },
+        { n: 9, text: "The largest paranasal sinus is:", correct: -1, options: [{ text: "Frontal sinus", why: "" }, { text: "Maxillary sinus", why: "" }, { text: "Ethmoidal sinus", why: "" }, { text: "Sphenoidal sinus", why: "" }] },
+        { n: 10, text: "The paranasal sinuses contribute to:", correct: -1, options: [{ text: "Filtration of air", why: "" }, { text: "Resonance of voice", why: "" }, { text: "Production of hormones", why: "" }, { text: "Digestion", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b1-4",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062A\u0646\u0641\u0633\u064A (Respiratory system)",
+      title: "\u0627\u0644\u062D\u0646\u062C\u0631\u0629 \u0648\u0627\u0644\u0642\u0635\u0628\u0629 \u0627\u0644\u0647\u0648\u0627\u0626\u064A\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 1\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The larynx is formed of:", correct: -1, options: [{ text: "5 cartilages", why: "" }, { text: "9 cartilages (3 single, 3 paired)", why: "" }, { text: "7 cartilages", why: "" }, { text: "12 cartilages", why: "" }] },
+        { n: 2, text: "The single cartilages of the larynx include:", correct: -1, options: [{ text: "Thyroid, cricoid, epiglottis", why: "" }, { text: "Arytenoid, corniculate, cuneiform", why: "" }, { text: "Tracheal rings", why: "" }, { text: "None of the above", why: "" }] },
+        { n: 3, text: "The larynx extends from the root of the tongue to:", correct: -1, options: [{ text: "T2 vertebra", why: "" }, { text: "C6 vertebra", why: "" }, { text: "T4 vertebra", why: "" }, { text: "C4 vertebra", why: "" }] },
+        { n: 4, text: "The vocal cords are located in the:", correct: -1, options: [{ text: "Trachea", why: "" }, { text: "Pharynx", why: "" }, { text: "Larynx", why: "" }, { text: "Bronchi", why: "" }] },
+        { n: 5, text: "Which of the following is NOT a function of the larynx?", correct: -1, options: [{ text: "Passage of air", why: "" }, { text: "Production of voice", why: "" }, { text: "Reflex expulsion of foreign bodies", why: "" }, { text: "Gas exchange", why: "" }] },
+        { n: 6, text: "The trachea is approximately:", correct: -1, options: [{ text: "5 cm long", why: "" }, { text: "10 cm long", why: "" }, { text: "20 cm long", why: "" }, { text: "30 cm long", why: "" }] },
+        { n: 7, text: "The trachea is supported by:", correct: -1, options: [{ text: "10\u201312 cartilages", why: "" }, { text: "16\u201320 C-shaped cartilages", why: "" }, { text: "25\u201330 cartilages", why: "" }, { text: "5\u20137 cartilages", why: "" }] },
+        { n: 8, text: "The trachea ends in the thorax at the level of:", correct: -1, options: [{ text: "C6 vertebra", why: "" }, { text: "T2 vertebra", why: "" }, { text: "T4 vertebra (sternal angle)", why: "" }, { text: "T6 vertebra", why: "" }] },
+        { n: 9, text: "Each lung is covered by:", correct: -1, options: [{ text: "Pericardium", why: "" }, { text: "Pleura", why: "" }, { text: "Peritoneum", why: "" }, { text: "Endothelium", why: "" }] },
+        { n: 10, text: "The pleura consists of:", correct: -1, options: [{ text: "One layer only", why: "" }, { text: "Two layers: visceral and parietal", why: "" }, { text: "Three layers", why: "" }, { text: "Four layers", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b1-6",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062A\u0646\u0641\u0633\u064A (Respiratory system)",
+      title: "\u0627\u0644\u0631\u0626\u062A\u0627\u0646",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 1\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The right lung is:", correct: -1, options: [{ text: "Long and narrow", why: "" }, { text: "Short and wide", why: "" }, { text: "Equal in length to the left lung", why: "" }, { text: "Longer than the left lung", why: "" }] },
+        { n: 2, text: "The left lung is:", correct: -1, options: [{ text: "Short and wide", why: "" }, { text: "Long and narrow", why: "" }, { text: "Heavier than the right lung", why: "" }, { text: "Formed of three lobes", why: "" }] },
+        { n: 3, text: "The weight of the right lung is approximately:", correct: -1, options: [{ text: "565 g", why: "" }, { text: "625 g", why: "" }, { text: "700 g", why: "" }, { text: "500 g", why: "" }] },
+        { n: 4, text: "The weight of the left lung is approximately:", correct: -1, options: [{ text: "565 g", why: "" }, { text: "625 g", why: "" }, { text: "700 g", why: "" }, { text: "600 g", why: "" }] },
+        { n: 5, text: "The right lung is formed of:", correct: -1, options: [{ text: "Two lobes", why: "" }, { text: "Three lobes (upper, middle, lower)", why: "" }, { text: "Four lobes", why: "" }, { text: "One lobe", why: "" }] },
+        { n: 6, text: "The left lung is formed of:", correct: -1, options: [{ text: "Two lobes (upper and lower)", why: "" }, { text: "Three lobes", why: "" }, { text: "Four lobes", why: "" }, { text: "One lobe", why: "" }] },
+        { n: 7, text: "The fissures of the right lung are:", correct: -1, options: [{ text: "Oblique only", why: "" }, { text: "Horizontal only", why: "" }, { text: "Oblique and horizontal", why: "" }, { text: "None", why: "" }] },
+        { n: 8, text: "The fissures of the left lung are:", correct: -1, options: [{ text: "Oblique and horizontal", why: "" }, { text: "Oblique only", why: "" }, { text: "Horizontal only", why: "" }, { text: "None", why: "" }] },
+        { n: 9, text: "The cardiac notch is present in:", correct: -1, options: [{ text: "Right lung", why: "" }, { text: "Left lung", why: "" }, { text: "Both lungs", why: "" }, { text: "Neither lung", why: "" }] },
+        { n: 10, text: "Which lung is heavier?", correct: -1, options: [{ text: "Right lung", why: "" }, { text: "Left lung", why: "" }, { text: "Both equal", why: "" }, { text: "None", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b1-8",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0628\u0648\u0644\u064A (Urinary system)",
+      title: "\u0627\u0644\u0643\u0644\u0649 \u0648\u0627\u0644\u062D\u0627\u0644\u0628",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 1\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The kidneys are located on the posterior abdominal wall between:", correct: -1, options: [{ text: "10th rib and L1 vertebra", why: "" }, { text: "12th rib and L3 vertebra", why: "" }, { text: "8th rib and T12 vertebra", why: "" }, { text: "11th rib and L2 vertebra", why: "" }] },
+        { n: 2, text: "The shape of the kidney is:", correct: -1, options: [{ text: "Oval", why: "" }, { text: "Bean-shaped", why: "" }, { text: "Triangular", why: "" }, { text: "Cuboidal", why: "" }] },
+        { n: 3, text: "The hilum of the kidney is the site where:", correct: -1, options: [{ text: "Renal artery enters, renal vein and ureter leave", why: "" }, { text: "Ureter enters, renal vein leaves", why: "" }, { text: "Renal vein enters, renal artery leaves", why: "" }, { text: "None of the above", why: "" }] },
+        { n: 4, text: "The size of the kidney is approximately:", correct: -1, options: [{ text: "10 \xD7 5 \xD7 2 cm", why: "" }, { text: "12 \xD7 6 \xD7 3 cm", why: "" }, { text: "15 \xD7 7 \xD7 4 cm", why: "" }, { text: "8 \xD7 4 \xD7 2 cm", why: "" }] },
+        { n: 5, text: "The ureter is a muscular tube about:", correct: -1, options: [{ text: "15 cm long", why: "" }, { text: "20 cm long", why: "" }, { text: "25 cm long", why: "" }, { text: "30 cm long", why: "" }] },
+        { n: 6, text: "The ureter has constrictions at:", correct: -1, options: [{ text: "Beginning, middle, and end", why: "" }, { text: "Beginning, two in between, and end", why: "" }, { text: "Only at the end", why: "" }, { text: "Only at the beginning", why: "" }] },
+        { n: 7, text: "The urinary bladder when empty is:", correct: -1, options: [{ text: "Spherical in shape", why: "" }, { text: "Pyramidal in shape", why: "" }, { text: "Oval in shape", why: "" }, { text: "Cylindrical in shape", why: "" }] },
+        { n: 8, text: "The female urethra is about:", correct: -1, options: [{ text: "2 cm long", why: "" }, { text: "4 cm long", why: "" }, { text: "10 cm long", why: "" }, { text: "20 cm long", why: "" }] },
+        { n: 9, text: "The male urethra is about:", correct: -1, options: [{ text: "10 cm long", why: "" }, { text: "15 cm long", why: "" }, { text: "20 cm long", why: "" }, { text: "25 cm long", why: "" }] },
+        { n: 10, text: "The longest part of the male urethra is:", correct: -1, options: [{ text: "Prostatic urethra", why: "" }, { text: "Membranous urethra", why: "" }, { text: "Penile urethra", why: "" }, { text: "None", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b1-10",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0635\u0645\u0627\u0621 (Endocrine system)",
+      title: "\u0627\u0644\u063A\u062F\u062F \u0627\u0644\u0635\u0645\u0627\u0621",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 1\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The endocrine system is formed of:", correct: -1, options: [{ text: "Glands with ducts", why: "" }, { text: "Ductless glands secreting hormones into blood", why: "" }, { text: "Muscular organs", why: "" }, { text: "Nervous tissue only", why: "" }] },
+        { n: 2, text: "The pituitary gland lies:", correct: -1, options: [{ text: "In the neck", why: "" }, { text: "In a fossa at the base of the skull below the brain", why: "" }, { text: "On the kidney", why: "" }, { text: "Beside the thyroid gland", why: "" }] },
+        { n: 3, text: "The pituitary gland controls secretion of other endocrine glands by hormones such as:", correct: -1, options: [{ text: "Insulin and glucagon", why: "" }, { text: "TSH, ACTH, prolactin, growth hormone", why: "" }, { text: "Testosterone and estrogen", why: "" }, { text: "Adrenaline and noradrenaline", why: "" }] },
+        { n: 4, text: "The thyroid gland is shaped like:", correct: -1, options: [{ text: "A butterfly", why: "" }, { text: "A pyramid", why: "" }, { text: "A cone", why: "" }, { text: "A sphere", why: "" }] },
+        { n: 5, text: "The thyroid gland moves up and down during swallowing because it is connected to the:", correct: -1, options: [{ text: "Trachea", why: "" }, { text: "Larynx", why: "" }, { text: "Esophagus", why: "" }, { text: "Sternum", why: "" }] },
+        { n: 6, text: "The parathyroid glands are:", correct: -1, options: [{ text: "Two small glands in the pancreas", why: "" }, { text: "Four small glands embedded in the posterior surface of thyroid", why: "" }, { text: "Located in the adrenal cortex", why: "" }, { text: "Found in the pituitary gland", why: "" }] },
+        { n: 7, text: "The parathyroid hormone regulates:", correct: -1, options: [{ text: "Blood glucose", why: "" }, { text: "Calcium and phosphorus metabolism", why: "" }, { text: "Protein synthesis", why: "" }, { text: "Blood pressure", why: "" }] },
+        { n: 8, text: "The suprarenal (adrenal) glands are located:", correct: -1, options: [{ text: "At the lower poles of kidneys", why: "" }, { text: "At the upper poles of kidneys", why: "" }, { text: "Beside the pancreas", why: "" }, { text: "In the pelvic cavity", why: "" }] },
+        { n: 9, text: "The endocrine part of the pancreas is called:", correct: -1, options: [{ text: "Islets of Langerhans", why: "" }, { text: "Acini", why: "" }, { text: "Medulla", why: "" }, { text: "Cortex", why: "" }] },
+        { n: 10, text: "The gonads secrete:", correct: -1, options: [{ text: "Insulin and glucagon", why: "" }, { text: "Testosterone, estrogen, and progesterone", why: "" }, { text: "Adrenaline and noradrenaline", why: "" }, { text: "Thyroxin", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b1-12",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A (Nervous system)",
+      title: "\u062A\u0642\u0633\u064A\u0645 \u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 1\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The nervous system is divided into:", correct: -1, options: [{ text: "Central and peripheral nervous systems", why: "" }, { text: "Brain and spinal cord only", why: "" }, { text: "Autonomic system only", why: "" }, { text: "Cranial nerves only", why: "" }] },
+        { n: 2, text: "The central nervous system consists of:", correct: -1, options: [{ text: "Brain and spinal cord", why: "" }, { text: "Nerves and ganglia", why: "" }, { text: "Sympathetic and parasympathetic systems", why: "" }, { text: "Cranial nerves only", why: "" }] },
+        { n: 3, text: "The peripheral nervous system includes:", correct: -1, options: [{ text: "Brain and spinal cord", why: "" }, { text: "Spinal nerves and cranial nerves", why: "" }, { text: "Cerebrum and cerebellum", why: "" }, { text: "Thalamus and hypothalamus", why: "" }] },
+        { n: 4, text: "The number of spinal nerves is:", correct: -1, options: [{ text: "12 pairs", why: "" }, { text: "31 pairs", why: "" }, { text: "24 pairs", why: "" }, { text: "10 pairs", why: "" }] },
+        { n: 5, text: "The number of cranial nerves is:", correct: -1, options: [{ text: "31 pairs", why: "" }, { text: "12 pairs", why: "" }, { text: "24 pairs", why: "" }, { text: "10 pairs", why: "" }] },
+        { n: 6, text: "The autonomic nervous system is divided into:", correct: -1, options: [{ text: "Sympathetic and parasympathetic systems", why: "" }, { text: "Brain and spinal cord", why: "" }, { text: "Cerebrum and cerebellum", why: "" }, { text: "Cortex and medulla", why: "" }] },
+        { n: 7, text: "The forebrain consists of:", correct: -1, options: [{ text: "Cerebral hemispheres and diencephalon", why: "" }, { text: "Midbrain and cerebellum", why: "" }, { text: "Pons and medulla", why: "" }, { text: "Spinal cord and thalamus", why: "" }] },
+        { n: 8, text: "The hindbrain consists of:", correct: -1, options: [{ text: "Cerebral hemispheres and thalamus", why: "" }, { text: "Pons, medulla oblongata, and cerebellum", why: "" }, { text: "Midbrain and hypothalamus", why: "" }, { text: "Cortex and basal ganglia", why: "" }] },
+        { n: 9, text: "The diencephalon includes important structures such as:", correct: -1, options: [{ text: "Thalamus and hypothalamus", why: "" }, { text: "Cerebellum and pons", why: "" }, { text: "Medulla and corpus callosum", why: "" }, { text: "Pituitary gland and spinal cord", why: "" }] },
+        { n: 10, text: "The brain stem is formed of:", correct: -1, options: [{ text: "Cerebrum and cerebellum", why: "" }, { text: "Midbrain, pons, and medulla oblongata", why: "" }, { text: "Thalamus and hypothalamus", why: "" }, { text: "Cortex and basal ganglia", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b1-14",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A (Nervous system)",
+      title: "\u0641\u0635\u0648\u0635 \u0646\u0635\u0641 \u0627\u0644\u0643\u0631\u0629 \u0627\u0644\u0645\u062E\u064A",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 1\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The cerebral hemisphere is divided into:", correct: -1, options: [{ text: "2 lobes", why: "" }, { text: "3 lobes", why: "" }, { text: "4 lobes", why: "" }, { text: "5 lobes", why: "" }] },
+        { n: 2, text: "The frontal lobe lies:", correct: -1, options: [{ text: "Behind the central sulcus", why: "" }, { text: "In front of the central sulcus", why: "" }, { text: "Below the lateral sulcus", why: "" }, { text: "Posterior to the occipital lobe", why: "" }] },
+        { n: 3, text: "The motor area (area 4) is located in the:", correct: -1, options: [{ text: "Parietal lobe", why: "" }, { text: "Frontal lobe", why: "" }, { text: "Temporal lobe", why: "" }, { text: "Occipital lobe", why: "" }] },
+        { n: 4, text: "Brocha\u2019s area (area 44) is responsible for:", correct: -1, options: [{ text: "Vision", why: "" }, { text: "Hearing", why: "" }, { text: "Motor speech", why: "" }, { text: "Sensation", why: "" }] },
+        { n: 5, text: "Brocha\u2019s area is present in:", correct: -1, options: [{ text: "Right hemisphere of right-handed person", why: "" }, { text: "Left hemisphere of right-handed person", why: "" }, { text: "Both hemispheres equally", why: "" }, { text: "Cerebellum", why: "" }] },
+        { n: 6, text: "The parietal lobe lies:", correct: -1, options: [{ text: "In front of the central sulcus", why: "" }, { text: "Behind the central sulcus", why: "" }, { text: "Below the lateral sulcus", why: "" }, { text: "Posterior to the occipital lobe", why: "" }] },
+        { n: 7, text: "The sensory area (areas 3,1,2) is located in the:", correct: -1, options: [{ text: "Frontal lobe", why: "" }, { text: "Parietal lobe", why: "" }, { text: "Temporal lobe", why: "" }, { text: "Occipital lobe", why: "" }] },
+        { n: 8, text: "The auditory area (areas 41,42) is located in the:", correct: -1, options: [{ text: "Frontal lobe", why: "" }, { text: "Parietal lobe", why: "" }, { text: "Temporal lobe", why: "" }, { text: "Occipital lobe", why: "" }] },
+        { n: 9, text: "The visual area (areas 17,18,19) is located in the:", correct: -1, options: [{ text: "Frontal lobe", why: "" }, { text: "Parietal lobe", why: "" }, { text: "Temporal lobe", why: "" }, { text: "Occipital lobe", why: "" }] },
+        { n: 10, text: "The occipital lobe lies:", correct: -1, options: [{ text: "In front of the central sulcus", why: "" }, { text: "Below the lateral sulcus", why: "" }, { text: "Posterior to the parietal and temporal lobes", why: "" }, { text: "Beside the frontal lobe", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b1-16",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A (Nervous system)",
+      title: "\u062A\u062C\u0627\u0648\u064A\u0641 \u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A \u0627\u0644\u0645\u0631\u0643\u0632\u064A",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 1\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The cavities of the central nervous system are divided into:", correct: -1, options: [{ text: "Ventricles only", why: "" }, { text: "Central canals only", why: "" }, { text: "Ventricles and central canals", why: "" }, { text: "None", why: "" }] },
+        { n: 2, text: "The lateral ventricles are located in:", correct: -1, options: [{ text: "Hindbrain", why: "" }, { text: "Cerebral hemispheres", why: "" }, { text: "Spinal cord", why: "" }, { text: "Midbrain", why: "" }] },
+        { n: 3, text: "The third ventricle is the cavity of the:", correct: -1, options: [{ text: "Cerebellum", why: "" }, { text: "Diencephalon", why: "" }, { text: "Midbrain", why: "" }, { text: "Spinal cord", why: "" }] },
+        { n: 4, text: "The fourth ventricle is the cavity of the:", correct: -1, options: [{ text: "Forebrain", why: "" }, { text: "Hindbrain (pons, medulla, cerebellum)", why: "" }, { text: "Midbrain", why: "" }, { text: "Spinal cord", why: "" }] },
+        { n: 5, text: "The central canal of the midbrain is called:", correct: -1, options: [{ text: "Aqueduct of Sylvius", why: "" }, { text: "Foramen of Monro", why: "" }, { text: "Corpus callosum", why: "" }, { text: "Medial aperture", why: "" }] },
+        { n: 6, text: "The central canal of the spinal cord extends into:", correct: -1, options: [{ text: "Upper half of medulla", why: "" }, { text: "Lower half of medulla and spinal cord", why: "" }, { text: "Cerebellum", why: "" }, { text: "Cerebral hemispheres", why: "" }] },
+        { n: 7, text: "The spinal cord is approximately:", correct: -1, options: [{ text: "30 cm long", why: "" }, { text: "45 cm long", why: "" }, { text: "60 cm long", why: "" }, { text: "25 cm long", why: "" }] },
+        { n: 8, text: "The spinal cord is located inside the:", correct: -1, options: [{ text: "Skull", why: "" }, { text: "Vertebral column", why: "" }, { text: "Thoracic cavity", why: "" }, { text: "Pelvic cavity", why: "" }] },
+        { n: 9, text: "The spinal cord is divided into how many segments?", correct: -1, options: [{ text: "24", why: "" }, { text: "31", why: "" }, { text: "12", why: "" }, { text: "10", why: "" }] },
+        { n: 10, text: "Each spinal cord segment gives origin to:", correct: -1, options: [{ text: "One cranial nerve", why: "" }, { text: "A pair of spinal nerves", why: "" }, { text: "Two sympathetic nerves", why: "" }, { text: "None", why: "" }] }
+      ]
+    },
+    {
+      id: "anat-b1-18",
+      group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A (Nervous system)",
+      title: "\u0627\u0644\u0623\u063A\u0634\u064A\u0629 \u0627\u0644\u0633\u062D\u0627\u0626\u064A\u0629 \u0648\u0627\u0644\u0623\u0639\u0635\u0627\u0628 \u0627\u0644\u0634\u0648\u0643\u064A\u0629",
+      source: "\u0645\u0646 \u0645\u0644\u0641 \u0628\u0646\u0643 1\u060C \u0627\u0644\u0633\u0624\u0627\u0644 \u0648\u0627\u0644\u0627\u062E\u062A\u064A\u0627\u0631\u0627\u062A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0627\u0644\u0645\u0644\u0641.",
+      noKey: true,
+      explainNote: "\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0645\u0641\u062A\u0627\u062D \u0625\u062C\u0627\u0628\u0627\u062A\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A \u0647\u0646\u0627.",
+      questions: [
+        { n: 1, text: "The meninges are:", correct: -1, options: [{ text: "Coverings of the central nervous system", why: "" }, { text: "Muscles of the skull", why: "" }, { text: "Nerves of the spinal cord", why: "" }, { text: "Blood vessels of the brain", why: "" }] },
+        { n: 2, text: "The correct order of meninges from inside to outside is:", correct: -1, options: [{ text: "Dura \u2192 Pia \u2192 Arachnoid", why: "" }, { text: "Pia \u2192 Arachnoid \u2192 Dura", why: "" }, { text: "Arachnoid \u2192 Pia \u2192 Dura", why: "" }, { text: "Dura \u2192 Arachnoid \u2192 Pia", why: "" }] },
+        { n: 3, text: "The subarachnoid space lies between:", correct: -1, options: [{ text: "Pia and dura mater", why: "" }, { text: "Pia and arachnoid mater", why: "" }, { text: "Dura and arachnoid mater", why: "" }, { text: "Brain and skull", why: "" }] },
+        { n: 4, text: "The subarachnoid space contains:", correct: -1, options: [{ text: "CSF and blood vessels", why: "" }, { text: "Only CSF", why: "" }, { text: "Only blood vessels", why: "" }, { text: "Nerves", why: "" }] },
+        { n: 5, text: "Cerebrospinal fluid (CSF) is:", correct: -1, options: [{ text: "A clear fluid that supports and protects the brain and spinal cord", why: "" }, { text: "A hormone secreted by the pituitary gland", why: "" }, { text: "A blood plasma derivative", why: "" }, { text: "A digestive secretion", why: "" }] },
+        { n: 6, text: "The number of spinal nerves is:", correct: -1, options: [{ text: "12 pairs", why: "" }, { text: "31 pairs", why: "" }, { text: "24 pairs", why: "" }, { text: "10 pairs", why: "" }] },
+        { n: 7, text: "The number of cranial nerves is:", correct: -1, options: [{ text: "31 pairs", why: "" }, { text: "12 pairs", why: "" }, { text: "24 pairs", why: "" }, { text: "10 pairs", why: "" }] },
+        { n: 8, text: "Cranial nerves 1 and 2 are attached to:", correct: -1, options: [{ text: "Midbrain", why: "" }, { text: "Cerebral hemisphere", why: "" }, { text: "Pons", why: "" }, { text: "Medulla oblongata", why: "" }] },
+        { n: 9, text: "Cranial nerves 3 and 4 are attached to:", correct: -1, options: [{ text: "Cerebral hemisphere", why: "" }, { text: "Midbrain", why: "" }, { text: "Pons", why: "" }, { text: "Medulla oblongata", why: "" }] },
+        { n: 10, text: "The abducent nerve supplies:", correct: -1, options: [{ text: "Superior oblique muscle", why: "" }, { text: "Lateral rectus muscle of the eye", why: "" }, { text: "Medial rectus muscle", why: "" }, { text: "Inferior oblique muscle", why: "" }] }
+      ]
+    }
+  ];
+  var ANATOMY_BLANKS = [
+    { id: "anat-b5-0-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u0642\u0641\u0635 \u0627\u0644\u0635\u062F\u0631\u064A", items: [
+      { n: 1, q: "The thoracic cage is bounded posteriorly by ______ thoracic vertebrae." },
+      { n: 2, q: "The thoracic outlet is separated from the abdominal cavity by the ______." },
+      { n: 3, q: "The thoracic cavity contains the lungs, pleura, ______, and the heart." },
+      { n: 4, q: "The sternum is divided into three parts: manubrium, ______, and xiphoid process." },
+      { n: 5, q: "The manubrium articulates with the body of the sternum to form the ______ angle" }
+    ] },
+    { id: "anat-b5-2-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u0636\u0644\u0648\u0639", items: [
+      { n: 1, q: "The human body has _____ pairs of ribs." },
+      { n: 2, q: "The upper 7 ribs are called _____ ribs." },
+      { n: 3, q: "The lower 5 ribs are classified as _____ ribs." },
+      { n: 4, q: "Ribs number 11 and 12 are known as _____ ribs." },
+      { n: 5, q: "True ribs are attached to the sternum by _____." }
+    ] },
+    { id: "anat-b5-4-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u062C\u0645\u062C\u0645\u0629", items: [
+      { n: 1, q: "The skull is formed of _____ bones." },
+      { n: 2, q: "The bones of the skull articulate by fibrous joints called _____." },
+      { n: 3, q: "The sagittal suture lies between the _____ bones." },
+      { n: 4, q: "The point of junction between the coronal and sagittal sutures is called _____." },
+      { n: 5, q: "The posterior fontanelle ossifies at _____ months after birth." }
+    ] },
+    { id: "anat-b5-6-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u062C\u0645\u062C\u0645\u0629 \u0645\u0646 \u0627\u0644\u062C\u0627\u0646\u0628 (Norma Lateralis)", items: [
+      { n: 1, q: "The side view of the skull is called _____." },
+      { n: 2, q: "The _____ bone forms the lower jaw." },
+      { n: 3, q: "The mastoid process belongs to the _____ bone." },
+      { n: 4, q: "The pterion is the meeting point of four bones: frontal, parietal, sphenoid, and _____." },
+      { n: 5, q: "The pterion is a landmark for the _____ artery." }
+    ] },
+    { id: "anat-b5-9-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u0639\u0645\u0648\u062F \u0627\u0644\u0641\u0642\u0631\u064A: \u0627\u0644\u0642\u064A\u0627\u0633\u0627\u062A", items: [
+      { n: 1, q: "The vertebral column in males measures about _____ cm." },
+      { n: 2, q: "The vertebral column in females measures about _____ cm." },
+      { n: 3, q: "The cervical region contains _____ vertebrae." },
+      { n: 4, q: "The thoracic region contains _____ vertebrae." },
+      { n: 5, q: "The lumbar region contains _____ vertebrae." }
+    ] },
+    { id: "anat-b5-10-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u0639\u0645\u0648\u062F \u0627\u0644\u0641\u0642\u0631\u064A: \u0639\u062F\u062F \u0627\u0644\u0641\u0642\u0631\u0627\u062A", items: [
+      { n: 1, q: "The vertebrae comprise about _____ of the vertebral column\u2019s length." },
+      { n: 2, q: "The sacrum is formed by fusion of _____ vertebrae." },
+      { n: 3, q: "The coccyx is formed by fusion of _____ vertebrae." },
+      { n: 4, q: "The cervical convexity appears at the age of _____ months." },
+      { n: 5, q: "The lumbar convexity appears at the age of _____ to _____ months" }
+    ] },
+    { id: "anat-b5-12-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u0645\u0641\u0627\u0635\u0644 \u0627\u0644\u0644\u064A\u0641\u064A\u0629", items: [
+      { n: 1, q: "A joint is the contact between _____ or more bones." },
+      { n: 2, q: "There are _____ types of joints." },
+      { n: 3, q: "Fibrous joints are _____ joints." },
+      { n: 4, q: "Sutures in the skull are examples of _____ joints." },
+      { n: 5, q: "Gomphosis is the joint between the _____ and alveolar bone." }
+    ] },
+    { id: "anat-b5-14-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u0645\u0641\u0627\u0635\u0644 \u0627\u0644\u063A\u0636\u0631\u0648\u0641\u064A\u0629", items: [
+      { n: 1, q: "Cartilaginous joints unite bones by _____ tissue." },
+      { n: 2, q: "Primary cartilaginous joints are formed of a plate of _____ cartilage." },
+      { n: 3, q: "Primary cartilaginous joints are found between the _____ and _____ of long bones." },
+      { n: 4, q: "Secondary cartilaginous joints are separated by discs of _____." },
+      { n: 5, q: "Secondary cartilaginous joints are _____ mobile joints." }
+    ] },
+    { id: "anat-b5-16-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u0645\u0641\u0627\u0635\u0644 \u0627\u0644\u0632\u0644\u0627\u0644\u064A\u0629 (Synovial)", items: [
+      { n: 1, q: "Synovial joints are _____ mobile joints." },
+      { n: 2, q: "The fibrous capsule is lined by the _____ membrane." },
+      { n: 3, q: "The articular surfaces are covered by _____ cartilage." },
+      { n: 4, q: "The joint cavity contains _____ fluid." },
+      { n: 5, q: "Synovial fluid helps in lubrication, reducing erosion, and _____ of articular cartilage." }
+    ] },
+    { id: "anat-b5-18-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0645\u062D\u062A\u0648\u064A\u0627\u062A \u0627\u0644\u0645\u0641\u0635\u0644 \u0627\u0644\u0632\u0644\u0627\u0644\u064A", items: [
+      { n: 1, q: "The articular disc divides the joint cavity into _____ compartments." },
+      { n: 2, q: "The articular disc is made of _____ cartilage." },
+      { n: 3, q: "Menisci are found inside the _____ joint." },
+      { n: 4, q: "Cruciate ligaments are located inside the _____ joint." },
+      { n: 5, q: "The intra-articular tendon of the long head of the biceps is found inside the _____ joint." }
+    ] },
+    { id: "anat-b5-20-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u062D\u0631\u0643\u0627\u062A \u0627\u0644\u0645\u0641\u0627\u0635\u0644", items: [
+      { n: 1, q: "Rotation of the shoulder joint occurs around a _____ axis." },
+      { n: 2, q: "Medial rotation moves the limb _____ the midline." },
+      { n: 3, q: "Lateral rotation moves the limb _____ the midline." },
+      { n: 4, q: "Circumduction is a _____ of all movements." },
+      { n: 5, q: "Circumduction makes the limb move in a _____ motion." }
+    ] },
+    { id: "anat-b5-22-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u062D\u0631\u0643\u0627\u062A \u0627\u0644\u0645\u0641\u0627\u0635\u0644 \u0662 (Supination \u0648 Inversion)", items: [
+      { n: 1, q: "Supination is the _____ rotation of the forearm." },
+      { n: 2, q: "Pronation is the _____ rotation of the forearm." },
+      { n: 3, q: "In inversion, the sole of the foot is directed _____." },
+      { n: 4, q: "In eversion, the sole of the foot is directed _____." },
+      { n: 5, q: "Opposition is the movement of the thumb to contact the _____ fingers." }
+    ] },
+    { id: "anat-b5-24-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u0623\u0646\u0633\u062C\u0629 \u0627\u0644\u0639\u0636\u0644\u064A\u0629", items: [
+      { n: 1, q: "Skeletal muscle contraction is _____." },
+      { n: 2, q: "Smooth muscle contraction is _____." },
+      { n: 3, q: "Cardiac muscle is found in the _____ of the heart." },
+      { n: 4, q: "Skeletal muscle fibers are _____ with peripheral nuclei." },
+      { n: 5, q: "Smooth muscle fibers are _____ shaped with a single nucleus." }
+    ] },
+    { id: "anat-b4-0-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0636\u0644\u064A \u0627\u0644\u0647\u064A\u0643\u0644\u064A (Musculoskeletal system)", title: "\u0627\u0644\u062D\u062C\u0627\u0628 \u0627\u0644\u062D\u0627\u062C\u0632 (Diaphragm)", items: [
+      { n: 1, q: "The diaphragm is attached to the lower ________________ (sternum / costal cartilages / vertebrae) and separates the thoracic cavity from the abdominal cavity." },
+      { n: 2, q: "The three major openings of the diaphragm are located at vertebral levels T8, T10, and ________________ ." },
+      { n: 3, q: "The oesophageal opening is found at the level of the ________________ vertebra." },
+      { n: 4, q: "During expiration, the diaphragm ________________ (ascends / descends) and the vertical diameter of the thorax decreases." },
+      { n: 5, q: "The inferior vena cava passes through the caval opening at the level of the ________________ vertebra, and this opening lies slightly to the ________________ (right / left) of the midline." }
+    ] },
+    { id: "anat-b4-2-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)", title: "\u062A\u062C\u0648\u064A\u0641 \u0627\u0644\u0641\u0645", items: [
+      { n: 1, q: "The mouth cavity consists of two parts: the ________________ (space between lips/cheeks and teeth/gums) and the oral cavity proper." },
+      { n: 2, q: "The roof of the oral cavity proper is formed by the ________________ palate anteriorly and the ________________ palate posteriorly." },
+      { n: 3, q: "Milk teeth are also called ________________ teeth and are fewer in number (usually 20) compared to permanent teeth (32)." },
+      { n: 4, q: "The ________________ is a projection hanging from the soft palate at the back of the oral cavity proper." },
+      { n: 5, q: "The oral cavity proper is bounded anteriorly and laterally by the ________________ and ________________, superiorly by the palate, inferiorly by the tongue/muscles, and posteriorly by the oropharynx." }
+    ] },
+    { id: "anat-b4-4-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)", title: "\u0627\u0644\u0644\u0633\u0627\u0646", items: [
+      { n: 1, q: "The tongue has two surfaces: the dorsal (upper) surface, which is rough in the anterior 2/3 due to ________________ (lingual papillae), and the ventral (lower) surface, which is smooth." },
+      { n: 2, q: "The V-shaped groove called the ________________ terminalis divides the dorsal surface of the tongue into anterior 2/3 (oral part) and posterior 1/3 (pharyngeal part)." },
+      { n: 3, q: "The posterior 1/3 of the dorsal surface of the tongue is smooth and contains the ________________ tonsil, while it lies in the oropharynx." },
+      { n: 4, q: "Intrinsic muscles of the tongue run in longitudinal, transverse, and vertical directions and mainly change the ________________ of the tongue." },
+      { n: 5, q: "Permanent teeth total ________________ in number (16 above and 16 below), while milk (deciduous) teeth total ________________ ." }
+    ] },
+    { id: "anat-b4-6-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)", title: "\u0627\u0644\u063A\u062F\u062F \u0627\u0644\u0644\u0639\u0627\u0628\u064A\u0629", items: [
+      { n: 1, q: "The parotid gland is the ________________ (largest / smallest) of the major salivary glands and lies in the depression between the mandible and the mastoid process." },
+      { n: 2, q: "The duct of the parotid gland opens in the vestibule of the mouth opposite the ________________ (first / second) molar tooth." },
+      { n: 3, q: "The submandibular gland is nearly horizontal and its duct opens in the floor of the mouth at the ________________ (sublingual papilla / frenulum linguae)." },
+      { n: 4, q: "The sublingual gland is the smallest major salivary gland and has ducts that open into the ________________ fold and a few small ones." },
+      { n: 5, q: "The submandibular gland lies deep under the ________________ fold, and its duct is called the submandibular duct ." }
+    ] },
+    { id: "anat-b4-8-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)", title: "\u0627\u0644\u0628\u0644\u0639\u0648\u0645", items: [
+      { n: 1, q: "The pharynx is located in front of the upper __________ cervical vertebrae." },
+      { n: 2, q: "The upper part of the nasopharynx contains the opening of the __________ tube (also called Eustachian tube)." },
+      { n: 3, q: "The structure that hangs from the soft palate and is visible in the oral cavity is called the __________." },
+      { n: 4, q: "The __________ tonsil is located at the base of the tongue, while the __________ tonsil is located on the lateral walls of the oropharynx." },
+      { n: 5, q: "During swallowing, the __________ closes over the laryngeal inlet to prevent food from entering the trachea" }
+    ] },
+    { id: "anat-b4-10-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)", title: "\u0627\u0644\u0645\u0631\u064A\u0621 \u0648\u0627\u0644\u0645\u0639\u062F\u0629", items: [
+      { n: 1, q: "The oesophagus is a muscular tube about __________ cm long that begins in the neck as a continuation of the pharynx." },
+      { n: 2, q: "The stomach has two curvatures: the lesser curvature (concave, right border) and the greater curvature (convex, __________ border)." },
+      { n: 3, q: "The stomach consists of three main parts: cardiac part, fundus and body, and __________ part (antrum, canal, pylorus)." },
+      { n: 4, q: "The stomach has two surfaces: anterior and __________." },
+      { n: 5, q: "The pyloric part of the stomach is guarded by the __________ sphincter." }
+    ] },
+    { id: "anat-b4-12-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)", title: "\u0627\u0644\u0623\u0645\u0639\u0627\u0621 \u0627\u0644\u062F\u0642\u064A\u0642\u0629 \u0648\u0627\u0644\u063A\u0644\u064A\u0638\u0629", items: [
+      { n: 1, q: "The small intestine consists of three parts: duodenum, __________, and ileum." },
+      { n: 2, q: "The large intestine has three unique external features: taeniae coli (three longitudinal bands), haustra (sac-like dilatations), and __________ epiploicae (fat appendages)." },
+      { n: 3, q: "The __________ is a narrow tube-like structure attached to the cecum, continuous with it below the opening of the ileum." },
+      { n: 4, q: "The transverse colon lies above and is directed from right to left, while the descending colon lies on the __________ side of the abdomen." },
+      { n: 5, q: "The large intestine opens into the __________ at its lower end, which is the final canal leading to the anus." }
+    ] },
+    { id: "anat-b4-14-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)", title: "\u0627\u0644\u0643\u0628\u062F \u0648\u0627\u0644\u0645\u0631\u0627\u0631\u0629", items: [
+      { n: 1, q: "The liver is a large __________-shaped organ weighing about 1.5 kg, located in the upper right part below the diaphragm." },
+      { n: 2, q: "The gallbladder is a pear-shaped sac that lies in the cystic fossa on the visceral surface of the liver and __________ bile." },
+      { n: 3, q: "The right and left hepatic ducts unite to form the __________ hepatic duct, which then joins the cystic duct to form the common bile duct." },
+      { n: 4, q: "The common bile duct and the main pancreatic duct unite to form the hepatopancreatic duct, which opens into the duodenum at the major duodenal __________." },
+      { n: 5, q: "The gallbladder has three main parts: fundus, __________, and neck." }
+    ] },
+    { id: "anat-b4-16-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0647\u0636\u0645\u064A (Digestive system)", title: "\u0627\u0644\u0628\u0646\u0643\u0631\u064A\u0627\u0633", items: [
+      { n: 1, q: "The pancreas consists of four main parts: head, neck, body, and __________." },
+      { n: 2, q: "The endocrine function of the pancreas involves secreting two important hormones: __________ (lowers blood glucose) and __________ (raises blood glucose)." },
+      { n: 3, q: "Pancreatic juice containing digestive enzymes is secreted through the __________ pancreatic duct, which unites with the common bile duct and opens into the duodenum." },
+      { n: 4, q: "The common bile duct is formed by the union of the common hepatic duct and the __________ duct (from the gallbladder)." },
+      { n: 5, q: "The pancreas lies on the posterior abdominal wall, extending from the right side (head in the curve of the duodenum) to the left side near the __________ (organ)." }
+    ] },
+    { id: "anat-b4-18-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)", title: "\u0627\u0644\u0642\u0644\u0628: \u0627\u0644\u0623\u062C\u0632\u0627\u0621 \u0648\u0627\u0644\u0635\u0645\u0627\u0645\u0627\u062A", items: [
+      { n: 1, q: "The heart is located behind the sternum and extends from the __________ to the __________ costal cartilages." },
+      { n: 2, q: "The pericardium consists of two types: fibrous pericardium and __________ pericardium." },
+      { n: 3, q: "The right ventricle pumps deoxygenated blood to the lungs via the __________ artery, while the left ventricle pumps oxygenated blood to the body via the __________." },
+      { n: 4, q: "The four main valves of the heart are: tricuspid, pulmonary, __________, and aortic." },
+      { n: 5, q: "The left side of the heart contains oxygenated blood and includes the left atrium and left __________, while the right side contains deoxygenated blood and includes the right atrium and right ____" }
+    ] },
+    { id: "anat-b4-20-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)", title: "\u0627\u0644\u0642\u0644\u0628: \u0645\u0633\u0627\u0631 \u0627\u0644\u062F\u0645", items: [
+      { n: 1, q: "Deoxygenated blood returns to the right atrium via the __________ vena cava (from the upper body) and __________ vena cava (from the lower body)." },
+      { n: 2, q: "Oxygenated blood from the lungs enters the __________ atrium through four __________ veins." },
+      { n: 3, q: "The right ventricle pumps deoxygenated blood to the lungs through the __________ artery, and the valve guarding this exit is the __________ valve." },
+      { n: 4, q: "The left ventricle pumps oxygenated blood to the body through the __________, and the valve between the left ventricle and aorta is the __________ valve." },
+      { n: 5, q: "Blood passes from the right atrium to the right ventricle through the __________ valve (tricuspid), and from the left atrium to the left ventricle through the __________ valve (mitral)." }
+    ] },
+    { id: "anat-b4-22-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)", title: "\u0627\u0644\u062F\u0648\u0631\u0627\u062A \u0627\u0644\u062F\u0645\u0648\u064A\u0629 \u0648\u0627\u0644\u0623\u0648\u0631\u0637\u0649", items: [
+      { n: 1, q: "There are three main types of blood circulation: systemic circulation, pulmonary circulation, and __________ circulation." },
+      { n: 2, q: "In pulmonary circulation, deoxygenated blood leaves the right ventricle via the __________ artery and returns oxygenated to the left atrium via the four __________ veins." },
+      { n: 3, q: "Systemic circulation begins in the left ventricle, which pumps oxygenated blood into the __________, and ends when deoxygenated blood returns to the right atrium via the superior and inferior __________ cava." },
+      { n: 4, q: "The portal circulation carries nutrient-rich but deoxygenated blood from the digestive organs (stomach, intestines, spleen, pancreas) through the __________ portal vein into the liver." },
+      { n: 5, q: "The aorta has three main parts: the ascending aorta (which gives the right and left coronary arteries), the __________ of the aorta (which gives branches to the head, neck, and upper limbs), and the descending aorta (which continues as the abdominal aorta)." }
+    ] },
+    { id: "anat-b4-24-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)", title: "\u0634\u0631\u0627\u064A\u064A\u0646 \u0627\u0644\u062C\u0633\u0645", items: [
+      { n: 1, q: "The abdominal aorta ends by dividing into the right and left __________ iliac arteries, which further divide into external and internal iliac arteries." },
+      { n: 2, q: "The femoral artery is the continuation of the __________ iliac artery and passes down the front of the thigh to become the __________ artery behind the knee." },
+      { n: 3, q: "The popliteal artery divides into the anterior tibial artery and the __________ tibial artery in the leg." },
+      { n: 4, q: "The brachial artery lies in the arm and divides into the __________ artery (lateral) and __________ artery (medial) at the level of the cubital fossa." },
+      { n: 5, q: "The radial artery descends on the lateral side of the forearm, crosses the anatomical snuffbox, and is palpated for the __________ on the front of the lower end of the radius." }
+    ] },
+    { id: "anat-b4-26-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)", title: "\u0627\u0644\u0634\u0631\u064A\u0627\u0646 \u0627\u0644\u0633\u0628\u0627\u062A\u064A \u0648\u0627\u0644\u0623\u0648\u0631\u062F\u0629", items: [
+      { n: 1, q: "The common carotid artery ascends in the neck and divides into the __________ carotid artery (which supplies the brain and eye) and the __________ carotid artery (which supplies structures of the face, scalp, and neck)." },
+      { n: 2, q: "The right common carotid artery arises from the __________ trunk, while the left common carotid artery arises directly from the __________ of the aorta." },
+      { n: 3, q: "Most veins carry __________ blood (deoxygenated) from the periphery back to the heart, except the pulmonary veins which carry __________ blood." },
+      { n: 4, q: "Veins have a relatively __________ wall and a wide __________ compared to arteries, and most contain __________ that prevent backflow of blood." },
+      { n: 5, q: "Veins do not __________ (unlike arteries), and blood flow in many of them (especially lower limb veins) is aided by gravity and the contraction of surrounding __________ ." }
+    ] },
+    { id: "anat-b1-0-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062F\u0648\u0631\u064A (Cardiovascular system)", title: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0646\u0627\u0642\u0644 \u0644\u0644\u0642\u0644\u0628 (Conducting system)", items: [
+      { n: 1, q: "The __________ node is known as the pacemaker of the heart." },
+      { n: 2, q: "The A.V. node lies in the __________." },
+      { n: 3, q: "The A.V. bundle is also called the __________." },
+      { n: 4, q: "Purkinje fibers arise from the __________." },
+      { n: 5, q: "Electric impulse finally reaches the __________ muscle fibers." }
+    ] },
+    { id: "anat-b1-2-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062A\u0646\u0641\u0633\u064A (Respiratory system)", title: "\u0627\u0644\u0623\u0646\u0641 \u0648\u062A\u062C\u0627\u0648\u064A\u0641 \u0627\u0644\u0623\u0646\u0641", items: [
+      { n: 1, q: "The external nose is pyramidal in shape, formed of __________ and __________." },
+      { n: 2, q: "Each nasal cavity opens posteriorly into the __________." },
+      { n: 3, q: "The nasal conchae divide the nasal cavity into localized spaces called __________." },
+      { n: 4, q: "Paranasal sinuses decrease the __________ of the skull." },
+      { n: 5, q: "The largest paranasal sinus is the __________ sinus." }
+    ] },
+    { id: "anat-b1-4-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062A\u0646\u0641\u0633\u064A (Respiratory system)", title: "\u0627\u0644\u062D\u0646\u062C\u0631\u0629 \u0648\u0627\u0644\u0642\u0635\u0628\u0629 \u0627\u0644\u0647\u0648\u0627\u0626\u064A\u0629", items: [
+      { n: 1, q: "The larynx contains the __________ cords which produce voice." },
+      { n: 2, q: "The larynx extends from the root of the tongue to the level of __________ vertebra." },
+      { n: 3, q: "The trachea consists of __________ C-shaped cartilages." },
+      { n: 4, q: "The trachea ends in the thorax at the level of __________ vertebra." },
+      { n: 5, q: "The lungs are covered by the __________, which has visceral and parietal layers." }
+    ] },
+    { id: "anat-b1-6-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u062A\u0646\u0641\u0633\u064A (Respiratory system)", title: "\u0627\u0644\u0631\u0626\u062A\u0627\u0646", items: [
+      { n: 1, q: "The __________ lung is short and wide, weighing about 625 g." },
+      { n: 2, q: "The __________ lung is long and narrow, weighing about 565 g." },
+      { n: 3, q: "The right lung has __________ lobes." },
+      { n: 4, q: "The left lung has __________ lobes." },
+      { n: 5, q: "The __________ lung contains the cardiac notch." }
+    ] },
+    { id: "anat-b1-8-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0628\u0648\u0644\u064A (Urinary system)", title: "\u0627\u0644\u0643\u0644\u0649 \u0648\u0627\u0644\u062D\u0627\u0644\u0628", items: [
+      { n: 1, q: "The kidney is __________ in shape and measures about 12 \xD7 6 \xD7 3 cm." },
+      { n: 2, q: "The __________ of the kidney is the site where the renal artery enters and the renal vein and ureter leave." },
+      { n: 3, q: "The ureter is a muscular tube about __________ cm long." },
+      { n: 4, q: "The empty urinary bladder is __________ in shape." },
+      { n: 5, q: "The male urethra is about __________ cm long and has three parts." }
+    ] },
+    { id: "anat-b1-10-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0635\u0645\u0627\u0621 (Endocrine system)", title: "\u0627\u0644\u063A\u062F\u062F \u0627\u0644\u0635\u0645\u0627\u0621", items: [
+      { n: 1, q: "The pituitary gland weighs about __________ gm and lies below the brain." },
+      { n: 2, q: "The thyroid gland consists of two lobes connected by a __________." },
+      { n: 3, q: "The parathyroid glands secrete __________ hormone which regulates calcium metabolism." },
+      { n: 4, q: "The adrenal cortex secretes __________ and __________ hormones." },
+      { n: 5, q: "The endocrine part of the pancreas is called __________ and secretes insulin and glucagon." }
+    ] },
+    { id: "anat-b1-12-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A (Nervous system)", title: "\u062A\u0642\u0633\u064A\u0645 \u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A", items: [
+      { n: 1, q: "The nervous system is divided into __________ and __________ nervous systems." },
+      { n: 2, q: "The central nervous system consists of the __________ and __________." },
+      { n: 3, q: "The peripheral nervous system includes __________ pairs of spinal nerves and __________ pairs of cranial nerves." },
+      { n: 4, q: "The forebrain consists of two cerebral hemispheres and the __________." },
+      { n: 5, q: "The brain stem is formed of __________, __________, and __________." }
+    ] },
+    { id: "anat-b1-14-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A (Nervous system)", title: "\u0641\u0635\u0648\u0635 \u0646\u0635\u0641 \u0627\u0644\u0643\u0631\u0629 \u0627\u0644\u0645\u062E\u064A", items: [
+      { n: 1, q: "The cerebral hemisphere has __________ lobes." },
+      { n: 2, q: "The motor area (area 4) controls movement of the __________ half of the body." },
+      { n: 3, q: "Brocha\u2019s area (area 44) controls __________ and is located in the __________ hemisphere of right-handed persons." },
+      { n: 4, q: "The sensory area (areas 3,1,2) receives sensation from the __________ half of the body." },
+      { n: 5, q: "The visual area (areas 17,18,19) is located in the __________ lobe." }
+    ] },
+    { id: "anat-b1-16-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A (Nervous system)", title: "\u062A\u062C\u0627\u0648\u064A\u0641 \u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A \u0627\u0644\u0645\u0631\u0643\u0632\u064A", items: [
+      { n: 1, q: "The central nervous system cavities are divided into __________ and __________." },
+      { n: 2, q: "The third ventricle is the cavity of the __________." },
+      { n: 3, q: "The fourth ventricle is the cavity of the __________." },
+      { n: 4, q: "The central canal of the midbrain is called the __________." },
+      { n: 5, q: "The spinal cord is __________ cm long and consists of __________ segments." }
+    ] },
+    { id: "anat-b1-18-blanks", group: "\u0627\u0644\u062C\u0647\u0627\u0632 \u0627\u0644\u0639\u0635\u0628\u064A (Nervous system)", title: "\u0627\u0644\u0623\u063A\u0634\u064A\u0629 \u0627\u0644\u0633\u062D\u0627\u0626\u064A\u0629 \u0648\u0627\u0644\u0623\u0639\u0635\u0627\u0628 \u0627\u0644\u0634\u0648\u0643\u064A\u0629", items: [
+      { n: 1, q: "The meninges are arranged from inside to outside as __________, __________, and __________." },
+      { n: 2, q: "The subarachnoid space contains __________ and __________." },
+      { n: 3, q: "There are __________ pairs of spinal nerves." },
+      { n: 4, q: "There are __________ pairs of cranial nerves." },
+      { n: 5, q: "The olfactory nerve is responsible for the sense of __________." }
+    ] }
+  ];
+
   // src/questions-data.ts
   var SUBJECT_QUIZZES = [
     {
@@ -16360,6 +17486,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   SUBJECT_QUIZZES.push({ key: "biochemistry", title: "Biochemistry & Nutrition", hint: "MED123", lectures: BIOCHEM });
   SUBJECT_QUIZZES.splice(1, 0, { key: "nursing-clinical", title: "Fundamentals of Nursing (\u0639\u0645\u0644\u064A)", hint: "AHN1412", lectures: CLINICAL });
   SUBJECT_QUIZZES.push({ key: "nursing-ethics", title: "Nursing Ethics", hint: "Dr. Noha Omer", lectures: ETHICS });
+  SUBJECT_QUIZZES.push({ key: "anatomy", title: "Anatomy (\u062A\u0634\u0631\u064A\u062D)", hint: "Basics of Human Anatomy", lectures: ANATOMY });
   var MAX_Q = 10;
   for (const subj of SUBJECT_QUIZZES) {
     subj.lectures = subj.lectures.flatMap((l2) => {
@@ -17233,6 +18360,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ] });
   }
   var ESSAY_NOTE = '\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u062F\u064A \u0643\u062A\u0628\u062A\u0647\u0627 \u0645\u0646 \u0633\u0644\u0627\u064A\u062F\u0627\u062A \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u0646\u0641\u0633\u0647\u0627\u060C \u0645\u0634 \u0645\u0646 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062C\u0627\u0645\u0639\u0629\u060C \u0648\u0645\u0641\u064A\u0634 \u0625\u062C\u0627\u0628\u0627\u062A \u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u062C\u0627\u0647\u0632\u0629. \u0644\u0648 \u0639\u0627\u064A\u0632 \u062D\u062F \u064A\u0635\u062D\u0651\u062D\u0644\u0643 \u0625\u062C\u0627\u0628\u062A\u0643 \u062F\u0648\u0633 "\u0627\u0628\u0639\u062A \u0644\u0644\u062A\u0635\u062D\u064A\u062D".';
+  var BLANKS_NOTE = '\u0627\u0644\u0641\u0631\u0627\u063A\u0627\u062A \u062F\u064A \u0632\u064A \u0645\u0627 \u0647\u064A \u0641\u064A \u0645\u0644\u0641 \u0627\u0644\u0623\u0633\u0626\u0644\u0629\u060C \u0648\u0627\u0644\u0645\u0644\u0641 \u0645\u0634 \u0641\u064A\u0647 \u0625\u062C\u0627\u0628\u0627\u062A\u0647\u0627\u060C \u0641\u0645\u0641\u064A\u0634 \u062A\u0635\u062D\u064A\u062D \u062A\u0644\u0642\u0627\u0626\u064A. \u0627\u0643\u062A\u0628 \u0627\u0644\u0644\u064A \u062A\u0639\u0631\u0641\u0647 \u0641\u064A \u0643\u0644 \u0641\u0631\u0627\u063A \u0648\u0644\u0648 \u0639\u0627\u064A\u0632 \u062D\u062F \u064A\u0635\u062D\u062D\u0644\u0643 \u062F\u0648\u0633 "\u0627\u0628\u0639\u062A \u0644\u0644\u062A\u0635\u062D\u064A\u062D".';
   var PRACTICAL_NOTE = '\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u062F\u064A \u0645\u0643\u062A\u0648\u0628\u0629 \u0645\u0646 \u0645\u062D\u0627\u0636\u0631\u0627\u062A \u0627\u0644\u0643\u0644\u064A\u0646\u064A\u0643\u0627\u0644 \u0646\u0641\u0633\u0647\u0627 (\u063A\u0633\u064A\u0644 \u0627\u0644\u0625\u064A\u062F\u064A\u0646\u060C \u0627\u0644\u062C\u0648\u0627\u0646\u062A\u064A\u060C \u0627\u0644\u0639\u0644\u0627\u0645\u0627\u062A \u0627\u0644\u062D\u064A\u0648\u064A\u0629\u060C \u0639\u0645\u0644 \u0627\u0644\u0633\u0631\u064A\u0631\u060C \u0627\u0644\u0639\u0646\u0627\u064A\u0629 \u0628\u0627\u0644\u0641\u0645\u060C \u063A\u0633\u064A\u0644 \u0627\u0644\u0634\u0639\u0631\u060C \u0627\u0644\u062D\u0645\u0651\u0627\u0645 \u0639\u0644\u0649 \u0627\u0644\u0633\u0631\u064A\u0631)\u060C \u0645\u0634 \u0645\u0646 \u0628\u0646\u0643 \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062C\u0627\u0645\u0639\u0629\u060C \u0648\u0645\u0641\u064A\u0634 \u0625\u062C\u0627\u0628\u0627\u062A \u0646\u0645\u0648\u0630\u062C\u064A\u0629 \u062C\u0627\u0647\u0632\u0629. \u0644\u0648 \u0639\u0627\u064A\u0632 \u062D\u062F \u064A\u0635\u062D\u0651\u062D\u0644\u0643 \u0625\u062C\u0627\u0628\u062A\u0643 \u062F\u0648\u0633 "\u0627\u0628\u0639\u062A \u0644\u0644\u062A\u0635\u062D\u064A\u062D".';
   function Questions() {
     const [open, setOpen] = import_react31.default.useState(() => {
@@ -17250,10 +18378,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const [subject, setSubject] = import_react31.default.useState(null);
     const [essay, setEssay] = import_react31.default.useState(false);
     const [practical, setPractical] = import_react31.default.useState(false);
+    const [blanks, setBlanks] = import_react31.default.useState(null);
     const all = SUBJECT_QUIZZES.flatMap((s) => s.lectures);
     const lec = all.find((l2) => l2.id === open);
     const subj = SUBJECT_QUIZZES.find((s) => s.key === subject);
     if (lec) return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(LectureQuiz, { lec, onBack: () => setOpen(null), answers: ansOf(results, lec) ?? DEBUG_A, setAnswers: (f2) => setResults((r) => ({ ...r, [lec.id]: f2(ansOf(r, lec) ?? {}) })) }, lec.id);
+    const blankSet = blanks ? ANATOMY_BLANKS.find((b) => b.id === blanks) : void 0;
+    if (blankSet) return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(EssayList, { onBack: () => setBlanks(null), items: blankSet.items, storeKey: "anatomy.blanks." + blankSet.id, label: blankSet.group, heading: "\u270D\uFE0F \u0623\u0643\u0645\u0644 \u0627\u0644\u0641\u0631\u0627\u063A \xB7 " + blankSet.title, source: blankSet.group + " \xB7 " + blankSet.title, kind: "\u0641\u0631\u0627\u063A", note: BLANKS_NOTE });
     if (essay) return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(EssayList, { onBack: () => setEssay(false), items: ESSAYS, storeKey: "essay.answers.v1", label: "AHN1111", heading: "\u270D\uFE0F \u0623\u0633\u0626\u0644\u0629 \u0645\u0642\u0627\u0644\u064A \xB7 \u0641\u0627\u0646\u062F\u0627 \u0646\u0638\u0631\u064A (\u062A\u062C\u0631\u0628\u0629)", source: `\u0641\u0627\u0646\u062F\u0627 \u0646\u0638\u0631\u064A\u060C ${ESSAY_SOURCE}`, kind: "\u0645\u0642\u0627\u0644\u064A", note: ESSAY_NOTE });
     if (practical) return /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(EssayList, { onBack: () => setPractical(false), items: PRACTICAL, storeKey: "practical.answers.v1", label: "\u0641\u0627\u0646\u062F\u0627 \u0639\u0645\u0644\u064A", heading: "\u{1FA7A} \u0623\u0633\u0626\u0644\u0629 \u0639\u0645\u0644\u064A \xB7 \u0641\u0627\u0646\u062F\u0627 \u0639\u0645\u0644\u064A", source: `\u0641\u0627\u0646\u062F\u0627 \u0639\u0645\u0644\u064A\u060C ${PRACTICAL_SOURCE}`, kind: "\u0639\u0645\u0644\u064A", note: PRACTICAL_NOTE });
     const review = all.filter((l2) => {
@@ -17296,24 +18427,41 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ] })
       ] }, s.key)) }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(import_jsx_runtime28.Fragment, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("p", { className: "sab-open", children: /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("button", { type: "button", className: "ml-back", onClick: () => setSubject(null), children: "\u21A9 \u0631\u062C\u0648\u0639" }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Vo, { label: subj.hint, heading: subj.title, children: Array.from(new Set(subj.lectures.map((l2) => l2.group))).map((g) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("h4", { className: "sab-lec-group", dir: "auto", children: g }),
-          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ul", { style: { ["--acc"]: ACC[subj.key] }, className: "sab-lectures", children: subj.lectures.filter((l2) => l2.group === g).map((l2) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("li", { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: "sab-lec sab-lec-btn", onClick: () => setOpen(l2.id), children: [
+        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(Vo, { label: subj.hint, heading: subj.title, children: Array.from(new Set(subj.lectures.map((l2) => l2.group))).map((g) => {
+          const bl2 = ANATOMY_BLANKS.filter((b) => b.group === g);
+          return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("h4", { className: "sab-lec-group", dir: "auto", children: g }),
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ul", { style: { ["--acc"]: ACC[subj.key] }, className: "sab-lectures", children: subj.lectures.filter((l2) => l2.group === g).map((l2) => /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("li", { children: [
+              /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: "sab-lec sab-lec-btn", onClick: () => setOpen(l2.id), children: [
+                /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-lec-text", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { dir: "auto", children: l2.title }),
+                  /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-lec-size", children: [
+                    l2.questions.length,
+                    " \u0633\u0624\u0627\u0644",
+                    ansOf(results, l2) ? ` \xB7 \u0646\u062A\u064A\u062C\u062A\u0643 ${lectureScore(l2, ansOf(results, l2)).score} \u0645\u0646 ${lectureScore(l2, ansOf(results, l2)).answered} \u0645\u062A\u062C\u0627\u0648\u0628` : ""
+                  ] })
+                ] }),
+                /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "file-button is-compact", children: "\u0627\u0641\u062A\u062D \u0627\u0644\u0623\u0633\u0626\u0644\u0629" })
+              ] }),
+              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(AskButton, { text: `${l2.group} \xB7 ${l2.title}
+\u0639\u0627\u064A\u0632 \u0623\u0630\u0627\u0643\u0631 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u062F\u064A \u0648\u0623\u0641\u0647\u0645 \u0623\u0633\u0626\u0644\u062A\u0647\u0627. \u0627\u0634\u0631\u062D\u0644\u064A \u0623\u0647\u0645 \u0646\u0642\u0637 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u0628\u0627\u0644\u0645\u0635\u0631\u064A` })
+            ] }, l2.id)) }),
+            bl2.length ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("ul", { style: { ["--acc"]: ACC[subj.key] }, className: "sab-lectures", children: bl2.map((b) => /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("button", { type: "button", className: "sab-lec sab-lec-btn", onClick: () => setBlanks(b.id), children: [
               /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-lec-text", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("strong", { dir: "auto", children: l2.title }),
+                /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("strong", { dir: "auto", children: [
+                  "\u270D\uFE0F ",
+                  b.title,
+                  " \xB7 \u0623\u0643\u0645\u0644 \u0627\u0644\u0641\u0631\u0627\u063A"
+                ] }),
                 /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "sab-lec-size", children: [
-                  l2.questions.length,
-                  " \u0633\u0624\u0627\u0644",
-                  ansOf(results, l2) ? ` \xB7 \u0646\u062A\u064A\u062C\u062A\u0643 ${lectureScore(l2, ansOf(results, l2)).score} \u0645\u0646 ${lectureScore(l2, ansOf(results, l2)).answered} \u0645\u062A\u062C\u0627\u0648\u0628` : ""
+                  nf(b.items.length),
+                  " \u0641\u0631\u0627\u063A"
                 ] })
               ] }),
-              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "file-button is-compact", children: "\u0627\u0641\u062A\u062D \u0627\u0644\u0623\u0633\u0626\u0644\u0629" })
-            ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(AskButton, { text: `${l2.group} \xB7 ${l2.title}
-\u0639\u0627\u064A\u0632 \u0623\u0630\u0627\u0643\u0631 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u062F\u064A \u0648\u0623\u0641\u0647\u0645 \u0623\u0633\u0626\u0644\u062A\u0647\u0627. \u0627\u0634\u0631\u062D\u0644\u064A \u0623\u0647\u0645 \u0646\u0642\u0637 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629 \u0628\u0627\u0644\u0645\u0635\u0631\u064A` })
-          ] }, l2.id)) })
-        ] }, g)) }, subj.key)
+              /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "file-button is-compact", children: "\u0627\u0641\u062A\u062D \u0627\u0644\u0641\u0631\u0627\u063A\u0627\u062A" })
+            ] }) }, b.id)) }) : null
+          ] }, g);
+        }) }, subj.key)
       ] })
     ] });
   }

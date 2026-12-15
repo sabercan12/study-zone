@@ -1,4 +1,5 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Study Zone</title>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study Zone</title>
 <meta name="theme-color" content="#104d37">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -6,8 +7,7 @@
 <meta name="apple-mobile-web-app-title" content="Study Zone">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-</head><body><div id="root"></div><script>const configuration={"documents":["assets/2L3TNOC4.woff2","assets/4NRWVRSN.jpg","assets/4UBGHLVB.ttf","assets/5GPAW2ZF.ttf","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/DCUCO6EG.woff2","assets/E34RMFMI.woff2","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/F5FH5L76.ttf","assets/GWBPHQBQ.woff2","assets/HGLXKHDS.jpg","assets/KZYIEKM3.woff2","assets/OCXPRZSE.ttf","assets/PQNVRRKH.otf","assets/RK4X2PXO.woff2","assets/TJS74L7U.ttf","assets/WM77GZQE.ttf","assets/YJC34LE6.ttf","assets/ZITNQAWX.woff2"],"hasStyles":true,"host":"","lease":"","origin":"https://files.instinct.com","styleAssets":["assets/2L3TNOC4.woff2","assets/GWBPHQBQ.woff2","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/ZITNQAWX.woff2","assets/RK4X2PXO.woff2","assets/E34RMFMI.woff2","assets/DCUCO6EG.woff2","assets/WM77GZQE.ttf","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/PQNVRRKH.otf","assets/KZYIEKM3.woff2","assets/4UBGHLVB.ttf","assets/OCXPRZSE.ttf","assets/TJS74L7U.ttf","assets/YJC34LE6.ttf","assets/5GPAW2ZF.ttf","assets/F5FH5L76.ttf"]};
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png"></head><body><div id="root"></div><script>const configuration={"documents":["assets/2L3TNOC4.woff2","assets/4NRWVRSN.jpg","assets/4UBGHLVB.ttf","assets/5GPAW2ZF.ttf","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/DCUCO6EG.woff2","assets/E34RMFMI.woff2","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/F5FH5L76.ttf","assets/GWBPHQBQ.woff2","assets/HGLXKHDS.jpg","assets/KZYIEKM3.woff2","assets/OCXPRZSE.ttf","assets/PQNVRRKH.otf","assets/RK4X2PXO.woff2","assets/TJS74L7U.ttf","assets/WM77GZQE.ttf","assets/YJC34LE6.ttf","assets/ZITNQAWX.woff2"],"hasStyles":true,"host":"","lease":"","origin":"https://files.instinct.com","styleAssets":["assets/2L3TNOC4.woff2","assets/GWBPHQBQ.woff2","assets/6HBTCF3E.woff2","assets/7UAGB34N.woff2","assets/ZITNQAWX.woff2","assets/RK4X2PXO.woff2","assets/E34RMFMI.woff2","assets/DCUCO6EG.woff2","assets/WM77GZQE.ttf","assets/EDUFJISK.woff2","assets/ESVYJHOG.woff2","assets/PQNVRRKH.otf","assets/KZYIEKM3.woff2","assets/4UBGHLVB.ttf","assets/OCXPRZSE.ttf","assets/TJS74L7U.ttf","assets/YJC34LE6.ttf","assets/5GPAW2ZF.ttf","assets/F5FH5L76.ttf"]};
 (() => {
  configuration.host = location.origin + location.pathname.replace(/[^/]*$/, '').replace(/\/$/, '');
  let lease = configuration.lease;
@@ -35,9 +35,10 @@
    if (postNative) postNative(JSON.stringify(payload));
    else parent.postMessage(payload, configuration.origin);
  };
+ const requests = new Map();
  // PWA mirror bridge: platform shell requests are served from localStorage.
  const LIVE_KEY = 'sab.live.v1';
- const liveSeed = {"seq":1,"data":{"values":{},"nodes":{"course-files-anatomy":{"children":[],"props":{},"type":"Collection"},"course-files-biochemistry":{"children":[],"props":{},"type":"Collection"},"course-files-english":{"children":[],"props":{},"type":"Collection"},"course-files-ethics":{"children":[],"props":{},"type":"Collection"},"course-files-microbiology":{"children":[],"props":{},"type":"Collection"},"course-files-nursing":{"children":[],"props":{},"type":"Collection"},"course-files-physiology":{"children":[],"props":{},"type":"Collection"},"exams":{"children":["item-mx6371ugny9v"],"props":{},"type":"Collection"},"files-anatomy":{"children":[],"props":{},"type":"Collection"},"files-micro":{"children":[],"props":{},"type":"Collection"},"files-other":{"children":[],"props":{},"type":"Collection"},"item-mx636mjxudyp":{"children":[],"props":{"title":"نظري العملي جزء واحد"},"type":"Item"},"item-mx6371ugny9v":{"children":[],"props":{"title":"امتحان الاوسبي"},"type":"Item"},"journal":{"children":[],"props":{},"type":"Collection"},"life":{"children":[],"props":{},"type":"Collection"},"photos":{"children":[],"props":{},"type":"Collection"},"root":{"children":[],"props":{},"type":"Region"},"study":{"children":["item-mx636mjxudyp","item-mx7fi9o5hmrs"],"props":{},"type":"Collection"},"today":{"children":[],"props":{},"type":"Collection"},"item-mx7fi9o5hmrs":{"children":[],"props":{"title":"اناتومي من الاول لحد 40% من المنهج"},"type":"Item"}}}};
+ const liveSeed = {"seq":83,"data":{"nodes":{"course-files-anatomy":{"children":[],"props":{},"type":"Collection"},"course-files-biochemistry":{"children":[],"props":{},"type":"Collection"},"course-files-english":{"children":[],"props":{},"type":"Collection"},"course-files-ethics":{"children":[],"props":{},"type":"Collection"},"course-files-microbiology":{"children":[],"props":{},"type":"Collection"},"course-files-nursing":{"children":[],"props":{},"type":"Collection"},"course-files-physiology":{"children":[],"props":{},"type":"Collection"},"exam-anatomy-practical":{"children":[],"props":{"detail":"الثلاثاء ١٥ ديسمبر","title":"براكتيكال الأناتومي (Anatomy)"},"type":"Item"},"exam-final":{"children":[],"props":{"detail":"السبت ٢٦ ديسمبر","title":"الفاينل"},"type":"Item"},"exams":{"children":["item-mx6371ugny9v","exam-anatomy-practical","exam-final"],"props":{},"type":"Collection"},"files-anatomy":{"children":[],"props":{},"type":"Collection"},"files-micro":{"children":[],"props":{},"type":"Collection"},"files-other":{"children":[],"props":{},"type":"Collection"},"item-mwz8thnr9tt7":{"children":[],"props":{"detail":"متملعخلحهل٦خلحهل٥٧ي٦خا٧فخلح٦ف٤٦بجخل٧٥يهحى٧حب٦٨","title":"خ"},"type":"Item"},"item-mx636mjxudyp":{"children":[],"props":{"title":"نظري العملي جزء واحد"},"type":"Item"},"item-mx6371ugny9v":{"children":[],"props":{"detail":"السبت ١٢ ديسمبر","title":"امتحان الاوسبي (OSCE + OSKI)"},"type":"Item"},"item-mx7fi9o5hmrs":{"children":[],"props":{"title":"اناتومي من الاول لحد 40% من المنهج"},"type":"Item"},"journal":{"children":["item-mwz8thnr9tt7"],"props":{},"type":"Collection"},"life":{"children":[],"props":{},"type":"Collection"},"photos":{"children":[],"props":{},"type":"Collection"},"root":{"children":[],"props":{},"type":"Region"},"study":{"children":["item-mx636mjxudyp","item-mx7fi9o5hmrs"],"props":{},"type":"Collection"},"today":{"children":[],"props":{},"type":"Collection"}},"seq":83,"values":{}}};
  const liveFindParent = (d, id) => Object.keys(d.nodes).find(k => d.nodes[k].children.includes(id));
  const liveRemove = (ns, id) => { const n = ns[id]; delete ns[id]; if (n) for (const c of n.children) liveRemove(ns, c); };
  const liveValid = (d, t) => { const n = d.nodes; return t.op === 'update' ? n[t.id] !== undefined : t.op === 'add' ? (!t.parent || n[t.parent] !== undefined) : true; };
@@ -344,7 +345,7 @@
  const rejectionMessage = reason => { try { return 'Unhandled rejection: ' + (reason instanceof Error ? reason.message : String(reason)); } catch { return 'Unhandled rejection'; } };
  window.addEventListener('error', event => { if (++errorCount <= 20) { const message = String(event.message).slice(0,1024); send('diagnostic', message); metric('error', message); } });
  window.addEventListener('unhandledrejection', event => { if (++errorCount <= 20) { send('diagnostic','Unhandled application promise rejection'); metric('error', rejectionMessage(event.reason)); } });
- window.instinctFile = Object.freeze({initialRoute: decodeURIComponent(location.hash.slice(1) || '/'), route: path => {if (typeof path === 'string' && path.startsWith('/') && !path.startsWith('//') && path.length <= 2048) { try { history.replaceState(null, '', '#' + encodeURIComponent(path)); } catch (e) {} send('route',path); }}, asset: assetURL, request, live});
+ window.instinctFile = Object.freeze({initialRoute: decodeURIComponent(location.hash.slice(1) || '/'), route: path => {if (typeof path === 'string' && path.startsWith('/') && !path.startsWith('//') && path.length <= 2048) send('route',path);}, asset: assetURL, request, live});
  const loadStyles = async () => {
    if (!configuration.hasStyles) return;
    const requested = window.fetch('main.css');
@@ -447,5 +448,4 @@
  void loadStyles().then(loadScript).catch(() => send('load-failed', null));
  send('handshake', null);
  if (!nativeHost) send('modal-viewport', null);
-})();</script><script>if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }</script>
-</body></html>
+})();</script></body></html>
